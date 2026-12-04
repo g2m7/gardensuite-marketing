@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GardenSuite - Visiting Card (Print Ready)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    /* ── Print Setup ────────────────────────────────── */
+    /* Standard 3.5" x 2" (88.9mm x 50.8mm) with 3mm bleed = 94.9mm x 56.8mm */
+    @page {
+      size: 95mm 57mm;
+      margin: 0;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --green-dark: #143823;
+      --green-primary: #1B5E3B;
+      --green-light: #2D8A56;
+      --green-tint: #E8F5E9;
+      --charcoal: #111827;
+      --gray-700: #374151;
+      --gray-500: #6B7280;
+      --gray-300: #D1D5DB;
+      --gray-100: #F3F4F6;
+      --white: #FFFFFF;
+      --gold-accent: #C5A059;
+
+      --font-main: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-display: "Plus Jakarta Sans", var(--font-main);
+    }
+
+    body {
+      font-family: var(--font-main);
+      background: #E5E7EB;
+      color: var(--charcoal);
+      -webkit-font-smoothing: antialiased;
+      padding: 30px 10px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 30px;
+    }
+
+    /* ── Toolbar for Browser Preview ────────────────── */
+    .toolbar {
+      background: #1F2937;
+      color: #F9FAFB;
+      padding: 10px 20px;
+      border-radius: 8px;
+      display: flex;
+      gap: 16px;
+      align-items: center;
+      font-size: 13px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+    .toolbar button {
+      background: var(--green-primary);
+      color: white;
+      border: none;
+      padding: 6px 14px;
+      border-radius: 6px;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 12px;
+    }
+    .toolbar button:hover {
+      background: var(--green-light);
+    }
+
+    /* ── Card Container with Bleed ─────────────────── */
+    .card-wrap {
+      position: relative;
+      width: 95mm;
+      height: 57mm;
+      background: white;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+      overflow: hidden;
+      page-break-after: always;
+    }
+
+    /* Trim line visualization for screen */
+    @media screen {
+      .card-wrap::after {
+        content: "";
+        position: absolute;
+        top: 3mm;
+        left: 3mm;
+        right: 3mm;
+        bottom: 3mm;
+        border: 0.5px dashed rgba(0, 0, 0, 0.2);
+        pointer-events: none;
+        z-index: 50;
+      }
+      .card-wrap.back::after {
+        border-color: rgba(255, 255, 255, 0.3);
+      }
+    }
+
+    /* Safe printing interior (within 3mm bleed) */
+    .card-inner {
+      width: 100%;
+      height: 100%;
+      padding: 6.5mm 7mm;
+      display: flex;
+      position: relative;
+    }
+
+    /* ── FRONT SIDE ─────────────────────────────────── */
+    .card-front {
+      background: var(--white);
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .front-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      border-bottom: 1px solid #E5E7EB;
+      padding-bottom: 3mm;
+    }
+
+    .brand-group {
+      display: flex;
+      align-items: center;
+      gap: 2.8mm;
+    }
+
+    .brand-icon {
+      width: 6.8mm;
+      height: 6.8mm;
+    }
+
+    .brand-name {
+      font-family: var(--font-display);
+      font-size: 13pt;
+      font-weight: 800;
+      color: var(--green-dark);
+      letter-spacing: -0.03em;
+      line-height: 1;
+    }
+
+    .brand-sub {
+      font-size: 5.6pt;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--green-light);
+      margin-top: 0.8mm;
+    }
+
+    .parent-tag {
+      text-align: right;
+      font-size: 5.8pt;
+      font-weight: 600;
+      color: var(--gray-500);
+      line-height: 1.35;
+    }
+    .parent-tag strong {
+      color: var(--charcoal);
+      font-weight: 700;
+      display: block;
+    }
+
+    .front-body {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      padding-top: 1mm;
+    }
+
+    .person-info {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .person-name {
+      font-family: var(--font-display);
+      font-size: 11pt;
+      font-weight: 700;
+      color: var(--charcoal);
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+    }
+
+    .person-title {
+      font-size: 6.5pt;
+      font-weight: 600;
+      color: var(--green-primary);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-top: 1mm;
+      margin-bottom: 2mm;
+    }
+
+    .pill-line {
+      display: inline-flex;
+      align-items: center;
+      gap: 1.5mm;
+      background: var(--green-tint);
+      color: var(--green-dark);
+      font-size: 5.2pt;
+      font-weight: 600;
+      padding: 1mm 2.2mm;
+      border-radius: 3px;
+      width: fit-content;
+    }
+
+    .contact-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1.6mm;
+      text-align: right;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 2mm;
+      font-size: 6.2pt;
+      color: var(--gray-700);
+      text-decoration: none;
+      line-height: 1;
+    }
+
+    .contact-item strong {
+      font-weight: 600;
+      color: var(--charcoal);
+    }
+
+    .contact-bullet {
+      color: var(--green-light);
+      font-size: 8pt;
+      line-height: 0;
+    }
+
+    /* ── BACK SIDE ──────────────────────────────────── */
+    .card-back {
+      background: var(--green-dark);
+      color: var(--white);
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .back-left {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 100%;
+      max-width: 58mm;
+    }
+
+    .back-brand {
+      display: flex;
+      align-items: center;
+      gap: 2.2mm;
+    }
+
+    .back-brand img {
+      width: 5.5mm;
+      height: 5.5mm;
+    }
+
+    .back-brand-name {
+      font-family: var(--font-display);
+      font-size: 10.5pt;
+      font-weight: 800;
+      color: var(--white);
+      letter-spacing: -0.02em;
+    }
+
+    .back-kicker {
+      font-size: 5.2pt;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #A7F3D0;
+      margin-top: 0.5mm;
+    }
+
+    .back-features {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5mm;
+      margin: 1.5mm 0;
+    }
+
+    .back-features li {
+      font-size: 5.8pt;
+      color: rgba(255, 255, 255, 0.92);
+      display: flex;
+      align-items: center;
+      gap: 1.8mm;
+      line-height: 1.25;
+    }
+
+    .back-features li strong {
+      color: var(--white);
+      font-weight: 600;
+    }
+
+    .feature-dot {
+      width: 1.4mm;
+      height: 1.4mm;
+      background: #34D399;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .back-footer {
+      font-size: 5pt;
+      color: rgba(255, 255, 255, 0.6);
+      border-top: 0.5px solid rgba(255, 255, 255, 0.15);
+      padding-top: 1.5mm;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .back-footer strong {
+      color: rgba(255, 255, 255, 0.85);
+    }
+
+    .back-right {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: var(--white);
+      padding: 2.5mm;
+      border-radius: 4px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+      width: 22mm;
+      height: 25mm;
+      flex-shrink: 0;
+    }
+
+    .qr-img {
+      width: 16.5mm;
+      height: 16.5mm;
+      display: block;
+    }
+
+    .qr-label {
+      font-size: 4.2pt;
+      font-weight: 700;
+      color: var(--green-dark);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-top: 1mm;
+      text-align: center;
+    }
+
+    /* ── Print Media Query ──────────────────────────── */
+    @media print {
+      body {
+        background: transparent;
+        padding: 0;
+        margin: 0;
+        gap: 0;
+      }
+      .toolbar {
+        display: none !important;
+      }
+      .card-wrap {
+        box-shadow: none;
+        margin: 0;
+        page-break-after: always;
+      }
+      .card-wrap::after {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Screen Toolbar -->
+  <div class="toolbar">
+    <div><strong>GardenSuite Visiting Card</strong> &bull; Standard 3.5" x 2" with 3mm Bleed</div>
+    <button onclick="window.print()">Print / Save PDF</button>
+  </div>
+
+  <!-- FRONT SIDE -->
+  <div class="card-wrap front">
+    <div class="card-inner card-front">
+      <div class="front-header">
+        <div class="brand-group">
+          <img src="favicon.png" alt="" class="brand-icon" />
+          <div>
+            <div class="brand-name">GardenSuite</div>
+            <div class="brand-sub">Tea Garden Operations &amp; ERP</div>
+          </div>
+        </div>
+        <div class="parent-tag">
+          <strong>Sarbani Associates</strong>
+          Bagdogra &bull; Since 2000
+        </div>
+      </div>
+
+      <div class="front-body">
+        <div class="person-info">
+          <div class="person-name">Kaushik Majumder</div>
+          <div class="person-title">Operations &amp; Technology Lead</div>
+          <div class="pill-line">
+            <span>Offline Attendance &bull; Smart Scale &bull; Payroll</span>
+          </div>
+        </div>
+
+        <div class="contact-list">
+          <div class="contact-item">
+            <span>+91 97341 01330</span>
+            <span class="contact-bullet">&bull;</span>
+          </div>
+          <div class="contact-item">
+            <span>kaushik@getgardensuite.in</span>
+            <span class="contact-bullet">&bull;</span>
+          </div>
+          <div class="contact-item">
+            <strong>gardensuite.in</strong>
+            <span class="contact-bullet">&bull;</span>
+          </div>
+          <div class="contact-item" style="color: var(--gray-500); font-size: 5.5pt;">
+            <span>Siliguri / Dooars / Assam</span>
+            <span class="contact-bullet" style="color: var(--gray-300);">&bull;</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BACK SIDE -->
+  <div class="card-wrap back">
+    <div class="card-inner card-back">
+      <div class="back-left">
+        <div>
+          <div class="back-brand">
+            <img src="gardensuite-icon-white.svg" alt="" />
+            <span class="back-brand-name">GardenSuite</span>
+          </div>
+          <div class="back-kicker">Complete Operations Control System</div>
+        </div>
+
+        <ul class="back-features">
+          <li>
+            <span class="feature-dot"></span>
+            <span><strong>Face Attendance:</strong> 100% offline Android biometric</span>
+          </li>
+          <li>
+            <span class="feature-dot"></span>
+            <span><strong>Smart Scale:</strong> Bluetooth leaf weight linked to face</span>
+          </li>
+          <li>
+            <span class="feature-dot"></span>
+            <span><strong>Kamjari &amp; Wages:</strong> Instant task math, PF &amp; ESI</span>
+          </li>
+          <li>
+            <span class="feature-dot"></span>
+            <span><strong>Daily MIS:</strong> Owner visibility on phone / laptop</span>
+          </li>
+        </ul>
+
+        <div class="back-footer">
+          <span>Serving 20+ Tea Estates</span>
+          <strong>Sarbani Associates &bull; Siliguri</strong>
+        </div>
+      </div>
+
+      <div class="back-right">
+        <img src="qr-code.svg" alt="Scan QR Code" class="qr-img" />
+        <span class="qr-label">Scan for Demo</span>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

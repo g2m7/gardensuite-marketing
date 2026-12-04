@@ -1,0 +1,1047 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GardenSuite - 4-Page Operations &amp; Payroll Brochure</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --near-black: #0a0a0a;
+      --charcoal: #1d1d1f;
+      --gray-700: #424245;
+      --gray-500: #6e6e73;
+      --gray-400: #86868b;
+      --gray-200: #d2d2d7;
+      --gray-100: #f5f5f7;
+      --white: #fbfbfd;
+      --pure-white: #ffffff;
+      --green-deep: #143823;
+      --green-primary: #1B5E3B;
+      --green-accent: #2d6a4f;
+      --green-bright: #40916c;
+      --green-light: #74c69d;
+      --green-wash: #f0f7f0;
+
+      --font: "Inter", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+      --font-display: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+    }
+
+    html {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      font-family: var(--font);
+      background: #e8e8ed;
+      color: var(--charcoal);
+      font-size: 9pt;
+      line-height: 1.5;
+      padding-top: 42px;
+    }
+
+    /* ── Screen Toolbar ──────────────────────────────── */
+    .toolbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      padding: 10px 16px;
+      background: rgba(0, 0, 0, 0.92);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      color: var(--gray-400);
+      font-size: 11px;
+      font-weight: 500;
+    }
+
+    .toolbar strong {
+      color: var(--white);
+    }
+
+    .toolbar button {
+      appearance: none;
+      border: none;
+      background: var(--green-primary);
+      color: #fff;
+      font-family: inherit;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 5px 14px;
+      border-radius: 6px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .toolbar button:hover {
+      background: var(--green-accent);
+    }
+
+    /* ── Page Shell ──────────────────────────────────── */
+    .page {
+      width: 210mm;
+      height: 297mm;
+      margin: 0 auto 30px;
+      background: var(--pure-white);
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.10);
+      page-break-after: always;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .page--dark {
+      background: var(--green-deep);
+      color: var(--white);
+    }
+
+    .content {
+      padding: 14mm 16mm 12mm;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    /* ── Header ──────────────────────────────────────── */
+    .hdr {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 0.3mm solid var(--gray-200);
+      padding-bottom: 4mm;
+      margin-bottom: 5mm;
+      flex-shrink: 0;
+    }
+
+    .hdr--dark {
+      border-bottom-color: rgba(255, 255, 255, 0.15);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 3mm;
+      font-family: var(--font-display);
+      font-size: 14pt;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--green-deep);
+    }
+
+    .brand img {
+      width: 6.5mm;
+      height: 6.5mm;
+    }
+
+    .brand--light {
+      color: var(--white);
+    }
+
+    .parent-tag {
+      font-size: 7.5pt;
+      font-weight: 600;
+      color: var(--gray-500);
+      text-align: right;
+      line-height: 1.35;
+    }
+
+    .parent-tag strong {
+      color: var(--charcoal);
+    }
+
+    .parent-tag--light {
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    .parent-tag--light strong {
+      color: var(--white);
+    }
+
+    .tag {
+      font-size: 7pt;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--green-accent);
+      background: var(--green-wash);
+      padding: 1.2mm 3mm;
+      border-radius: 3px;
+    }
+
+    .tag--light {
+      color: var(--green-light);
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    /* ── Typography ─────────────────────────────────── */
+    .eyebrow {
+      font-size: 7.5pt;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--green-primary);
+      display: block;
+      margin-bottom: 2mm;
+    }
+
+    .eyebrow--light {
+      color: var(--green-light);
+    }
+
+    .headline {
+      font-family: var(--font-display);
+      font-size: 20pt;
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+      color: var(--charcoal);
+      margin-bottom: 3.5mm;
+    }
+
+    .headline--xl {
+      font-size: 26pt;
+      line-height: 1.1;
+      letter-spacing: -0.035em;
+    }
+
+    .headline--light {
+      color: var(--white);
+    }
+
+    .lead {
+      font-size: 10pt;
+      line-height: 1.5;
+      color: var(--gray-700);
+      margin-bottom: 5mm;
+    }
+
+    .lead--light {
+      color: rgba(255, 255, 255, 0.85);
+    }
+
+    /* ── Feature Lists & Cards ───────────────────────── */
+    .feature-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 3mm;
+    }
+
+    .feature-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 3mm;
+      font-size: 9pt;
+      line-height: 1.45;
+      color: var(--gray-700);
+    }
+
+    .feature-list li strong {
+      color: var(--charcoal);
+      font-weight: 700;
+    }
+
+    .feature-list i {
+      font-size: 14pt;
+      color: var(--green-primary);
+      flex-shrink: 0;
+      margin-top: 0.3mm;
+    }
+
+    .feature-list--light li {
+      color: rgba(255, 255, 255, 0.8);
+    }
+
+    .feature-list--light li strong {
+      color: var(--white);
+    }
+
+    .feature-list--light i {
+      color: var(--green-light);
+    }
+
+    /* ── Layout Grids ────────────────────────────────── */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6mm;
+      align-items: start;
+    }
+
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 4mm;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 4mm;
+    }
+
+    .card {
+      background: var(--gray-100);
+      border: 0.3mm solid var(--gray-200);
+      border-radius: 3.5mm;
+      padding: 4mm 4.5mm;
+    }
+
+    .card--white {
+      background: var(--pure-white);
+      border-color: #E5E7EB;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+    }
+
+    .card--dark {
+      background: rgba(255, 255, 255, 0.05);
+      border-color: rgba(255, 255, 255, 0.12);
+      color: var(--white);
+    }
+
+    .card-header-icon {
+      display: flex;
+      align-items: center;
+      gap: 2.5mm;
+      margin-bottom: 2mm;
+    }
+
+    .card-header-icon i {
+      font-size: 14pt;
+      color: var(--green-primary);
+    }
+
+    .card--dark .card-header-icon i {
+      color: var(--green-light);
+    }
+
+    .card h3 {
+      font-family: var(--font-display);
+      font-size: 10pt;
+      font-weight: 700;
+      color: var(--charcoal);
+      letter-spacing: -0.01em;
+    }
+
+    .card--dark h3 {
+      color: var(--white);
+    }
+
+    .card p {
+      font-size: 8.5pt;
+      line-height: 1.45;
+      color: var(--gray-500);
+      margin-top: 1mm;
+    }
+
+    .card--dark p {
+      color: rgba(255, 255, 255, 0.72);
+    }
+
+    /* ── Visual Media Frames ─────────────────────────── */
+    .visual-frame {
+      border: 0.3mm solid var(--gray-200);
+      border-radius: 4mm;
+      overflow: hidden;
+      background: var(--gray-100);
+      position: relative;
+    }
+
+    .visual-frame img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .visual-frame--dark {
+      border-color: rgba(255, 255, 255, 0.15);
+      background: rgba(255, 255, 255, 0.04);
+    }
+
+    .zoom-badge {
+      position: absolute;
+      bottom: 3.5mm;
+      right: 3.5mm;
+      background: rgba(255, 255, 255, 0.95);
+      border: 0.3mm solid var(--gray-200);
+      border-radius: 3mm;
+      padding: 2.2mm 3.2mm;
+      display: flex;
+      align-items: center;
+      gap: 2.8mm;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+      backdrop-filter: blur(10px);
+    }
+
+    .zoom-badge--dark {
+      background: rgba(20, 56, 35, 0.95);
+      border-color: rgba(255, 255, 255, 0.2);
+      color: var(--white);
+    }
+
+    .zoom-badge img {
+      width: 10mm;
+      height: 10mm;
+      border-radius: 2mm;
+      border: 0.3mm solid var(--gray-200);
+    }
+
+    .zoom-badge-title {
+      font-size: 7.8pt;
+      font-weight: 700;
+      color: var(--charcoal);
+    }
+
+    .zoom-badge--dark .zoom-badge-title {
+      color: var(--white);
+    }
+
+    .zoom-badge-sub {
+      font-size: 6.8pt;
+      color: var(--gray-500);
+    }
+
+    .zoom-badge--dark .zoom-badge-sub {
+      color: var(--green-light);
+    }
+
+    /* ── Proof Strip ─────────────────────────────────── */
+    .proof-strip {
+      display: flex;
+      align-items: center;
+      gap: 4.5mm;
+      background: var(--green-wash);
+      border: 0.3mm solid #C8E6C9;
+      border-radius: 3.5mm;
+      padding: 3mm 4.5mm;
+      margin-top: 4.5mm;
+    }
+
+    .proof-strip--dark {
+      background: rgba(255, 255, 255, 0.05);
+      border-color: rgba(255, 255, 255, 0.15);
+    }
+
+    .proof-stat {
+      display: flex;
+      flex-direction: column;
+      flex-shrink: 0;
+    }
+
+    .proof-stat strong {
+      font-family: var(--font-display);
+      font-size: 13pt;
+      font-weight: 800;
+      color: var(--green-primary);
+      line-height: 1;
+    }
+
+    .proof-strip--dark .proof-stat strong {
+      color: var(--green-light);
+    }
+
+    .proof-stat span {
+      font-size: 6.2pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--gray-500);
+      margin-top: 0.5mm;
+    }
+
+    .proof-strip--dark .proof-stat span {
+      color: rgba(255, 255, 255, 0.6);
+    }
+
+    .proof-divider {
+      width: 0.3mm;
+      height: 7mm;
+      background: #A5D6A7;
+    }
+
+    .proof-strip--dark .proof-divider {
+      background: rgba(255, 255, 255, 0.15);
+    }
+
+    .proof-text {
+      font-size: 8.2pt;
+      line-height: 1.4;
+      color: var(--gray-700);
+    }
+
+    .proof-strip--dark .proof-text {
+      color: rgba(255, 255, 255, 0.85);
+    }
+
+    /* ── Footer ──────────────────────────────────────── */
+    .ftr {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-top: 0.3mm solid var(--gray-200);
+      padding-top: 3.5mm;
+      font-size: 7.5pt;
+      color: var(--gray-400);
+      flex-shrink: 0;
+      margin-top: 4mm;
+    }
+
+    .ftr--dark {
+      border-top-color: rgba(255, 255, 255, 0.15);
+      color: rgba(255, 255, 255, 0.5);
+    }
+
+    .ftr strong {
+      color: var(--gray-700);
+    }
+
+    .ftr--dark strong {
+      color: rgba(255, 255, 255, 0.8);
+    }
+
+    /* ── Print Styles ────────────────────────────────── */
+    @media print {
+      body {
+        background: transparent;
+        padding: 0;
+      }
+      .toolbar {
+        display: none !important;
+      }
+      .page {
+        margin: 0;
+        box-shadow: none;
+        page-break-after: always;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Screen Toolbar -->
+  <div class="toolbar">
+    <div><strong>GardenSuite 4-Page Operations &amp; Payroll Brochure</strong> &bull; A4 Bi-Fold / 4 Pages</div>
+    <button onclick="window.print()">
+      <i class="ph-bold ph-printer"></i>
+      Print / Save PDF
+    </button>
+  </div>
+
+  <!-- ==========================================================================
+       PAGE 1: FRONT COVER
+       ========================================================================== -->
+  <section class="page page--dark">
+    <div class="content">
+      <div class="hdr hdr--dark">
+        <div class="brand brand--light">
+          <img src="assets/gardensuite-icon-white.svg" alt="" />
+          <span>GardenSuite</span>
+        </div>
+        <div class="parent-tag parent-tag--light">
+          <strong>Sarbani Associates</strong>
+          Bagdogra, Siliguri &bull; Since 2000
+        </div>
+      </div>
+
+      <div style="flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
+        <div>
+          <span class="eyebrow eyebrow--light">Tea Operations Control System</span>
+          <h1 class="headline headline--xl headline--light" style="max-width: 170mm;">
+            Face Attendance, Smart Leaf Weighing &amp; Daily Kamjari Payroll.
+          </h1>
+          <p class="lead lead--light" style="max-width: 155mm; font-size: 11pt; margin-bottom: 5mm;">
+            Engineered from the bush up for tea plantations. Works 100% offline in remote field sections without mobile internet or SIM cards, syncing clean data directly to garden payroll.
+          </p>
+
+          <!-- Hero visual frame -->
+          <div class="visual-frame visual-frame--dark" style="margin-bottom: 5.5mm; height: 86mm; display: flex; align-items: center; justify-content: center; background: #0c2416;">
+            <img src="assets/scale_hardware.png" alt="Smart Scale and Field Phone" style="max-height: 82mm; width: auto; object-fit: contain; padding: 2mm 0;" />
+            <div class="zoom-badge zoom-badge--dark">
+              <img src="assets/zoom_scale_reading.png" alt="Scale Reading" />
+              <div>
+                <div class="zoom-badge-title">Anita Toppo (GT-0205)</div>
+                <div class="zoom-badge-sub">Net 22.1 kg (Gross 24.5 - Tare 2.4)</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4 Core Pillars Strip -->
+          <div class="grid-4">
+            <div class="card card--dark">
+              <div class="card-header-icon">
+                <i class="ph-duotone ph-wifi-slash"></i>
+                <h3>100% Offline</h3>
+              </div>
+              <p>Runs smoothly in remote sections without Wi-Fi, data pack, or SIM cards.</p>
+            </div>
+            <div class="card card--dark">
+              <div class="card-header-icon">
+                <i class="ph-duotone ph-user-focus"></i>
+                <h3>Face Hazira</h3>
+              </div>
+              <p>Sub-2-second on-device biometric check helps stop proxy attendance.</p>
+            </div>
+            <div class="card card--dark">
+              <div class="card-header-icon">
+                <i class="ph-duotone ph-calculator"></i>
+                <h3>Instant Payroll</h3>
+              </div>
+              <p>Basic task hazira, ticca incentives, 12% PF ECR, and bank RTGS sheets.</p>
+            </div>
+            <div class="card card--dark">
+              <div class="card-header-icon">
+                <i class="ph-duotone ph-device-mobile"></i>
+                <h3>Cloud MIS</h3>
+              </div>
+              <p>Daily turnout, harvest, and cost per kg viewable on phone or tablet anywhere.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Estate Key Metrics Row -->
+        <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 4mm; padding-top: 5mm; border-top: 0.3mm solid rgba(255, 255, 255, 0.15); margin-bottom: 2mm;">
+          <div>
+            <div style="font-family: var(--font-display); font-size: 19pt; font-weight: 800; color: var(--green-light); line-height: 1;">20+</div>
+            <div style="font-size: 6.8pt; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: rgba(255, 255, 255, 0.6); margin-top: 1.2mm;">Tea Estates Active</div>
+          </div>
+          <div>
+            <div style="font-family: var(--font-display); font-size: 19pt; font-weight: 800; color: var(--green-light); line-height: 1;">100%</div>
+            <div style="font-size: 6.8pt; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: rgba(255, 255, 255, 0.6); margin-top: 1.2mm;">Offline in Field</div>
+          </div>
+          <div>
+            <div style="font-family: var(--font-display); font-size: 19pt; font-weight: 800; color: var(--green-light); line-height: 1;">&lt; 2s</div>
+            <div style="font-size: 6.8pt; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: rgba(255, 255, 255, 0.6); margin-top: 1.2mm;">Face Verification</div>
+          </div>
+          <div>
+            <div style="font-family: var(--font-display); font-size: 19pt; font-weight: 800; color: var(--green-light); line-height: 1;">15 min</div>
+            <div style="font-size: 6.8pt; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: rgba(255, 255, 255, 0.6); margin-top: 1.2mm;">Full Wage Run</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ftr ftr--dark">
+        <span>GardenSuite by Sarbani Associates</span>
+        <span>A complete operations system for tea estates</span>
+        <span>Page 01</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       PAGE 2: FIELD ATTENDANCE & SMART LEAF WEIGHING
+       ========================================================================== -->
+  <section class="page">
+    <div class="content">
+      <div class="hdr">
+        <div class="brand">
+          <img src="assets/favicon.png" alt="" />
+          <span>GardenSuite</span>
+        </div>
+        <div class="tag">02 / Field Gateway</div>
+      </div>
+
+      <div style="flex: 1;">
+        <span class="eyebrow">Biometric field capture</span>
+        <h2 class="headline" style="max-width: 170mm;">
+          Face hazira and green leaf weight linked directly in the section.
+        </h2>
+        <p class="lead" style="max-width: 165mm;">
+          Field operations recorded once at the source. Helps eliminate morning proxy attendance, handwriting errors, wet register delays, and leaf weighing disputes.
+        </p>
+
+        <!-- Two column split: Face vs Scale -->
+        <div class="grid-2" style="margin-bottom: 4.5mm;">
+
+          <!-- Column 1: Face Attendance -->
+          <div>
+            <div class="visual-frame" style="height: 74mm; display: flex; align-items: center; justify-content: center; background: #FAFDFB; margin-bottom: 3.5mm;">
+              <img src="assets/clean_face_attendance.png" alt="Face Attendance" style="max-height: 70mm; width: auto; object-fit: contain;" />
+              <div class="zoom-badge">
+                <img src="assets/zoom_face_match.png" alt="Face Match" />
+                <div>
+                  <div class="zoom-badge-title">Face Match Verified</div>
+                  <div class="zoom-badge-sub">Sub-2s on-device check</div>
+                </div>
+              </div>
+            </div>
+
+            <h3 style="font-family: var(--font-display); font-size: 11pt; font-weight: 700; color: var(--green-deep); margin-bottom: 2mm;">
+              Biometric Face Attendance in the Section
+            </h3>
+            <ul class="feature-list">
+              <li>
+                <i class="ph-duotone ph-lightning"></i>
+                <span><strong>Sub-2-second match</strong> - standard Android phone camera verifies workers in under 2 seconds without cloud lag.</span>
+              </li>
+              <li>
+                <i class="ph-duotone ph-shield-check"></i>
+                <span><strong>Liveness verification</strong> - checks natural depth and movement to help stop proxy attendance and ghost workers.</span>
+              </li>
+              <li>
+                <i class="ph-duotone ph-sun-dim"></i>
+                <span><strong>All-weather operation</strong> - works reliably in morning mist, direct plantation sunlight, or canopy shade.</span>
+              </li>
+              <li>
+                <i class="ph-duotone ph-lock-key"></i>
+                <span><strong>Worker privacy</strong> - stores encrypted mathematical vectors locally; raw photos are never retained.</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Column 2: Smart Bluetooth Weighing -->
+          <div>
+            <div class="visual-frame" style="height: 74mm; display: flex; align-items: center; justify-content: center; background: #FAFDFB; margin-bottom: 3.5mm;">
+              <img src="assets/clean_active_harvest_records.png" alt="Active Harvest Records" style="max-height: 70mm; width: auto; object-fit: contain;" />
+              <div class="zoom-badge">
+                <img src="assets/zoom_harvest_records.png" alt="Weighing Log" />
+                <div>
+                  <div class="zoom-badge-title">BLE 5.0 Wireless Hook</div>
+                  <div class="zoom-badge-sub">Direct weight lock in 1 sec</div>
+                </div>
+              </div>
+            </div>
+
+            <h3 style="font-family: var(--font-display); font-size: 11pt; font-weight: 700; color: var(--green-deep); margin-bottom: 2mm;">
+              Smart Bluetooth Leaf Weighing
+            </h3>
+            <ul class="feature-list">
+              <li>
+                <i class="ph-duotone ph-scales"></i>
+                <span><strong>Wireless BLE scale hook</strong> - digital hanging scale transmits certified net weight directly to phone in 1 second.</span>
+              </li>
+              <li>
+                <i class="ph-duotone ph-scissors"></i>
+                <span><strong>Automatic tare deduction</strong> - preset bag weight and moisture allowances are subtracted on the spot automatically.</span>
+              </li>
+              <li>
+                <i class="ph-duotone ph-speaker-high"></i>
+                <span><strong>Worker day total</strong> - pluckers hear and verify their cumulative day weight immediately, avoiding disputes.</span>
+              </li>
+              <li>
+                <i class="ph-duotone ph-arrows-clockwise"></i>
+                <span><strong>One-tap office sync</strong> - uploads all field weights to the office PC in one tap, saving 2 to 3 hours of evening data entry.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Daily Field Routine: 3-Step Workflow -->
+        <div style="background: var(--gray-100); border: 0.3mm solid var(--gray-200); border-radius: 3.5mm; padding: 3.5mm 5mm; margin-bottom: 4mm;">
+          <div style="font-size: 6.8pt; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--green-primary); margin-bottom: 2mm;">
+            Daily Field Workflow: How Clean Data Moves From Bush to Garden Office
+          </div>
+          <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm;">
+            <div style="display: flex; gap: 2.5mm;">
+              <span style="font-family: var(--font-display); font-size: 11pt; font-weight: 800; color: var(--green-primary); line-height: 1; background: var(--green-wash); border: 0.3mm solid #C8E6C9; width: 6.5mm; height: 6.5mm; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">1</span>
+              <div>
+                <h4 style="font-size: 8.5pt; font-weight: 700; color: var(--charcoal); margin-bottom: 0.8mm;">Morning Hazira</h4>
+                <p style="font-size: 7.5pt; color: var(--gray-500); line-height: 1.35;">Workers scan at section muster. Sub-2s face check logs attendance, section, and task without paper rolls.</p>
+              </div>
+            </div>
+            <div style="display: flex; gap: 2.5mm;">
+              <span style="font-family: var(--font-display); font-size: 11pt; font-weight: 800; color: var(--green-primary); line-height: 1; background: var(--green-wash); border: 0.3mm solid #C8E6C9; width: 6.5mm; height: 6.5mm; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">2</span>
+              <div>
+                <h4 style="font-size: 8.5pt; font-weight: 700; color: var(--charcoal); margin-bottom: 0.8mm;">Section Weighment</h4>
+                <p style="font-size: 7.5pt; color: var(--gray-500); line-height: 1.35;">Smart wireless scale locks net kg directly to verified face profile. Auto tare subtracts basket weight.</p>
+              </div>
+            </div>
+            <div style="display: flex; gap: 2.5mm;">
+              <span style="font-family: var(--font-display); font-size: 11pt; font-weight: 800; color: var(--green-primary); line-height: 1; background: var(--green-wash); border: 0.3mm solid #C8E6C9; width: 6.5mm; height: 6.5mm; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">3</span>
+              <div>
+                <h4 style="font-size: 8.5pt; font-weight: 700; color: var(--charcoal); margin-bottom: 0.8mm;">Evening Office Sync</h4>
+                <p style="font-size: 7.5pt; color: var(--gray-500); line-height: 1.35;">Field phone syncs with office PC in one tap. Turnout, plucking kgs, and task hazira flow straight to payroll.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Proof Strip -->
+        <div class="proof-strip">
+          <div class="proof-stat">
+            <strong>100%</strong>
+            <span>Offline</span>
+          </div>
+          <div class="proof-divider"></div>
+          <div class="proof-text">
+            <strong>Zero reliance on network connectivity in the field.</strong> Attendance and leaf weighments are sealed atomically on phone storage, ensuring work never halts even in the most remote estate divisions.
+          </div>
+        </div>
+      </div>
+
+      <div class="ftr">
+        <span>Field face attendance &amp; smart leaf weighing</span>
+        <span>Page 02</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       PAGE 3: DAILY KAMJARI & COMPLETE STATUTORY PAYROLL (PRIMARY)
+       ========================================================================== -->
+  <section class="page">
+    <div class="content">
+      <div class="hdr">
+        <div class="brand">
+          <img src="assets/favicon.png" alt="" />
+          <span>GardenSuite</span>
+        </div>
+        <div class="tag">03 / Kamjari &amp; Payroll</div>
+      </div>
+
+      <div style="flex: 1;">
+        <span class="eyebrow">Estate accounting &amp; statutory compliance</span>
+        <h2 class="headline" style="max-width: 175mm;">
+          Daily kamjari and statutory wages calculated in minutes.
+        </h2>
+        <p class="lead" style="max-width: 165mm;">
+          One-click calculation for basic task hazira, over-plucking incentives (ticca), and complete garden payroll without clerical spreadsheets or formula errors.
+        </p>
+
+        <!-- Main split: Wages Visual + Core Modules -->
+        <div class="grid-2" style="align-items: center; margin-bottom: 5mm;">
+          <div class="visual-frame" style="background: #FAFDFB;">
+            <img src="assets/clean_wages_overview.png" alt="Wages Overview Screen" style="width: 100%; height: auto;" />
+            <div class="zoom-badge">
+              <img src="assets/zoom_wages_kpis.png" alt="Wages KPIs" />
+              <div>
+                <div class="zoom-badge-title">Fortnightly Wages Calculated</div>
+                <div class="zoom-badge-sub">Mandays, ticca, deductions &amp; PF</div>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <ul class="feature-list">
+              <li>
+                <i class="ph-duotone ph-calculator"></i>
+                <span><strong>Native task formulas</strong> - calculates basic task hazira (e.g. 24 kg task) plus tiered over-plucking rates (₹/kg) without manual formula mistakes.</span>
+              </li>
+              <li>
+                <i class="ph-duotone ph-bank"></i>
+                <span><strong>Statutory PF &amp; ESI returns</strong> - automatic generation of 12% PF ECR electronic return files, Form B wage registers, and ESI statements.</span>
+              </li>
+              <li>
+                <i class="ph-duotone ph-money"></i>
+                <span><strong>Direct bank transfer</strong> - generates bank RTGS upload sheets for direct account payments, denomination lists, and worker wage slips.</span>
+              </li>
+              <li>
+                <i class="ph-duotone ph-chart-line-up"></i>
+                <span><strong>Productivity audit</strong> - daily plucking yield per worker, section averages, plucking rounds, and below-task audit lists.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 3 Feature Cards: Kamjari, Payroll, Stores/Factory -->
+        <div class="grid-3" style="margin-bottom: 4mm;">
+          <div class="card card--white">
+            <div class="card-header-icon">
+              <i class="ph-duotone ph-calendar-check"></i>
+              <h3>Daily Kamjari</h3>
+            </div>
+            <p>Mandays deployment summary, plucking averages, general work allocation (pruning, spraying, weeding), and section-wise costing.</p>
+          </div>
+
+          <div class="card card--white">
+            <div class="card-header-icon">
+              <i class="ph-duotone ph-receipt"></i>
+              <h3>Statutory Registers</h3>
+            </div>
+            <p>Fortnightly muster roll, staff salaries, annual bonus calculations, leave with wages, and sick/maternity benefit registers.</p>
+          </div>
+
+          <div class="card card--white">
+            <div class="card-header-icon">
+              <i class="ph-duotone ph-warehouse"></i>
+              <h3>Stores &amp; Factory</h3>
+            </div>
+            <p>Balances green leaf against CTC made tea recovery % (BOP, BP, OF, PD); tracks fertilizer issues, tractor fuel, and worker ration deductions.</p>
+          </div>
+        </div>
+
+        <!-- Comprehensive Tea Wage & Deduction Structure -->
+        <div style="background: var(--gray-100); border: 0.3mm solid var(--gray-200); border-radius: 3.5mm; padding: 3.5mm 5mm; margin-bottom: 4mm;">
+          <div style="font-size: 6.8pt; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--green-primary); margin-bottom: 2mm;">
+            Complete Tea Wage Structure &amp; Statutory Compliances Covered
+          </div>
+          <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 3.5mm; font-size: 7.5pt; color: var(--gray-700); line-height: 1.4;">
+            <div>
+              <strong style="color: var(--charcoal); font-size: 8pt; display: block; margin-bottom: 0.6mm;">Task &amp; Incentives</strong>
+              Basic 24 kg task hazira, tiered over-plucking (1st &amp; 2nd ticca), wet leaf allowance, and below-task cut calculation.
+            </div>
+            <div>
+              <strong style="color: var(--charcoal); font-size: 8pt; display: block; margin-bottom: 0.6mm;">Statutory E-Returns</strong>
+              12% PF electronic ECR text files, Form B Wage Register, ESIC monthly return, and Form C Annual Bonus calculation.
+            </div>
+            <div>
+              <strong style="color: var(--charcoal); font-size: 8pt; display: block; margin-bottom: 0.6mm;">Advances &amp; Recoveries</strong>
+              Fortnightly ration deduction (rice &amp; wheat), festival Puja advances, tea allowance, cooperative credit, and medical cut.
+            </div>
+            <div>
+              <strong style="color: var(--charcoal); font-size: 8pt; display: block; margin-bottom: 0.6mm;">Bank &amp; Cash Payout</strong>
+              Bank RTGS disbursement upload sheets (SBI, CBI, PNB), division cash denomination reports, and worker pay slips.
+            </div>
+          </div>
+        </div>
+
+        <!-- Proof Strip -->
+        <div class="proof-strip" style="margin-top: 0;">
+          <div class="proof-stat">
+            <strong>15 Min</strong>
+            <span>Wage Run</span>
+          </div>
+          <div class="proof-divider"></div>
+          <div class="proof-text">
+            <strong>Save days of manual ledger calculations.</strong> Final fortnightly wages and statutory PF returns generated within 15 minutes of closing the muster period, saving days of manual ledger reconciliation.
+          </div>
+        </div>
+      </div>
+
+      <div class="ftr">
+        <span>Estate kamjari, payroll calculation &amp; statutory compliance</span>
+        <span>Page 03</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       PAGE 4: CLOUD MIS, 25+ YEAR HERITAGE & FREE ON-GARDEN DEMO
+       ========================================================================== -->
+  <section class="page page--dark">
+    <div class="content">
+      <div class="hdr hdr--dark">
+        <div class="brand brand--light">
+          <img src="assets/gardensuite-icon-white.svg" alt="" />
+          <span>GardenSuite</span>
+        </div>
+        <div class="tag tag--light">04 / MIS &amp; Demo</div>
+      </div>
+
+      <div style="flex: 1;">
+        <span class="eyebrow eyebrow--light">Executive visibility &amp; implementation</span>
+        <h2 class="headline headline--light" style="max-width: 170mm;">
+          Estate numbers on your phone, anywhere in the world.
+        </h2>
+        <p class="lead lead--light" style="max-width: 165mm;">
+          Offline reliability at the garden office with secure cloud viewing for directors, owners, and visiting agents. Backed by 25+ years of local presence across North Bengal &amp; Assam.
+        </p>
+
+        <!-- Top Half: MIS Dashboard + Heritage -->
+        <div class="grid-2" style="margin-bottom: 5mm; align-items: center;">
+          <div class="visual-frame visual-frame--dark" style="max-height: 52mm; overflow: hidden; display: flex; align-items: center; justify-content: center;">
+            <img src="assets/clean_dashboard_overview.png" alt="Cloud MIS Dashboard" style="width: 100%; height: auto;" />
+            <div class="zoom-badge zoom-badge--dark">
+              <img src="assets/zoom_dashboard_kpis.png" alt="Dashboard KPIs" />
+              <div>
+                <div class="zoom-badge-title">Daily Cloud MIS</div>
+                <div class="zoom-badge-sub">Turnout, plucking &amp; yield/ha</div>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <ul class="feature-list feature-list--light">
+              <li>
+                <i class="ph-duotone ph-device-mobile"></i>
+                <span><strong>View from anywhere</strong> - access daily harvest, worker turnout, and section costs from any smartphone or laptop.</span>
+              </li>
+              <li>
+                <i class="ph-duotone ph-database"></i>
+                <span><strong>Data sovereignty</strong> - garden office retains 100% offline master control; cloud receives encrypted read-only summaries.</span>
+              </li>
+              <li>
+                <i class="ph-duotone ph-buildings"></i>
+                <span><strong>Multi-garden overview</strong> - estate groups monitor multiple gardens across Assam &amp; Bengal under a single login.</span>
+              </li>
+              <li>
+                <i class="ph-duotone ph-clock-counter-clockwise"></i>
+                <span><strong>25+ years experience</strong> - built and maintained by Sarbani Associates (Bagdogra). Local engineers always within driving distance.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Client Estate Strip -->
+        <div style="background: rgba(255, 255, 255, 0.05); border: 0.3mm solid rgba(255, 255, 255, 0.12); border-radius: 3.5mm; padding: 3.5mm 5mm; margin-bottom: 4mm;">
+          <div style="font-size: 6.5pt; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--green-light); margin-bottom: 2mm;">Trusted by 20+ Tea Estates Across North Bengal &amp; Assam</div>
+          <div style="display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 1.5mm 4mm; font-size: 7.5pt; color: rgba(255, 255, 255, 0.8); line-height: 1.4;">
+            <div><strong style="color: rgba(255,255,255,0.5); font-size: 6pt; text-transform: uppercase; letter-spacing: 0.06em;">Darjeeling</strong><br/>Simulbarie T.E.</div>
+            <div><strong style="color: rgba(255,255,255,0.5); font-size: 6pt; text-transform: uppercase; letter-spacing: 0.06em;">Dooars</strong><br/>Rheabari, Mogulkata, Rahimpur, Kurti, Looksan</div>
+            <div><strong style="color: rgba(255,255,255,0.5); font-size: 6pt; text-transform: uppercase; letter-spacing: 0.06em;">Assam</strong><br/>Choibari, Chapar, Doolahat</div>
+            <div><strong style="color: rgba(255,255,255,0.5); font-size: 6pt; text-transform: uppercase; letter-spacing: 0.06em;">Terai</strong><br/>Atal, Thanjhora, Naxalbari, Pahargoomiah, Kamalpur</div>
+          </div>
+        </div>
+
+        <!-- Demonstration Card -->
+        <div style="background: rgba(255, 255, 255, 0.06); border: 0.3mm solid rgba(255, 255, 255, 0.15); border-radius: 4mm; padding: 4.5mm 6mm; margin-bottom: 4mm;">
+          <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 4mm;">
+            <div style="flex: 1;">
+              <span class="eyebrow eyebrow--light" style="font-size: 7pt; margin-bottom: 1mm;">Free on-estate demonstration</span>
+              <h3 style="font-family: var(--font-display); font-size: 12pt; font-weight: 700; color: var(--white); margin-bottom: 1.5mm;">
+                See face attendance and smart weighing live on your garden.
+              </h3>
+              <p style="font-size: 8.5pt; color: rgba(255, 255, 255, 0.78); line-height: 1.45; max-width: 125mm;">
+                We bring the smart Bluetooth scale hook and mobile setup directly to your estate. Enroll 20 of your pluckers in 5 minutes, run a live section weighment session, and generate your daily kamjari report on site.
+              </p>
+            </div>
+            <div style="background: white; padding: 2.2mm; border-radius: 3mm; display: flex; flex-direction: column; align-items: center; justify-content: center; width: 23mm; height: 26mm; flex-shrink: 0;">
+              <img src="qr-code.svg" alt="Scan QR Code" style="width: 17mm; height: 17mm; display: block;" />
+              <span style="font-size: 4.2pt; font-weight: 700; color: var(--green-deep); text-transform: uppercase; margin-top: 0.8mm;">Scan for Demo</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Strip -->
+        <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 3mm; background: rgba(0, 0, 0, 0.25); border: 0.3mm solid rgba(255, 255, 255, 0.1); border-radius: 3.5mm; padding: 3mm 5mm; text-align: center;">
+          <div>
+            <div style="font-size: 6.5pt; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--green-light); margin-bottom: 0.8mm;">Call / WhatsApp</div>
+            <div style="font-size: 11pt; font-weight: 800; color: var(--white); letter-spacing: -0.01em;">+91 97341 01330</div>
+          </div>
+          <div>
+            <div style="font-size: 6.5pt; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--green-light); margin-bottom: 0.8mm;">Email Direct</div>
+            <div style="font-size: 9.5pt; font-weight: 700; color: var(--white); margin-top: 0.8mm;">sarbaniassociates@gmail.com</div>
+          </div>
+          <div>
+            <div style="font-size: 6.5pt; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--green-light); margin-bottom: 0.8mm;">Official Website</div>
+            <div style="font-size: 10.5pt; font-weight: 800; color: var(--white); letter-spacing: -0.01em;">gardensuite.in</div>
+          </div>
+        </div>
+
+        <div style="margin-top: 2.5mm; font-size: 6.8pt; color: rgba(255, 255, 255, 0.45); text-align: center;">
+          Sarbani Associates, Bagdogra &bull; Serving Dooars, Terai, Darjeeling &amp; Assam &bull; <em>Many estates keep software details private.</em>
+        </div>
+      </div>
+
+      <div class="ftr ftr--dark">
+        <span>Cloud MIS &bull; 25+ years tea heritage &bull; On-estate demonstration</span>
+        <span>Page 04</span>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
