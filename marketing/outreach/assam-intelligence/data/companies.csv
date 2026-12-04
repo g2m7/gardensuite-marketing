@@ -1,606 +1,923 @@
 company_id,company_name,type,hq_city,hq_address,exclusion_flag,gardens_count
-gs-as-co-001,FATEMABAD TEA ESTATE,Private Limited Company,Baksa,"Baksa, Assam",no,1
-gs-as-co-002,MENOKA TEA ESTATE,Private Limited Company,Baksa,"Baksa, Assam",no,1
-gs-as-co-003,McLeod Russel India Limited,Corporate Conglomerate,Kolkata,"Four Mangoe Lane, Surendra Mohan Ghosh Sarani, Kolkata 700001",yes,16
-gs-as-co-004,BORGAON T.E,Private Limited Company,Biswanath,"Biswanath, Assam",no,1
-gs-as-co-005,KETTELA TEA ESTATE,Private Limited Company,Biswanath,"Biswanath, Assam",no,1
-gs-as-co-006,Amalgamated Plantations Private Limited (Tata),Corporate Conglomerate,Guwahati,"1st Floor, GS Road, Christian Basti, Guwahati, Assam 781005",yes,12
-gs-as-co-007,MAHALUXMI TEA ESTATE,Private Limited Company,Biswanath,"Biswanath, Assam",no,1
-gs-as-co-008,GINGIA,Private Limited Company,Biswanath,"Biswanath, Assam",no,1
-gs-as-co-009,NEWPURUPBARI,Private Limited Company,Biswanath,"Biswanath, Assam",no,1
-gs-as-co-010,NIRMALA T.E,Private Limited Company,Biswanath,"Biswanath, Assam",no,1
-gs-as-co-011,TEZALPATTY TEA ESTATE,Private Limited Company,Biswanath,"Biswanath, Assam",no,1
-gs-as-co-012,SRILA TE,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-013,SUBONG TEA(PRITHVI TEA CO PVT LTD),Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-014,PATHECHERRA TEA ESTATE,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-015,PALLORBUND,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-016,RUKNI TE,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-017,ROSEKANDY TE,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-018,RUTTONPORE TE,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-019,RAHMAN NAGAR,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-020,RAMPORE TE,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-021,POLOI TE,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-022,URRUNABUND TE,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-023,WEST JALINGA TE,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-024,SILCURI,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-025,HILARA TE,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-026,IRINGMARA TEA ESTATE,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-027,INDRAGARH TE,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-028,JATINGA VALLEY TE,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-029,JELLALPORE TEA ESTATE,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-030,JHIRIGHAT TE,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-031,MONIIERKHAL TE,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-032,HATTICHERRA TE,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-033,DWARBUND TE,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-034,DILKHOOSH TE,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-035,DOOLOOGRAM TE,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-036,DOLOO TE,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-037,MADOORA TE,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-038,MARTYCHERRA TE,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-039,LARSINGAH TE,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-040,LABAC,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-041,LAKHIPORE,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-042,KOOMBER TEA ESTATE,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-043,KAILASHPUR TE,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-044,KALLINECHERRA,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-045,KALLINE TE,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-046,KHOREEL TEA ESTATE,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-047,BICRAMPORE T.E.,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-048,BINNAKANDY T.E,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-049,BOROKAI T.E,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-050,BOROJALINGAH T.E.,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-051,BURTOLL T.E,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-052,CHANDIGHAT T.E.,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-053,COOMBERGRAM,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-054,CRAIGPARK T.E.,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-055,DEGUBBER T.E,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-056,DERBY T.E,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-057,DEWAN TE,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-058,BENODNAGAR T.E,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-059,BHUBANDHAR TEA ESTATE,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-060,BHUVANVALLEY,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-061,BAJRANGPUR,Private Limited Company,Cachar,"Cachar, Assam",no,2
-gs-as-co-062,BALACHERRA TE,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-063,ALYNEE & NARAINDHAR,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-064,AMRANAGAR TEA ESTATE,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-065,ARCUTTIPORE TE,Private Limited Company,Cachar,"Cachar, Assam",no,1
-gs-as-co-066,AIDEOBARI TEA ESTATE,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-067,AIDEOPUKHURI TEA ESTATE,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-068,BEHUBOR TE,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-069,BEZBARUAH TEA ESTATE,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-070,BHUYANKHAT,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-071,BARASALI TE,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-072,BARUAKHAT,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-073,DEEPLING TEA ESTATE,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-074,BORPATRA TEA GARDEN,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-075,BORTIMON TE,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-076,BORHAT TEA ESTATE,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-077,CHERIDEO PURBUT T.E,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-078,BEMOLAPUR,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-079,NAHORHABI TEA ESTATE,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-080,KHAGORIJAN TE,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-081,KHONA TE,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-082,MAJIDPUR TEA GARDEN,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-083,KOLAKATA TEA GARDEN,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-084,LAKILY TEA ESTATE,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-085,LAKSHMIJAN,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-086,LUKWAH TE,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-087,MAJIDPUR B TEA GARDEN,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-088,DUBBA,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-089,Sitaram Budhkaran Choukhany & Co.,Private Limited Company,Charaideo,Lahoal Dibrugarh Assam 786010,no,3
-gs-as-co-090,GUWATING,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-091,"HAJUA-KHOOMTAIE G54, G52 (RC-631)",Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-092,HINGRIJAN TEA ESTATE,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-093,HINGRAJAN,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-094,JABOKA TE Q10,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-095,MAJIDPUR (A) PART II TEA ESTATE,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-096,MUTTRAPORE TE Q,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-097,MUKTABARI TEA ESTATE,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-098,NAGAHAT TE,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-099,NAMDANG,Private Limited Company,Charaideo,"Charaideo, Assam",no,2
-gs-as-co-100,NAPUK TE,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-101,SHREELUXMI TEA ESTATE,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-102,SHANTIPUR,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-103,SARUMATHURA TE,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-104,SALKATHONI,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-105,RATANPUR TE,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-106,RANGCHALLI,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-107,RAIDANG,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-108,RONGBARI,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-109,OUGURIJAN,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-110,SUFFRY TEA ESTATE Q,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-111,SUNDARPUR TEA ESTATE,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-112,SUNTOK TEA ESTATE,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-113,TAIRAI,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-114,SOONITPUR TEA ESTATE,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-115,SONARIE,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-116,TINGALIBAM T.E,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-117,TIMON TE,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
-gs-as-co-118,TONGANI TEA ESTATE,Private Limited Company,Darrang,"Darrang, Assam",no,1
-gs-as-co-119,CHIKONMATI,Private Limited Company,Darrang,"Darrang, Assam",no,1
-gs-as-co-120,BARGARA,Private Limited Company,Darrang,"Darrang, Assam",no,1
-gs-as-co-121,CHOIBARI TEA ESTATE,Private Limited Company,Dhubri,"Dhubri, Assam",no,1
-gs-as-co-122,CHAPAR,Private Limited Company,Dhubri,"Dhubri, Assam",no,1
-gs-as-co-123,KRISHNAKALI TEA ESTATE,Private Limited Company,Dhubri,"Dhubri, Assam",no,1
-gs-as-co-124,"MOHMORA UNIT-II, DEKHARI TEA ESTATE, C/O MAYUR PLANTATION",Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-125,KORANGANI,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-126,LAHOALBARI,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-127,LENGRAI,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-128,MAHABIR,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-129,Assam Company India Limited (BRS Group),Corporate Conglomerate,Guwahati,"Greenwood Tea Estate, Dibrugarh / GS Road Guwahati",yes,10
-gs-as-co-130,MANABARI,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-131,MAUD TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-132,MADHUTING TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-133,MADHUBAN,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-134,MAHABIRBARI,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-135,MANCOTTA,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-136,MADARKHAT,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-137,Andrew Yule & Company Limited (Govt of India),Corporate Conglomerate,Kolkata,"Yule House, 8 Dr. Rajendra Prasad Sarani, Kolkata 700001",yes,7
-gs-as-co-138,Apeejay Tea Limited (Assam Frontier),Corporate Conglomerate,Kolkata,"Apeejay House, 15 Park Street, Kolkata 700016",yes,3
-gs-as-co-139,KHANIKAR,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-140,KAMAKHYA CHA BAGICHA,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-141,KENDUGURI,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-142,TRIVENI TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-143,KAILASHPUR TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-144,Jainex Tea Company Private Limited,Private Limited Company,Dibrugarh,Naharkatia Assam 786610,no,3
-gs-as-co-145,PRAKASH PRATISTHAN TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-146,HELENBARI TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-147,KATHALGURI,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-148,KANJIBARI TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-149,CHOWDUNG TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-150,DESAM TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-151,ESSEL BIO RESEARCH PLANTATION (DEKHARI),Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-152,BIJLI BARI TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-153,BIPINBAG TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-154,BHAGATRAM TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-155,BALIMARA TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-156,BAUGHPARA,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-157,BALIJAN(H) TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-158,BARBARI TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-159,BASANTIBARI TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-160,BALIJAN NORTH TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-161,MAYAJAN TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-162,BHAJONI TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-163,BHARTIA TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-164,AGARWAL,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-165,AHMEDY TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-166,ALIMUR PLANT PVT LTD,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-167,MEGHA,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-168,ARUNSHREE TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-169,ASITPUR TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-170,APARNA TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-171,Pratul Kumar Phukan proprietorship,Proprietorship / Family Estate,Dibrugarh,Rajgarh Assam,no,1
-gs-as-co-172,Current ownership unverified,Private Limited Company,Dibrugarh,Hoogrijan Assam - PIN pending,yes,2
-gs-as-co-173,SHYAMMURTI,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-174,TODI,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-175,SEALKOTEE TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-176,SESSA K,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-177,SEPON TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-178,SATKARTAR,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-179,SAINAGAR,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-180,Satyanarayan Tea Company Private Limited,Private Limited Company,Dibrugarh,Naharkatia Assam 786610,yes,1
-gs-as-co-181,Sudip Chandra Bagchi proprietorship,Proprietorship / Family Estate,Dibrugarh,Namrup / Mancotta Road Assam 786001,no,1
-gs-as-co-182,Sarojini Tea Co Pvt Ltd,Private Limited Company,Dibrugarh,Kartik Para RKB Path Dibrugarh Assam 786001,no,1
-gs-as-co-183,SINGLIJAN K,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-184,ZALONI,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-185,HATIGARH TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,2
-gs-as-co-186,UMATARA,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-187,SHREE GANGA TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-188,Udalguri Tea Company Private Limited,Private Limited Company,Dibrugarh,Panitola Dibrugarh Assam 786183,no,1
-gs-as-co-189,PARBATIPUR,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,2
-gs-as-co-190,Phukenbari Tea Co. Pvt. Ltd.,Private Limited Company,Dibrugarh,Bagchipara Mancotta Road Dibrugarh Assam 786001,no,1
-gs-as-co-191,Bishmile Industry partnership,Private Limited Company,Dibrugarh,Chabua Assam 786184,no,1
-gs-as-co-192,RUNGLITING,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-193,PURSOTTAM,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-194,RADHESHYAM TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-195,RAJAH ALLI,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-196,RAMJI MOHAN,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-197,NAHORKUTIA A,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-198,NANDANBAN TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-199,MUKUL,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-200,MULCHANDBAG,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-201,NILMONI,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-202,MANOJKUNJ TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-203,NEW PARBOTIPUR,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-204,NEW SADASIVA,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-205,HIMALAYA TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-206,HUKANPUKRI TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-207,IDA TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-208,MOHUNBAREE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-209,JOONKTOLLEE TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-210,JALANNAGAR,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-211,JALANNAGAR SOUTH,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-212,HATIJAN TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-213,HATKHOLA TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-214,HARISHPUR TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-215,Goneshbari Tea Company Private Limited,Private Limited Company,Dibrugarh,Goneshbari Tea Factory area,yes,1
-gs-as-co-216,GITANAGAR TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-217,Ghooronia Tea Company Private Limited,Private Limited Company,Dibrugarh,Dibrugarh Assam,no,1
-gs-as-co-218,ETHELWOLD TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-219,DOOLIA TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-220,OUPHULIA,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-221,DULIABAM TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-222,Durgapur Tea Company partnership,Private Limited Company,Dibrugarh,H.S. Road Dibrugarh Assam 786001,no,1
-gs-as-co-223,DILLI TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-224,DIROIBAM TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-225,DIRAI TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-226,DINJOYE AND MAHABIRBARI TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-227,DIRIAL TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-228,TELOIJAN,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-229,Longboi Tea Company Private Limited,Private Limited Company,Dibrugarh,Rajgarh Assam,yes,1
-gs-as-co-230,SOURABH A/F,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-231,TAMULBARI TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-232,TARINIPUR TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-233,SURAJ TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-234,SURABHI PLANTATIONS,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-235,SURESHNAGAR TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
-gs-as-co-236,GUNJUNG TEA ESTATE,Private Limited Company,Dima Hasao,"Dima Hasao, Assam",no,1
-gs-as-co-237,KOPILI TE,Private Limited Company,Dima Hasao,"Dima Hasao, Assam",no,1
-gs-as-co-238,MAIJONGA TEA ESTATE,Private Limited Company,Goalpara,"Goalpara, Assam",no,1
-gs-as-co-239,SIMLITOLA,Private Limited Company,Goalpara,"Goalpara, Assam",no,1
-gs-as-co-240,SHYAMRAIPORE,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-241,WOKA T.E,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-242,UDAYAN TE,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-243,RUNGAJAUN TE,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-244,SENGAJAN,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-245,RENGMA,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-246,RADHABARI,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-247,PROBHAKAR T.E. NEG-546,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-248,RUNGAMATTY,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-249,PABHOJAN TE,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-250,OATING TEA ESTATE,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-251,GOVINDAPUR TEA ESTATE,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-252,GOLAGHAT TE,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-253,HATHIKULI TEA ESTATE,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-254,HALMIRA ESTATE TEA PVT. LTD,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-255,HALMIRAMOOK TE,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-256,DIGHLIHULA TE,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-257,DUKENHENGRA TEA ESATAE,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-258,DOLAGURI TEA ESTATE,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-259,FURKATING TEA ESTATE,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-260,JAMGURI TEA ESTATEI,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-261,MOHEEMA,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-262,NEETINNAGAR T.E,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-263,NEGHERITING,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-264,NILGIRI TEA ESTATE,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-265,NANDAPUR,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-266,NAHORBARI TEA ESTATE,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-267,NAHORJAN TE,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-268,MANI,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-269,MARANGI,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-270,MAHALAXMI TEA ESTATE,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-271,KRISHNA TE,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-272,LATTAKOOJAN TE,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-273,KATHONI,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-274,KOOPAHUATING TEA ESTATE,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-275,ANANDAPUR,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-276,ATHABARI TEA ESTATE,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-277,MESSAMARA,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-278,METHONI TE,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-279,ABHOYJAN TEA ESTATE,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-280,BEHORA TEA ESTATE,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-281,BALIJAN TEA ESTATE,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-282,BANWARIPUR T.E,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-283,BHAGWAN T.E.,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-284,BHOGADABARI TE,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-285,BORTING TE,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-286,BOGIDHOLA TEA ESTATE (LOCKOUT SINCE,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-287,BOGIJAN TEA ESTATE,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-288,BUKHIAL TEA ESTATE,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-289,DALOWJAN TE,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-290,SOCKIETING TE,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-291,BIJULEE TEA ESTATE NEG-699,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-292,TILOTTAMA,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-293,RAJABARI TEA ESTATE,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
-gs-as-co-294,SOUTH CACHAR TE,Private Limited Company,Hailakandi,"Hailakandi, Assam",no,1
-gs-as-co-295,SULTANICHERA,Private Limited Company,Hailakandi,"Hailakandi, Assam",no,1
-gs-as-co-296,CHANDYPORE T.E,Private Limited Company,Hailakandi,"Hailakandi, Assam",no,1
-gs-as-co-297,Debendra Tea and Company Private Limited,Private Limited Company,Hailakandi,No 1 Chotahapjan Assam,no,1
-gs-as-co-298,CUTLACHERRA T.E.,Private Limited Company,Hailakandi,"Hailakandi, Assam",no,1
-gs-as-co-299,BURNIE BRAES T.E,Private Limited Company,Hailakandi,"Hailakandi, Assam",no,1
-gs-as-co-300,BUNDOOKMARA T.E,Private Limited Company,Hailakandi,"Hailakandi, Assam",no,1
-gs-as-co-301,AENAKHALL T.E.,Private Limited Company,Hailakandi,"Hailakandi, Assam",no,1
-gs-as-co-302,LALLAMOOKH TEA ESTATE,Private Limited Company,Hailakandi,"Hailakandi, Assam",no,1
-gs-as-co-303,LALLACHERRA,Private Limited Company,Hailakandi,"Hailakandi, Assam",no,1
-gs-as-co-304,KUNCHUNPORE TE,Private Limited Company,Hailakandi,"Hailakandi, Assam",no,1
-gs-as-co-305,KOYAH TEA ESTATE,Private Limited Company,Hailakandi,"Hailakandi, Assam",no,1
-gs-as-co-306,MANIPUR TE,Private Limited Company,Hailakandi,"Hailakandi, Assam",no,1
-gs-as-co-307,NARSINGPORE TE,Private Limited Company,Hailakandi,"Hailakandi, Assam",no,1
-gs-as-co-308,DHOLAI TEA GARDEN,Private Limited Company,Hailakandi,"Hailakandi, Assam",no,1
-gs-as-co-309,ROOPACHERA TE,Private Limited Company,Hailakandi,"Hailakandi, Assam",no,1
-gs-as-co-310,UMESH TE,Private Limited Company,Hailakandi,"Hailakandi, Assam",no,1
-gs-as-co-311,VERNERPUR TE,Private Limited Company,Hailakandi,"Hailakandi, Assam",no,1
-gs-as-co-312,UMABARI T.E,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-313,TYROON T.E,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-314,UDAYJYOTI(RANGDOI T.P),Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-315,SINGORIJAN TE,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-316,SAMAGURI TE,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-317,SANGSUA,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-318,SELENG,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-319,TOCKLAI TEA ESTATE,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-320,NORTH BORSAIKOTA TEA ESTATE NO.,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-321,PADAM,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-322,SOUTH BORSAIKOTA TEA ESTATE,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-323,RAJABARI TE,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-324,RANGAJAN,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-325,RAMKONG,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-326,DURGABARI,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-327,DUFLATING TE,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-328,GABROOPURBAT TE,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-329,GATOONGA T E,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-330,HAROCHARAI TEA ESTATE,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-331,HEELEAKAH TE,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-332,GOHAINBAREE TE,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-333,GOBINDAPORE & BIJLEEJAN,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-334,GREEN VIEW,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-335,NAGANIJAN,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-336,NARAYANPUR & BHOWANIPUR,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-337,NEW SONWAL TEA ESTATE,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-338,NEW SAMAGURI,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-339,MONOMOY TEA ESTATE,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-340,MOABUND DIVISION (BEHORA TEA ESTATE),Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-341,JAGDUAR T.E.,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-342,JADAVPUR,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-343,JOGIBHETA TEA ESTATE,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-344,HOLONGAJAN TEA ESTATE,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-345,MADHOOPUR,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-346,PURANIMATI TEA PLANTATIONS PVT.LTD.,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-347,KONIKOR-DALLIM TEA ESTATE,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-348,KUHUM,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-349,KOTALGOORIE TE T3,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-350,LAKHIBARI TE,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-351,LETEKOOJAN,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-352,LOHPOHIA TEA ESTATE,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-353,KAKADONGA TEA STATE,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-354,KAMALPUR,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-355,KAMARBAND TEA ESTATE,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-356,KASOJAN,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-357,MELENG TEA ESTATE,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-358,MEZENGAH,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-359,AKHOIDESSA TEA ESTATE,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-360,BAGHSONG TEA ESTATE,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-361,BAHANI TEA ESTATE,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-362,BARUAHJAN TE,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-363,BAMUNIBARI,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-364,BORBHETA TEA ESTATE,Private Limited Company,Jorhat,"Jorhat, Assam",no,2
-gs-as-co-365,BORHOLLA TEA ESTATE,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-366,BOISAHABI TE,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-367,BOSABARI TEA ESTATE,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-368,BOIDEHA TE,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-369,BOKAHOLA,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-370,BOLOMA TEA ESTATE,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-371,CHENIJAN,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-372,CHAPAJAN,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-373,CHETIABARI,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-374,DAHINGEAPAR,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-375,DAMAYANTI TEA ESTATE,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-376,CINNAMARA TEA ESTATE,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-377,SWARNAPUR,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-378,SYEDBARI,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-379,SYCOTTA TEA ESTATE,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-380,SOLALBARI,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-381,SOCKLATINGA,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-382,SORAIPANI,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-383,SOTAI,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-384,TIRUAL T.E,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-385,TIPOMIA,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-386,TENGALBARIE,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-387,TEOK TEA ESTATE,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
-gs-as-co-388,SONAPUR TEA ESTATE,Private Limited Company,Kamrup,"Kamrup, Assam",no,1
-gs-as-co-389,BARDUAR TEA ESTATE,Private Limited Company,Kamrup,"Kamrup, Assam",no,1
-gs-as-co-390,RANI TEA ESTATE,Private Limited Company,Kamrup,"Kamrup, Assam",no,1
-gs-as-co-391,BHAGAWATI TEA ESTATE,Private Limited Company,Karbi Anglong,"Karbi Anglong, Assam",no,1
-gs-as-co-392,LAHORIJAN & NIRMAL KUMAR,Private Limited Company,Karbi Anglong,"Karbi Anglong, Assam",no,1
-gs-as-co-393,MAA SURJEE NEG-1117,Private Limited Company,Karbi Anglong,"Karbi Anglong, Assam",no,1
-gs-as-co-394,DEOPANI TEA ESTATE,Private Limited Company,Karbi Anglong,"Karbi Anglong, Assam",no,2
-gs-as-co-395,BHAWANI TEA ESTATE NEG-492,Private Limited Company,Karbi Anglong,"Karbi Anglong, Assam",no,1
-gs-as-co-396,BOKAJAN TEA ESTATE,Private Limited Company,Karbi Anglong,"Karbi Anglong, Assam",no,1
-gs-as-co-397,BANASPATY TEA ESTATE,Private Limited Company,Karbi Anglong,"Karbi Anglong, Assam",no,1
-gs-as-co-398,BARPATHAR TEA ESTATE,Private Limited Company,Karbi Anglong,"Karbi Anglong, Assam",no,1
-gs-as-co-399,AMBA TEA ESTATE NEG-398,Private Limited Company,Karbi Anglong,"Karbi Anglong, Assam",no,1
-gs-as-co-400,NIRJA TEA ESTATE NEG-1118,Private Limited Company,Karbi Anglong,"Karbi Anglong, Assam",no,1
-gs-as-co-401,DHANSERI TEA ESTATE,Private Limited Company,Karbi Anglong,"Karbi Anglong, Assam",no,1
-gs-as-co-402,RAMANUGGER,Private Limited Company,Karbi Anglong,"Karbi Anglong, Assam",no,1
-gs-as-co-403,RANGSALI,Private Limited Company,Karbi Anglong,"Karbi Anglong, Assam",no,1
-gs-as-co-404,SAKAMBARI NEG-,Private Limited Company,Karbi Anglong,"Karbi Anglong, Assam",no,1
-gs-as-co-405,SOBHANESWARI,Private Limited Company,Karbi Anglong,"Karbi Anglong, Assam",no,1
-gs-as-co-406,SREE BEHULLA TE,Private Limited Company,Karimganj,"Karimganj, Assam",no,1
-gs-as-co-407,SEPHANJURI BHEEL TE,Private Limited Company,Karimganj,"Karimganj, Assam",no,1
-gs-as-co-408,SINGLACHERRA,Private Limited Company,Karimganj,"Karimganj, Assam",no,1
-gs-as-co-409,SHONAICHERRA TE,Private Limited Company,Karimganj,"Karimganj, Assam",no,1
-gs-as-co-410,RABBANIA TE,Private Limited Company,Karimganj,"Karimganj, Assam",no,1
-gs-as-co-411,RAJARAMPORE,Private Limited Company,Karimganj,"Karimganj, Assam",no,1
-gs-as-co-412,PROMODENAGAR TE,Private Limited Company,Karimganj,"Karimganj, Assam",no,1
-gs-as-co-413,PATHINI TEA ESTATE,Private Limited Company,Karimganj,"Karimganj, Assam",no,1
-gs-as-co-414,DURGANAGAR TE,Private Limited Company,Karimganj,"Karimganj, Assam",no,1
-gs-as-co-415,DULLABCHERRA TE,Private Limited Company,Karimganj,"Karimganj, Assam",no,1
-gs-as-co-416,GOOMBIRA,Private Limited Company,Karimganj,"Karimganj, Assam",no,1
-gs-as-co-417,HATTIKHIRA TE,Private Limited Company,Karimganj,"Karimganj, Assam",no,1
-gs-as-co-418,ISABHEEL TEA ESTATE,Private Limited Company,Karimganj,"Karimganj, Assam",no,1
-gs-as-co-419,JALALNAGAR,Private Limited Company,Karimganj,"Karimganj, Assam",no,1
-gs-as-co-420,AYLABARI TEA ESTATE,Private Limited Company,Karimganj,"Karimganj, Assam",no,1
-gs-as-co-421,BAITAKHAL TE,Private Limited Company,Karimganj,"Karimganj, Assam",no,1
-gs-as-co-422,BHUBRIGHAT,Private Limited Company,Karimganj,"Karimganj, Assam",no,1
-gs-as-co-423,BIDYANAGAR T.E.,Private Limited Company,Karimganj,"Karimganj, Assam",no,1
-gs-as-co-424,CHARGOLA VELLY T.E.,Private Limited Company,Karimganj,"Karimganj, Assam",no,1
-gs-as-co-425,CHARGOLA T.E.,Private Limited Company,Karimganj,"Karimganj, Assam",no,1
-gs-as-co-426,MADANPUR TE,Private Limited Company,Karimganj,"Karimganj, Assam",no,1
-gs-as-co-427,MANIKNAGAR TE,Private Limited Company,Karimganj,"Karimganj, Assam",no,1
-gs-as-co-428,LONGAI TE,Private Limited Company,Karimganj,"Karimganj, Assam",no,1
-gs-as-co-429,KALINAGAR T.E.,Private Limited Company,Karimganj,"Karimganj, Assam",no,1
-gs-as-co-430,KOKRAJHAR TE,Private Limited Company,Kokrajhar,"Kokrajhar, Assam",no,1
-gs-as-co-431,DALOABARI TEA ESTATE,Private Limited Company,Kokrajhar,"Kokrajhar, Assam",no,1
-gs-as-co-432,BANGLABARI TEA ESTATE,Private Limited Company,Kokrajhar,"Kokrajhar, Assam",no,1
-gs-as-co-433,MORNAI TEA ESTATE,Private Limited Company,Kokrajhar,"Kokrajhar, Assam",no,1
-gs-as-co-434,HARMUTTY TEA ESTATE,Private Limited Company,Lakhimpur,"Lakhimpur, Assam",no,1
-gs-as-co-435,DOOLAHAT TEA ESTATE,Private Limited Company,Lakhimpur,"Lakhimpur, Assam",no,1
-gs-as-co-436,SILONIBARI TEA ESTATE,Private Limited Company,Lakhimpur,"Lakhimpur, Assam",no,1
-gs-as-co-437,SEAJULI,Private Limited Company,Lakhimpur,"Lakhimpur, Assam",no,1
-gs-as-co-438,ANANDA TEA ESTATE,Private Limited Company,Lakhimpur,"Lakhimpur, Assam",no,1
-gs-as-co-439,CINNATOLLIAH TEA GARDEN,Private Limited Company,Lakhimpur,"Lakhimpur, Assam",no,1
-gs-as-co-440,DEJOO TEA ESTATE,Private Limited Company,Lakhimpur,"Lakhimpur, Assam",no,1
-gs-as-co-441,BORDEOBAM TEA ESTATE,Private Limited Company,Lakhimpur,"Lakhimpur, Assam",no,1
-gs-as-co-442,KOILAMARI TEA ESTATE,Private Limited Company,Lakhimpur,"Lakhimpur, Assam",no,1
-gs-as-co-443,MADHUPUR,Private Limited Company,Lakhimpur,"Lakhimpur, Assam",no,1
-gs-as-co-444,GOPAL KRISHNA TEA ESTATE,Private Limited Company,Morigaon,"Morigaon, Assam",no,1
-gs-as-co-445,DHONTOLA,Private Limited Company,Nagaon,"Nagaon, Assam",no,1
-gs-as-co-446,JIAJURI,Private Limited Company,Nagaon,"Nagaon, Assam",no,1
-gs-as-co-447,SECONEE,Private Limited Company,Nagaon,"Nagaon, Assam",no,1
-gs-as-co-448,SAGMOOTEA TEA ESTATE,Private Limited Company,Nagaon,"Nagaon, Assam",no,1
-gs-as-co-449,RANGOLOO TE,Private Limited Company,Nagaon,"Nagaon, Assam",no,1
-gs-as-co-450,MATIAPAHAR,Private Limited Company,Nagaon,"Nagaon, Assam",no,1
-gs-as-co-451,KOLIABUR TEA ESTATE,Private Limited Company,Nagaon,"Nagaon, Assam",no,1
-gs-as-co-452,LOONGSOONG TE,Private Limited Company,Nagaon,"Nagaon, Assam",no,1
-gs-as-co-453,KHANAJAN TEA ESTATE,Private Limited Company,Nagaon,"Nagaon, Assam",no,1
-gs-as-co-454,KHATOON TE,Private Limited Company,Nagaon,"Nagaon, Assam",no,1
-gs-as-co-455,BORPANI,Private Limited Company,Nagaon,"Nagaon, Assam",no,1
-gs-as-co-456,BURRAPAHAR,Private Limited Company,Nagaon,"Nagaon, Assam",no,1
-gs-as-co-457,DEJOO VALLEY T.E,Private Limited Company,Nagaon,"Nagaon, Assam",no,1
-gs-as-co-458,CHAPANALA TEA ESTATE,Private Limited Company,Nagaon,"Nagaon, Assam",no,1
-gs-as-co-459,AMSOI TEA ESTATE,Private Limited Company,Nagaon,"Nagaon, Assam",no,1
-gs-as-co-460,AMLUCKIE TEA ESTATE,Private Limited Company,Nagaon,"Nagaon, Assam",no,1
-gs-as-co-461,SUKANJURI TEA ESTATE,Private Limited Company,Nagaon,"Nagaon, Assam",no,1
-gs-as-co-462,PATHALIPAM TEA ESTATE,Private Limited Company,Lakhimpur,"Lakhimpur, Assam",no,1
-gs-as-co-463,NYEIJONG TE,Private Limited Company,Sivasagar,"Sivasagar, Assam",no,1
-gs-as-co-464,RAJA BARRIE TEA ESTATE,Private Limited Company,Sivasagar,"Sivasagar, Assam",no,1
-gs-as-co-465,MOHOKUTIE TEA ESTATE,Private Limited Company,Sivasagar,"Sivasagar, Assam",no,1
-gs-as-co-466,MODINAGAR TE,Private Limited Company,Sivasagar,"Sivasagar, Assam",no,1
-gs-as-co-467,MORE TEA ESTATE,Private Limited Company,Sivasagar,"Sivasagar, Assam",no,1
-gs-as-co-468,DOOMURDULLUNG,Private Limited Company,Sivasagar,"Sivasagar, Assam",no,1
-gs-as-co-469,GELAKEY,Private Limited Company,Sivasagar,"Sivasagar, Assam",no,1
-gs-as-co-470,GOSSAINBARI TEA ESTATE,Private Limited Company,Sivasagar,"Sivasagar, Assam",no,1
-gs-as-co-471,AMGOORIE F,Private Limited Company,Sivasagar,"Sivasagar, Assam",no,1
-gs-as-co-472,ATTABARRIE TEA ESTATE,Private Limited Company,Sivasagar,"Sivasagar, Assam",no,1
-gs-as-co-473,BEHUBOR TEA ESTATE,Private Limited Company,Sivasagar,"Sivasagar, Assam",no,1
-gs-as-co-474,BORBAM TEA GARDEN F,Private Limited Company,Sivasagar,"Sivasagar, Assam",no,1
-gs-as-co-475,SHREE JOYA CHA BAGAN PVT LTD.,Private Limited Company,Sivasagar,"Sivasagar, Assam",no,1
-gs-as-co-476,BIHUBARI TEA ESTATE,Private Limited Company,Sivasagar,"Sivasagar, Assam",no,1
-gs-as-co-477,MADOORIE,Private Limited Company,Sivasagar,"Sivasagar, Assam",no,1
-gs-as-co-478,SREE SIBBARI TEA ESTATE,Private Limited Company,Sivasagar,"Sivasagar, Assam",no,1
-gs-as-co-479,THOWRA,Private Limited Company,Sivasagar,"Sivasagar, Assam",no,1
-gs-as-co-480,TIOK TEA ESTATE,Private Limited Company,Sivasagar,"Sivasagar, Assam",no,1
-gs-as-co-481,MASKARA TEA ESTATE,Private Limited Company,Sivasagar,"Sivasagar, Assam",no,1
-gs-as-co-482,MACKEYPORE TEA ESTATE,Private Limited Company,Sivasagar,"Sivasagar, Assam",no,1
-gs-as-co-483,KRISHNABEHARI TEA ESTATE,Private Limited Company,Sivasagar,"Sivasagar, Assam",no,1
-gs-as-co-484,BORAHI TE,Private Limited Company,Sivasagar,"Sivasagar, Assam",no,1
-gs-as-co-485,BANAMALIE,Private Limited Company,Sivasagar,"Sivasagar, Assam",no,1
-gs-as-co-486,ATALPUKHRI,Private Limited Company,Sivasagar,"Sivasagar, Assam",no,1
-gs-as-co-487,HANUMANBAG TE,Private Limited Company,Sivasagar,"Sivasagar, Assam",no,1
-gs-as-co-488,RAJMAI TEA ESTATE,Private Limited Company,Sivasagar,"Sivasagar, Assam",no,1
-gs-as-co-489,RUPAJULI T.E.,Private Limited Company,Sonitpur,"Sonitpur, Assam",no,1
-gs-as-co-490,NOORBARI T.E,Private Limited Company,Sonitpur,"Sonitpur, Assam",no,1
-gs-as-co-491,PANBARI,Private Limited Company,Sonitpur,"Sonitpur, Assam",no,1
-gs-as-co-492,PABHOI,Private Limited Company,Sonitpur,"Sonitpur, Assam",no,1
-gs-as-co-493,PHULBARI D,Private Limited Company,Sonitpur,"Sonitpur, Assam",no,1
-gs-as-co-494,SAPOI,Private Limited Company,Sonitpur,"Sonitpur, Assam",no,1
-gs-as-co-495,SESSA,Private Limited Company,Sonitpur,"Sonitpur, Assam",no,1
-gs-as-co-496,TOPIA,Private Limited Company,Sonitpur,"Sonitpur, Assam",no,1
-gs-as-co-497,SINGRI,Private Limited Company,Sonitpur,"Sonitpur, Assam",no,1
-gs-as-co-498,SHYAMGURI,Private Limited Company,Sonitpur,"Sonitpur, Assam",no,1
-gs-as-co-499,TULIP T.E,Private Limited Company,Sonitpur,"Sonitpur, Assam",no,1
-gs-as-co-500,HARCHURAH,Private Limited Company,Sonitpur,"Sonitpur, Assam",no,1
-gs-as-co-501,HIRAJULI,Private Limited Company,Sonitpur,"Sonitpur, Assam",no,1
-gs-as-co-502,GHOIRALLIE T.E.,Private Limited Company,Sonitpur,"Sonitpur, Assam",no,1
-gs-as-co-503,DURRUNG,Private Limited Company,Sonitpur,"Sonitpur, Assam",no,1
-gs-as-co-504,DHENDAI T.E,Private Limited Company,Sonitpur,"Sonitpur, Assam",no,1
-gs-as-co-505,DHULAPADUNG T.E,Private Limited Company,Sonitpur,"Sonitpur, Assam",no,1
-gs-as-co-506,HOOGRAJULI,Private Limited Company,Sonitpur,"Sonitpur, Assam",no,1
-gs-as-co-507,NILPUR,Private Limited Company,Sonitpur,"Sonitpur, Assam",no,1
-gs-as-co-508,NARAYANPUR,Private Limited Company,Sonitpur,"Sonitpur, Assam",no,1
-gs-as-co-509,MONMOHINIPUR,Private Limited Company,Sonitpur,"Sonitpur, Assam",no,1
-gs-as-co-510,BARGANG T.E,Private Limited Company,Sonitpur,"Sonitpur, Assam",no,1
-gs-as-co-511,Baghbari Tea Company Private Limited,Private Limited Company,Sonitpur,Lunpuria Bangali Gaon / Panitola Assam,no,2
-gs-as-co-512,BAMGAON,Private Limited Company,Sonitpur,"Sonitpur, Assam",no,1
-gs-as-co-513,BELSERI T.E,Private Limited Company,Sonitpur,"Sonitpur, Assam",no,1
-gs-as-co-514,BHOLAGURI T.E,Private Limited Company,Sonitpur,"Sonitpur, Assam",no,1
-gs-as-co-515,BORJULI T.E,Private Limited Company,Sonitpur,"Sonitpur, Assam",no,1
-gs-as-co-516,BORCHOLA T.E,Private Limited Company,Sonitpur,"Sonitpur, Assam",no,1
-gs-as-co-517,Goodricke Group Limited,Corporate Conglomerate,Kolkata,"Camellia House, 14 Gurusaday Road, Kolkata 700019",yes,4
-gs-as-co-518,BORMAH JAN,Private Limited Company,Sonitpur,"Sonitpur, Assam",no,1
-gs-as-co-519,CHARDWAR,Private Limited Company,Sonitpur,"Sonitpur, Assam",no,1
-gs-as-co-520,DEKORAI T.E,Private Limited Company,Sonitpur,"Sonitpur, Assam",no,1
-gs-as-co-521,KOLONY T.E,Private Limited Company,Sonitpur,"Sonitpur, Assam",no,1
-gs-as-co-522,MANOBAG,Private Limited Company,Sonitpur,"Sonitpur, Assam",no,1
-gs-as-co-523,TINKHARIA T.E,Private Limited Company,Sonitpur,"Sonitpur, Assam",no,1
-gs-as-co-524,TEZPORE AND GOGRA T.E,Private Limited Company,Sonitpur,"Sonitpur, Assam",no,1
-gs-as-co-525,SOGRA,Private Limited Company,Sonitpur,"Sonitpur, Assam",no,1
-gs-as-co-526,SONABHEEL,Private Limited Company,Sonitpur,"Sonitpur, Assam",no,1
-gs-as-co-527,SONAJULI,Private Limited Company,Sonitpur,"Sonitpur, Assam",no,1
-gs-as-co-528,TARA TEA ESTATE,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-529,TALUP TEA ESTATE J,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-530,Sookerating Tea Estate Private Limited,Private Limited Company,Tinsukia,Doomdooma Assam 786151,no,1
-gs-as-co-531,SREE KRISHNA ESTATE,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-532,TIPAM,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-533,TINGAMIRA,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-534,MARGHERITA T.E.,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-535,MANOHARPUR TEA ESTATE,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-536,MALIRAMPUR,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-537,MANGALAM,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-538,KOOMSONG,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-539,KONAPATHAR,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-540,Lankashi Tea and Seed Estates Private Limited,Private Limited Company,Tinsukia,Makum Junction Tinsukia Assam 786170,yes,1
-gs-as-co-541,LIMBUGURI TEA ESTATE,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-542,LEDO T.E,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-543,KEYHUNG TEA ESTATE,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-544,Ghanashyam Lahoti proprietorship,Proprietorship / Family Estate,Tinsukia,Doomdooma / Tinsukia Assam,no,1
-gs-as-co-545,KHETOJAN,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-546,KHOBONG TEA ESTATE,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-547,J.N. Sarma and other HUF legal heirs,Private Limited Company,Tinsukia,Buridihing Khatangpani P.O. Pengaree Tinsukia Assam 786176,yes,1
-gs-as-co-548,KISSNESS,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-549,Warren Tea Limited,Corporate Conglomerate,Kolkata,"Suvira House, 4B Hungerford Street, Kolkata 700017",yes,5
-gs-as-co-550,DEAMOOLIE TEA ESTATE,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-551,DHANUKA TEA ESTATE,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-552,DHONJAN TEA ESTATE,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-553,DHELAKHAT TEA ESTATE,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-554,DHOLLA TEA ESTATE,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-555,CATO TEA & SEED,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-556,DAIMUKHIA TEA ESTATE,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-557,CHOTA TINGRAI TEA ESTATE,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-558,CHARALI TEA & TEA SEED ESTATE,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-559,Chandmari Tea Co Pvt Ltd,Private Limited Company,Tinsukia,Borguri Assam 786126,no,1
-gs-as-co-560,CHOKHANI TEA & TEA SEED,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-561,BRAHMAJAN TEA ESTATE,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-562,BUDLABETA TEA ESTATE J,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-563,BORDUBI TEA ESTATE D,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-564,BOGAPANI TEA ESTATE,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-565,BHERJAN TEA ESTATE,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-566,BEESAKOPIE TEA ESTATE,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-567,BAZALONI TEA ESTATE,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-568,Dhunseri Tea & Industries Limited,Corporate Conglomerate,Kolkata,"Dhunseri House, 4A Woodburn Park, Kolkata 700020",yes,2
-gs-as-co-569,BAGHJAN TEA ESTATE G,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-570,ALAKANANDA TEA ESTATE,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-571,AMBIKA TEA ESTATE,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-572,The Ananda Bag Tea Company Limited,Private Limited Company,Tinsukia,Makum Junction Assam 786170,yes,1
-gs-as-co-573,ANANDAPOOR TEA ESTATE,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-574,NILIMA,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-575,HOLLONGHABI TEA ESTATE,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-576,HOKONGURI TEA ESTATE,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-577,ITAKHOOLI TEA ESTATE D,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-578,Balabux Laxmi Narayan partnership - current group fit unresolved,Private Limited Company,Tinsukia,Rungagora Road Tinsukia Assam 786125,yes,2
-gs-as-co-579,JALPUNIA TEA ESTATE,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-580,DIROK TEA ESTATE,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-581,Gangabari Tea Company Private Limited,Private Limited Company,Tinsukia,Chotahapjan Assam,yes,1
-gs-as-co-582,HANUMAN TEA ESTATE,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-583,GOHAIN TEA ESTATE,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-584,Gillapukri Tea Company Limited,Private Limited Company,Tinsukia,Borguri Assam 786126,yes,1
-gs-as-co-585,VISHNU TEA ESTATE,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-586,TONGANAGAON T.E,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-587,TIPPUK,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-588,SEWPUR TEA ESTATE,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-589,SEWALI,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-590,Segunbari Tea Company Limited,Private Limited Company,Tinsukia,Margherita Assam,yes,1
-gs-as-co-591,SAVITRI TEA ESTATE,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-592,Sankar Tea Company Private Limited,Private Limited Company,Tinsukia,Saikhowaghat / Dholla Assam 786154,yes,1
-gs-as-co-593,SAMDANG TEA ESTATE,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-594,SAPORTOLI TEA ESTATE,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-595,Sadasiva Tea Company Private Limited,Private Limited Company,Tinsukia,Tinsukia Assam,no,1
-gs-as-co-596,FATHEPUR TEA COMPANY,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-597,PHILLOBARI D,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-598,PATKAI,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-599,RAIDANG TEA ESTATE,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-600,PARSURAM (SOUTH) TEA ESTATE,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-601,PARSURAM (NORTH) TEA ESTATE,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-602,Prabhat Tea Estate Assam Private Limited,Private Limited Company,Tinsukia,Rupai Siding Doomdooma Assam 786153,yes,1
-gs-as-co-603,POWAI A,Private Limited Company,Tinsukia,"Tinsukia, Assam",no,1
-gs-as-co-604,ORANG,Private Limited Company,Udalguri,"Udalguri, Assam",no,1
-gs-as-co-605,DIMAKUSI,Private Limited Company,Udalguri,"Udalguri, Assam",no,1
+gs-as-co-001,CHOUDHURY TEA & AGRO INDUSTRIES PVT LTD,Private Limited Company,Baksa,"MRS. ANJALI BASUMATARY, WARD NO. 3, KOKRAJHAR",no,1
+gs-as-co-002,MENOKA TEA ESTATES PVT. LTD.,Private Limited Company,Kolkata,MENOKA TEA ESTATE P LTD 7 ABHOY MITRA STREET KOLKATA 5,no,1
+gs-as-co-003,MCLEOD RUSSEL INDIA LIMITED,Corporate Conglomerate,Kolkata,MCLEOD RUSSEL INDIA LTD. SURENDRA MOHAN GHOSH SARANI FOUR MANGOE LANE KOLKATA-700001,yes,52
+gs-as-co-004,BORGANG TEA CO. PVT. LTD.,Private Limited Company,Kolkata,"67,G. C. AVENUE, KOLKATA-700 013.",no,1
+gs-as-co-005,ASSAM BROOK LIMITED,Public Limited Company,Sonitpur,"P.O.PABHOI DIST.SONITPUR-784174, ASSAM",yes,1
+gs-as-co-006,FARMEX TEA CO PVT LTD,Private Limited Company,Kolkata,7 GANESH CHANDRA AVENUE KOLKATA-700013,no,1
+gs-as-co-007,M K SHAH EXPORTS LIMITED,Corporate Conglomerate,Kolkata,"M.K. SHAH EXPORTS LTD, 2/2 JUSTICE DWARKANATH ROAD, KOLKATA-700020",yes,10
+gs-as-co-008,MOHIJULI TEA COMPANY PVT LTD,Corporate Conglomerate,Guwahati,"RAHMAN BUILDING, S.S. OAD, GUWAHATI-781001",yes,1
+gs-as-co-009,KYANG TEA SEED CO. LTD.,Public Limited Company,Kolkata,"KYANG TEA SEED CO LTD 35, CR AVENUE,KOL-12",yes,1
+gs-as-co-010,NEW MANAS TEA ESTATES PVT LTD,Private Limited Company,Guwahati,"GANESH BHAWAN, RAJGARH ROAD, GUWAHATI- 781 007",no,1
+gs-as-co-011,TEZALPATTY TEA PVT. LTD.,Private Limited Company,Guwahati,"RAHMAN BUILDING, S.S. ROAD, GUWAHATI-781001",no,1
+gs-as-co-012,S. N. SUREKHA,Proprietorship / Family Estate,Kolkata,"234/3A AJC BOSE ROAD, KOLKATA-20",no,1
+gs-as-co-013,RAMESH SARAWAGI,Private Limited Company,Kolkata,"CT-366,SALI LAKE CITY SETOR-1.KOLKATA-64",yes,2
+gs-as-co-014,PORAPKAR DEACERS PVT LTD,Private Limited Company,Kolkata,P.ROPI 1R DEALER PVT LTD. 149AVPUR KOLKATA- 32,no,1
+gs-as-co-015,PALLORBUND TEA LIMITED,Public Limited Company,Kolkata,"PALLORBUND TEA LTD. 3-B, LAL BAZAR STREET, KOLKATA-700001",yes,1
+gs-as-co-016,PRODIP KUMAR GANERIWAL,Proprietorship / Family Estate,Kolkata,"7 HUNGERFORD STREET, KOLKATA-17",no,1
+gs-as-co-017,SANJAY BHUWALKA,Partnership Firm,Kolkata,"135,B.R.B.B. ROAD, KOLKATA-1",no,1
+gs-as-co-018,RUTTONPORE PLANTATIONS PVT.LTD.,Private Limited Company,Kolkata,"RUTTONPORE PLANTATIONS PVT. LTD. CONTINENTAL CHAMBER,4TH FLOOR, 15A,HEMANTA BASU SARANI, KOLKATA- 700001",yes,1
+gs-as-co-019,HAZI ABDUL RAHMAN BARLASKAR WAKF ESTATE,Proprietorship / Family Estate,Silchar,"DEWANJI BAZAR, SILCHAR-1, CACHAR",no,1
+gs-as-co-020,KANOI PLANTATIONS PVT.LTD.,Private Limited Company,Cachar,KANOI PLANTATIONS PVT. LTD. KAL-27,yes,1
+gs-as-co-021,ASSAM POLOI TEA PLANTATIONS PVT. LTD.,Private Limited Company,Kolkata,"NICCO HOUSE, 5TH FLOOR, 2- HARE STREET, KOLKATA- 700 001",no,1
+gs-as-co-022,LUXMI TEA CO. PVT. LTD.,Corporate Conglomerate,Kolkata,LUXMI TEA CO. LTD. 17 R.N. MUKHERJEE ROAD. KOLKATA,yes,4
+gs-as-co-023,JALINGA TEA CO. (I) LTD.,Public Limited Company,Kolkata,"21, R.N. MUKHERJEE ROAD, KOLKATA-700001",yes,1
+gs-as-co-024,N.K.BAGLA,Private Limited Company,Cachar,"P.O-SILEGURI, DIST- CACHAR, ASSAM.",no,1
+gs-as-co-025,KPC PLANTATIONS PVT LTD,Private Limited Company,Kolkata,"C/O KPC MEDICAL COLLEGE & HOSPITAL, 1'F RAJA S.C. MALLICK ROAD, JADAVPUR, KOL-32",no,1
+gs-as-co-026,GREENLINE TEA & EXPPORTS LTD.,Public Limited Company,Kolkata,"SATHCHAMBER, 3RD FLOOR ROOM NO-314B, 14, N.S ROAD, KOLKATA-700001",yes,1
+gs-as-co-027,SURMA TEA & AGRO INDUSTRIES,Proprietorship / Family Estate,Cachar,"P.O. SRIKONA, CACHAR, ASSAM",no,1
+gs-as-co-028,SUBRATA CHATTERJEE,Proprietorship / Family Estate,Cachar,"P.O. DAMCHERRA, DIST: CACHAR, ASSAM",no,2
+gs-as-co-029,JAYSHREE TEA & INDUSTRIES LTD.,Corporate Conglomerate,Kolkata,"JAY SHREETEA & IND USTRIES LTD. INDUSTRY HOUSE (15TH FLOOR) 10,CAMASSTREET, KOLKATA-700017.",yes,9
+gs-as-co-030,JHIRIGHAT T.E. WORKERS MANAGMENT COMMITTE,Proprietorship / Family Estate,Guwahati,DISPUR GUWAHATI,no,1
+gs-as-co-031,SONAI RIVER TEA CO. LTD.,Public Limited Company,Silchar,"C/O DATTA'S BHAWAN, AMBIPATTY, OPP. ADHARCHAND H.S. SCHOOL, P.O. SILCHAR, CACHAR, ASSAM",yes,1
+gs-as-co-032,IRRINGMARA TEA CO (1951) LTD,Public Limited Company,Kolkata,"21 R N MUKHERJEE ROAD, KOLKATA 700 001",yes,1
+gs-as-co-033,"THEBARK TEA COMPENY, LTD.",Public Limited Company,Kolkata,"18/3, SAHAPUR COLONY NEW ALIPORE, KOLKATA-53",yes,1
+gs-as-co-034,S.K. TULSIAN,Private Limited Company,Kolkata,"PALLORBUND TEA LTD, 3-B, LAL BAZAR STREET, KOL-1",no,1
+gs-as-co-035,HASHMUKH.R.PATEL SRI HARISH. R. PATEL.,Private Limited Company,Cachar,"P.O. - DALU DIST:CACHAR,ASSAM",no,1
+gs-as-co-036,ATIL KUMAR DUTTA CHAUDHRY,Proprietorship / Family Estate,Cachar,"P.O-UDHARBAND, DIST-CACHAR, ASSAM",no,1
+gs-as-co-037,PARRY AGRO INDUSTRIES LIMITED,Corporate Conglomerate,Chennai,"PARRY HOUSE, 5TH FLOOR, 43- MOORE STREET, CHENNAI-1",yes,3
+gs-as-co-038,RAMAWATAR AGARWALA,Partnership Firm,Guwahati,"BABUBAZAR, GUWAHATI-1",no,1
+gs-as-co-039,KOOMBER TEA CO. PVT LTD,Private Limited Company,Kolkata,"CAMELIA HOUSE 14 GURUSADAY ROAD, KOL-19",no,1
+gs-as-co-040,KAILASH CH. PAREEK,Proprietorship / Family Estate,Cachar,P.O. TARANATHPUR DIST: CACHAR,no,1
+gs-as-co-041,THE LOOBAH CO. LTD.,Public Limited Company,Kolkata,"THE LOOBAH CO, LTD KOLKATA- 69",yes,1
+gs-as-co-042,JAYSHREE TEA & INDUSTRIES LTD,Corporate Conglomerate,Cachar,"P.O. KALAIN, DIST: CACHAR",yes,1
+gs-as-co-043,KHOREEL TEA ESTATE,Private Limited Company,Cachar,"Cachar, Assam",no,1
+gs-as-co-044,THE NORTH-WESTERN CACHAR TEA CO. LTD,Public Limited Company,Kolkata,"16-A BRABOURNE ROAD, KOL-1",yes,1
+gs-as-co-045,H.V. KANORIA,Proprietorship / Family Estate,Kolkata,"CHEVIOT AGRO. INDIA LTD 24 PARK STREET, KOL-16",no,1
+gs-as-co-046,BABU & COMPANY,Partnership Firm,Kolkata,"35A, SOUTHERN AVENUE,KOLKATA - 700023",no,1
+gs-as-co-047,BOROJALINGAH TEA COMPANY,Partnership Firm,Kolkata,"12 INDIA EXCHANGE PLACE, KOL-1",no,1
+gs-as-co-048,RUNGAMATTEE TEA & INDUSTRIES LTD,Public Limited Company,Kolkata,"90/31 DIAMOND HARBOUR ROAD, KOLKATA - 700 038",yes,2
+gs-as-co-049,GOODRICKE GROUP LIMITED,Corporate Conglomerate,Cachar,NOT GIVEN,yes,4
+gs-as-co-050,KAMAKHYA TEA CO. PVT. LTD.,Private Limited Company,Kolkata,"4, HASTINGS PARK ROAD, ALIPORE, KOLKATA-27",no,1
+gs-as-co-051,KARUNAMAYEE AGRO PROCEASING PVT LTD.,Private Limited Company,Silchar,"LACMIDHOR ROAD TARAPUR SILCHAR,CACHAR,ASSAM-788003",no,1
+gs-as-co-052,DERBY PLANTATIONS PVT. LTD.,Private Limited Company,Kolkata,"CONTINENTAL CHAMBER, 4TH FLOOR, 15A, HEMANTA BASU SARANI, KOL-1",yes,1
+gs-as-co-053,BAJRANG TEA INDUSTRIES PVT LTD,Private Limited Company,Tinsukia,"CHAMBER ROAD, TINSUKIA",no,1
+gs-as-co-054,P.K. GANERIWAL,Private Limited Company,Kolkata,KOLKATA,no,2
+gs-as-co-055,BHUVAN VALLEY TEA CO.,Partnership Firm,Cachar,"P.O. MOTINAGAR, DIST: CACHAR",no,1
+gs-as-co-056,BAJRANGPUR TEA CO. (P) LTD,Private Limited Company,Dibrugarh,"H.S. ROAD, P.O. & DIST: DIBRUGARH",no,1
+gs-as-co-057,THE ALL INDIA TEA & TRADING CO LTD,Public Limited Company,Kolkata,"41A, A J C BOSE ROAD, PRESTIGE DIAMOND, SUIT NO 608, KOLKATA 14",yes,3
+gs-as-co-058,THE BARAK TEACO. LTD.,Public Limited Company,Kolkata,"18/3, SAHAPUR COLONY, KOLKATA - 700053",yes,1
+gs-as-co-059,ARCUTTIPORE TEA CO. LTD.,Public Limited Company,Kolkata,"4/A, COUNCIL HOUSE STREET, KOLKATA-1",yes,1
+gs-as-co-060,THENGALBARI ESTATES PVT LTD,Private Limited Company,Jorhat,"K B ROAD, P.O. & DIST: JORHAT. ASSAM",no,2
+gs-as-co-061,AIDEOPUKHURI TEA ESTATE,Private Limited Company,Charaideo,"Aideopukhuri Tea Factory, Borholla Habi, Longpotia, Assam 785690",no,1
+gs-as-co-062,RIVER VALLEY TEA CO.(P)LTD,Private Limited Company,Dibrugarh,"HO: BELUBOR TEA CO. PVT. LTD. MODI HOUSE, JALLANNAGRE, DIBRUGARH.",no,1
+gs-as-co-063,GAUTAM BARUAH,Proprietorship / Family Estate,Jorhat,"BORSABARI HOUSE. K.K. BARUAH ROAD, JORHAT, ASSAM.",no,1
+gs-as-co-064,NAGAHAT TEA ESTATE PVT. LTD,Private Limited Company,Kolkata,"KISHORE BHAWAN, 17 R. N . MUKHERJEE ROAD, KOLKATA-1",yes,1
+gs-as-co-065,B & A LTD.,Corporate Conglomerate,Kolkata,"B&A LTD. 113 PARK STREET 9TH FLOOR, KOLKATA-0700016",yes,10
+gs-as-co-066,BARUAKHAT TEA COMP. PVT. LTD.,Private Limited Company,Guwahati,"M/S BARUAKHAT TEA COMP. PVT. LTD. ETB HOUSE, CHANDMARI, GUWAHATI-3",no,1
+gs-as-co-067,ASSAM TEA CORPORATION LIMITED,Corporate Conglomerate,Guwahati,"HOUSEFED, GUWAHATI",yes,11
+gs-as-co-068,STEWART HOLL(INDIA) LTD,Public Limited Company,Kolkata,"CAMELLIA HOUSE, 14 GURUSADAY ROAD, KOLKATA-19",yes,4
+gs-as-co-069,TIRUAL BORTIMON TEA ESTATE PVT. LTD.,Private Limited Company,Sivasagar,"JAIL ROAD, P.O-SAPEKHAT, DIST SIVSAGAR, ASSAM.",no,1
+gs-as-co-070,AMALGAMATED PLANTATIONS PRIVATE LIMITED,Corporate Conglomerate,Sibsagar,"5839+H73 Borhat Tea Estate, Barasali Tea Estate P O Borhat,sibsagar,assam,, Assam 785693",yes,20
+gs-as-co-071,RAJIB LOCHEN KANOVIA,Proprietorship / Family Estate,Kolkata,"MR.R.L. KANORIA, 103-KUSUM APART,10 TH FLOOR, KOLKATA-19",no,1
+gs-as-co-072,BIMALAPUR TEA CO. PVT. LTD.,Private Limited Company,Sivasagar,"P.O-NAGAHAT, DIST- SIVSAGAR, ASSAM",yes,1
+gs-as-co-073,DHUNSERI PETROCHEM & TEA LIMITED,Corporate Conglomerate,Kolkata,"DHUNSERI HOUSE 4A, WOODBURN PARK, KOLKATA-20",yes,7
+gs-as-co-074,RNT PLANTATIONS LIMITED,Public Limited Company,Kolkata,"1/2 OLD COURT HOUSE ROAD, KOLKATA- 700 001",yes,1
+gs-as-co-075,MD NASIRUDDIN AHMED,Proprietorship / Family Estate,Jorhat,"OLD CIRCUIT HOUSE ROAD, TARAJAN, BALIBAT, P.O. & DIST: JORHAT, ASSAM",no,1
+gs-as-co-076,B N BARUAH,Proprietorship / Family Estate,Jorhat,"NEHRU PARK, P.O. & DIST: JORHAT, ASSAM, PIN: 785 001",no,1
+gs-as-co-077,RAMESH KUMAR AGARWALLA,Proprietorship / Family Estate,Dibrugarh,"CAMELLIA AGENCIES, C/O VOHRA TEA & INDUSTRIES LTD, P.O. C R BUILDING, CHOWKIDINGHEE, DIBRUGARH",yes,2
+gs-as-co-078,J N SHARMA,Proprietorship / Family Estate,Jorhat,"SHARMA BHAWAN, A T ROAD, JORHAT, ASSAM",yes,4
+gs-as-co-079,R.N.T PLANTATIONS LTD,Public Limited Company,Kolkata,"RNT PLANTATION LTD.1/2 OLD COURT HOUSE, KOLKATA.",yes,1
+gs-as-co-080,BAGASA PLANTATION PVT LTD,Private Limited Company,Dibrugarh,"ALHAJ SABRY AHMED CENTRE, P.O. RATANPUR, DIST: DIBRUGARH, ASSAM, PIN: 786003",no,2
+gs-as-co-081,T.K. CHOWDHURY,Private Limited Company,Kolkata,"LUXMI TEA COMPANY LTD, 17RN MUKHARJEE ROAD, KISHORE BHAVAN,KOLKATA-70001",yes,1
+gs-as-co-082,ASSAM COMPANY INDIA LIMITED,Corporate Conglomerate,Kolkata,"ASSAM COMPANT LTD, 52- CHOWRINGHEE ROAD, KOLKATA-700 019",yes,14
+gs-as-co-083,ANDREW YULE & COMPANY LIMITED,Corporate Conglomerate,Kolkata,"8, DR. RAJENDRA PRASAD SARANI KOLKATA-700001",yes,10
+gs-as-co-084,P.K. MODI,Proprietorship / Family Estate,Sivasagar,"P.O-BHOJO, DIST- SIVSAGAR, ASSAM.",no,1
+gs-as-co-085,JABOKA TE Q10,Private Limited Company,Charaideo,"Charaideo, Assam",no,1
+gs-as-co-086,MOLIKA AHMED,Proprietorship / Family Estate,Sivasagar,"P.O. SAPEKHATI, DIST: SIVSAGAR, ASSAM",no,1
+gs-as-co-087,APEEJAY TEA SURRENDRA CORPORATE SERVICE PVT. LTD.,Corporate Conglomerate,Kolkata,APEEJAY HPUSE 15 PARK STREET KOLKATA-700016,yes,13
+gs-as-co-088,MUKTABARI TEA ESTATE PVT. LTD (MUKTABARI),Private Limited Company,Jorhat,"MUKTABARI T.E. PVT LTD, BOSABARI HOUSE, K.K. BAROOAH ROAD, JORHAT-785001",no,1
+gs-as-co-089,NAGAHAT TEA ESTATE PVT. LTD.,Private Limited Company,Kolkata,"C/O SEWUJPUR TEA CO PVT LTD, 8, CANNING STREET, 1ST FLOOR, R NO 104, KOLKATA- 700 001",no,1
+gs-as-co-090,P K BARUAH,Proprietorship / Family Estate,Dibrugarh,"CHOWKIDINGHEE, P.O. & DIST: DIBRUGARH, ASSAM, PIN: 786001",yes,1
+gs-as-co-091,J N HANDIQUE,Proprietorship / Family Estate,Sivasagar,"P.O. SAPEKHATI, DIST: SIVSAGAR, ASSAM",yes,1
+gs-as-co-092,PRAFULLA RAJKONWAR,Proprietorship / Family Estate,Sivasagar,"P.O. LAKWA, DIST: SIVSAGAR .ASSAM",no,1
+gs-as-co-093,PRABHAT KAMAL BEZBORUAH,Proprietorship / Family Estate,Sivasagar,"P.O - SONARI, DIST - SIVSAGAR, ASSAM.",yes,1
+gs-as-co-094,BEMOLAPUR TEA COMPANY PVT LTD,Private Limited Company,Sivasagar,"P.O. SONARI, DIST: SIVSAGAR, ASSAM",yes,1
+gs-as-co-095,LUXMI TEA COMPANY LIMITED,Corporate Conglomerate,Kolkata,"17, R.N. MUKHERJEE ROAD,KISHORE BHAWAN, KOL-1",yes,1
+gs-as-co-096,ALFANULLA KHAN,Proprietorship / Family Estate,Dibrugarh,"1 NO. GATE, P.O. NALIAPUL,DIBRUGARH",no,1
+gs-as-co-097,BARUANAGAR TEA ESTATE PVT. LTD.,Private Limited Company,Guwahati,"M/S BARUANAGAR TEA ESTATE PVT. LTD. ETB BILDING CHANMARI, GUWAHATI-3",no,1
+gs-as-co-098,SUNTOK TEA CO. LLP,LLP,Kolkata,"CHETTERJEE INTERNATIONAL CENTER, 33A- J L NEHRU ROAD, FLAT- 1A, KOLKATA-700 071",no,2
+gs-as-co-099,HANDIQUE TEA PVT LTD,Private Limited Company,Sivasagar,"P.O. SAPEKHATI, DIST: SIVSAGAR, ASSAM, PIN: 785692",no,1
+gs-as-co-100,BANDANA HAZARIKA,Proprietorship / Family Estate,Jorhat,"NIZORA PATH, CLUB ROAD, P.O. & DIST: JORHAT, ASSAM",no,1
+gs-as-co-101,SONARIE TEA CO. PVT. LTD.,Private Limited Company,Sivasagar,"SONARI TEA CO. (P) LTD. P.O-SONARI, DIST- SIVSAGAR, ASSAM",no,1
+gs-as-co-102,TINGALIBAM TEA ESTATE,Private Limited Company,Charaideo,"Tingalibam Tea Factory, Tingalibam T.G, Assam 785690",no,1
+gs-as-co-103,LABOUR MANAGEMENT COMMITTEE,Proprietorship / Family Estate,Sivasagar,"P.O. TIMON BHOJO, DIST: SIVSAGAR, ASSAM",no,1
+gs-as-co-104,TONGANI TEA CO LTD,Public Limited Company,Kolkata,"OCTAVIOUS CENTRE, 3RD FLOOR, 15B HBS, KOLKATA- 700 001",yes,1
+gs-as-co-105,BIJNI DOOARS TEA LIMITED,Public Limited Company,Kolkata,"8- CAMAC STREET, KOLKATA- 700 017",yes,1
+gs-as-co-106,GOUR NITYA TEA CO INDUS. LTD,Public Limited Company,Darrang,GOUR NOITYA TEA CO INDIESTRIES LTD. SARASANTIPUR BUILDING P O 1 D1. JALPAIGURI,yes,1
+gs-as-co-107,CHOIBARI TEA & INDUSTRIES LTD,Public Limited Company,Kolkata,"7A, LAKE VIEW ROAD, KOL-29",yes,1
+gs-as-co-108,DOOARS ASSAM UNION TEA CO LTD,Public Limited Company,Kolkata,"2 B. B. D. BAG EAST, KOLKATA- 700 001",yes,1
+gs-as-co-109,RADHARANI TEA & ESTATES PVT. LTD.,Private Limited Company,Kolkata,"REGD OFFICE: JATIS BHAVAN, KANTHALPOTA, KRISHNANAGAR",no,1
+gs-as-co-110,"MOHMORA UNIT-II, DEKHARI TEA ESTATE, C/O MAYUR PLANTATION",Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-111,M/S KORANGANI TEA COMPANY PVT LTD,Private Limited Company,Guwahati,"GREEN GOLD ASSAM PVT LTD, JAIN COMPLEX, G.S. ROAD, GUWAHATI- 5, ASSAM",no,1
+gs-as-co-112,MADARKHAT TEA CO PVT LTD,Private Limited Company,Dibrugarh,"P.N ROAD, CHIRING CHAPARI, P.O. & DIST: DIBRUGARH, ASSAM, PIN: 786 001",yes,4
+gs-as-co-113,LENGRAI TEA LIMITED,Corporate Conglomerate,Kolkata,16 HARE STREET KOLKATA-1,yes,1
+gs-as-co-114,MAHABIR TEA ESTATE,Partnership Firm,Dibrugarh,"MAHABIR T.E., JYOTINAGAR, DIBRUGARH, ASSAM",no,1
+gs-as-co-115,KAMAKHYABARI TEA CO (P0 LTD,Public Limited Company,Kolkata,"SHREE MANJARI, 2ND FLOOR, 8/1A SIR WILLIAM JAMES SARANI, KOLKATA- 700 071",yes,1
+gs-as-co-116,MAUD TEA & SEED CO.LTD.,Public Limited Company,Kolkata,"2, N.C. DUTTA SARANI SAGAR ESTATE, KOL-1",yes,1
+gs-as-co-117,MADHUTING TEA PVT LTD,Government / PSU,Kolkata,"DHUNSERI HOUSE, 4A, WOODBURN PARK, KOLKATA 700 020",yes,2
+gs-as-co-118,BORBHETA ESTATE PVT LTD,Private Limited Company,Kolkata,"FLAT 1A, PARAMOUNT APARTMENT, 25- BALLYGUNGE CIRCULAR ROAD, KOLKATA- 700 019",no,1
+gs-as-co-119,MAHABIR PRASAD SHIVKUMAR ESTATE,Partnership Firm,Dibrugarh,"JALAN INDUSTRIES (P) LTD. P.O. JALANAGAR, DIBRUGARH-786005, ASSAM",yes,1
+gs-as-co-120,ARUNACHAL TEA &INDUSTRIES (P) LTD.,Private Limited Company,Dibrugarh,"ARUNACHAL TEA &INDUSTRIES (P) LTD. JALANNAGAR, DIBRUGARH, ASSAM-786003",yes,1
+gs-as-co-121,KHARJAN TEA ESTATES PVT. LTD.,Private Limited Company,Tinsukia,"TALUP T.E. REGD. OFFICE, P.O. TALUP DIST;TINSUKIA ASSAM",yes,1
+gs-as-co-122,ENVER PLANTATIONS PVT. LTD.,Private Limited Company,Dibrugarh,"P.O. RATANPUR, DIST:DIBRUGARH",no,1
+gs-as-co-123,KAMAKHYA CHA BAGICHA,Private Limited Company,Dibrugarh,"FVCW+9RJ Cha Bagicha, TR Phukan Rd, Dibrugarh, Assam 786001",no,1
+gs-as-co-124,KALYANI TEA CO LTD,Public Limited Company,Kolkata,"16- BONEFIELD LANE (3RD FLOOR), KOLKATA -1",yes,1
+gs-as-co-125,TRIVENI TEA ESTATE,Private Limited Company,Dibrugarh,"88RV+FCP Triveni Tea Estate, Jaloni No.81, Assam 786602",no,1
+gs-as-co-126,BOCHAPATHAR TEA ESTATE PRIVATE LTD.,Private Limited Company,Dibrugarh,"PURNANANDA ROAD, DIBRUGARH, ASSAM",no,2
+gs-as-co-127,Jainex Tea Company Private Limited,Private Limited Company,Naharkatia,Naharkatia Assam 786610,yes,2
+gs-as-co-128,PRAKASH PRATISTHAN TEA ESTATE,Private Limited Company,Dibrugarh,"9468+V97 Prakash tea estate, Dirgha Basti Bangali, Bokanala No.2, Assam 787032",no,1
+gs-as-co-129,HELENBARI TEA ESTATE,Private Limited Company,Dibrugarh,"C566+2XF Helenbari Tea factory, Unnamed Road, Dikom Naharani, Assam 786103",no,1
+gs-as-co-130,AGARWALLA AGRICULTURAL CO (P) LTD,Private Limited Company,Dibrugarh,"AROGYA BHAWAN ROAD, JYOTINAGAR, DIBRUGARH, ASSAM",no,1
+gs-as-co-131,TENGAKHAT TEA CO PVT LTD,Private Limited Company,Tinsukia,"ADHUNIK SANITARY & HARDWARE, GNB ROAD, TINSUKIA",no,1
+gs-as-co-132,SHIVDHAM INDUSTRIES (P) LTD,Private Limited Company,Tinsukia,"A. T. ROAD, TINSUKIA, ASSAM",no,2
+gs-as-co-133,SUDIP CHANDRA BAGCHI,Proprietorship / Family Estate,Dibrugarh,"BAGCHI PARA, MANCOTTA ROAD, CHOWKIDINGHEE, DIBRUGARH, PIN: 786 001",yes,1
+gs-as-co-134,NIRMAL KUMAR BERIA,Proprietorship / Family Estate,Dibrugarh,HANUMAN BHAWANA.T. ROAD DIBRUGARH-786001,no,1
+gs-as-co-135,MRINAL KUMAR BERIA,Proprietorship / Family Estate,Dibrugarh,"A.T. ROAD, DIBRUGARH-786001, ASSAM",no,1
+gs-as-co-136,ETHELWOLD ESTATE PRIVATE LIMITED,Private Limited Company,Dibrugarh,"P.O. JALANNAGAR, DIST; DIBRUGARH, ASSAM",yes,3
+gs-as-co-137,WARREN TEA LIMITED,Corporate Conglomerate,Kolkata,"4- HUNGERFOD STREET, KOLKATA- 700 017",yes,10
+gs-as-co-138,JALAN CHARITY TRUST,Private Limited Company,Dibrugarh,"JALAN INDUSTIES (P) LIMITED,P.O.JALAN NAGAR,DIBRUGRAH-H786005,ASSAM",no,1
+gs-as-co-139,PULAK GOGOI,Proprietorship / Family Estate,Dibrugarh,"3 NO BAKULANI, P.O. BAKULANI CHARIALI, DIST: DIBRUHARH, ASSAM",no,1
+gs-as-co-140,MAYAJAN TEA ESTATE,Private Limited Company,Dibrugarh,"9CJ5+JW2 Mayajan tea estate, Nowholia-Bokuloni Chariali Road, Kamini T.E. No.27, Anandabari T.E., Assam 786191",yes,1
+gs-as-co-141,RAMGOPAL BAGRODIA,Government / PSU,Dibrugarh,"BARODIA BHAWAN, P.N. ROAD, SHANTIPARA, DIB-01(ASSAM)",yes,1
+gs-as-co-142,SUBH KARAN BHARTIA,Proprietorship / Family Estate,Dibrugarh,"P.O. JEYPORE, DIST: DIBRUGARH, ASSAM",no,1
+gs-as-co-143,PRAHLAD AGARWALLA,Proprietorship / Family Estate,Dibrugarh,"P.O. KHOWANG, DIST: DIBRUGARH, ASSAM, PIN: 785675",yes,3
+gs-as-co-144,MOHAN KUMAR GOENKA,Partnership Firm,Dibrugarh,"GOENKA BHABAN, DIBRUGARH",no,2
+gs-as-co-145,ALIMUR PLANTATION(P) LTD,Private Limited Company,Dibrugarh,"P.O. ALIMUR, DIST: DIBRUGARH, ASSA",no,1
+gs-as-co-146,BIJOY KUMAR BERIA,Proprietorship / Family Estate,Dibrugarh,"MORAN KHATKHATI, P.O. MORAN, DIST; DIBRUGARH, ASSAM",no,1
+gs-as-co-147,MUNIN PHUKAN,Proprietorship / Family Estate,Dibrugarh,"MES ROAD, OPPOSITE POLICE STATION, CHUBA, DIST: DIBRUAGRH, ASSAM",no,1
+gs-as-co-148,ASITPUR TEA PVT. LTD.,Private Limited Company,Dibrugarh,"ASIT BHABAN, BAGCHI HOUSE, MASTH RD",yes,1
+gs-as-co-149,RANJAN BAGCHI,Proprietorship / Family Estate,Dibrugarh,NEAR: FLY OVER. DIBRUGRAH,no,1
+gs-as-co-150,Pratul Kumar Phukan proprietorship,Proprietorship / Family Estate,Dibrugarh,Rajgarh Assam,yes,1
+gs-as-co-151,A SHAH AND S SHAH,Partnership Firm,Dibrugarh,Hoogrijan Assam - PIN pending,yes,1
+gs-as-co-152,ASSAM DAIRY FARM,Partnership Firm,Tinsukia,"ASSAM DAIRY FARM, CHAMBER ROAD, TINSUKIA",no,2
+gs-as-co-153,BHEGAL SINGH,Proprietorship / Family Estate,Dibrugarh,"P.O. MULUCK GAON, DIST: DIBRUGARH, ASSAM",no,1
+gs-as-co-154,SUSHIL GONEKA(PATNER),Partnership Firm,Dibrugarh,GOENKA BHAWAN JOTINAGAR DIBRUGARH-1 (ASSAM),no,1
+gs-as-co-155,Satyanarayan Tea Company Private Limited,Private Limited Company,Naharkatia,Naharkatia Assam 786610,yes,1
+gs-as-co-156,Sudip Chandra Bagchi proprietorship,Proprietorship / Family Estate,Dibrugarh,Namrup / Mancotta Road Assam 786001,yes,1
+gs-as-co-157,Sarojini Tea Co Pvt Ltd,Private Limited Company,Dibrugarh,Kartik Para RKB Path Dibrugarh Assam 786001,yes,1
+gs-as-co-158,JAMES WARREN TEA LIMITED,Corporate Conglomerate,Kolkata,"WAREEN TEA LIMITED.48, HUNGERFORD STREET KOLKATA-17",yes,3
+gs-as-co-159,SRIPRAKASH CHOUKHANY,Proprietorship / Family Estate,Dibrugarh,"P.O SARBODAYA, DIST: DIBRUGARH, ASSAM, PIN: 786 010",no,1
+gs-as-co-160,UMATARA TEA CO. LTD,Public Limited Company,Dibrugarh,"M/S M.V. LTD., MARWARI, PATTY, A.T. ROAD, DIBRUGARH",yes,1
+gs-as-co-161,SHREE GANGA TEA ESTATE,Private Limited Company,Dibrugarh,"5328+P84 Shree Ganga - A, Joonktollee T.E, Nagabat No.1, Assam 786611",no,1
+gs-as-co-162,Udalguri Tea Company Private Limited,Private Limited Company,Dibrugarh,Panitola Dibrugarh Assam 786183,yes,1
+gs-as-co-163,MR. RAMESH KUMAR KHEMAKA,Partnership Firm,Dibrugarh,"DUTTA BAGAN, CIRCUIT HOUSE ROAD, DIBRUGARH",no,1
+gs-as-co-164,Phukenbari Tea Co. Pvt. Ltd.,Private Limited Company,Dibrugarh,Bagchipara Mancotta Road Dibrugarh Assam 786001,yes,1
+gs-as-co-165,Bishmile Industry partnership,Partnership Firm,Dibrugarh,Chabua Assam 786184,yes,1
+gs-as-co-166,GANESHKA KANOI TEA CO.(P) LTD,Private Limited Company,Kolkata,"2A, GANESH CHANDRA AVENUE, 6TH FLOOR, ROOM NO 11, KOLKATA - 13",no,2
+gs-as-co-167,NAREN SONOWAL,Proprietorship / Family Estate,Dibrugarh,"P.O - NAHARKOTIA DIGHALAPATHAR, DIBRUGRAH",no,1
+gs-as-co-168,SUBHASH CHANDRA AGARWALLA,Private Limited Company,Dibrugarh,"P.O. ALIMUR, DIST: DIBRUGARH, ASSAM",no,1
+gs-as-co-169,NIRUPAMA TODI,Partnership Firm,Dibrugarh,"P.O - KONWARIGAON, DIST - DIBRUGRAH(ASSAM)",no,1
+gs-as-co-170,JODHPUR TEA & INDUSTRIES PVT LTD,Private Limited Company,Dibrugarh,"DDUTA BAGAN, CIRCUIT HOUSE ROAD, DIBRUGARH, ASSAM.",no,1
+gs-as-co-171,JOONKTOLLEE TEA & INDUSTRIES LTD.,Public Limited Company,Kolkata,"21- STRAND ROAD, KOLKATA- 700 001",yes,3
+gs-as-co-172,MANOJKUNJ TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-173,SADASIVA TEA CO PVT LTD,Private Limited Company,Dibrugarh,"P N ROAD, P.O. CHIRING CHAPARI, DIST: DIBRUGARH, ASSAM",no,1
+gs-as-co-174,NANDLALL & SONS TEWA INDUSTRIES (P) LTD.,Private Limited Company,Dibrugarh,"BISHMILE, P.O - CHABUA, DIST - DIBRUGARH, ASSAM - 786184",no,1
+gs-as-co-175,JAINCO TEA (P) LTD,Private Limited Company,Tinsukia,"MAKUM MOTORS, TULSIRAM ROAD, TINSUKIA, ASSAM",no,1
+gs-as-co-176,M M BAGARIA,Partnership Firm,Dibrugarh,Dibrugarh Assam - precise estate address pending,yes,1
+gs-as-co-177,DHELAKHAT TEA CO. LTD,Public Limited Company,Kolkata,"4- CLIVE ROW, KOLKATA -700 001",yes,2
+gs-as-co-178,JOONKTOLLEE TEA ESTATE,Private Limited Company,Dibrugarh,"Joonktollee Tea Estate, Barbam, Pin 786624, Assam 786611",no,1
+gs-as-co-179,JALANNAGAR TEA ESTATE (P) LTD,Corporate Conglomerate,Dibrugarh,"P.O. JALANNAGAR, DIST: DIBRUGARH, ASSAM, PIN: 786 005",yes,2
+gs-as-co-180,AMARAWATI TEA CO. LTD.,Public Limited Company,Dibrugarh,"15- INDIA EXCHANGE PLACE, KOKATA - 700 001",yes,2
+gs-as-co-181,HARISHPUR TEA CO. PVT. LTD.,Private Limited Company,Dibrugarh,"P.O. & DIST: DIBRUGARH, ASSAM",yes,1
+gs-as-co-182,Goneshbari Tea Company Private Limited,Private Limited Company,Dibrugarh,Goneshbari Tea Factory area,yes,1
+gs-as-co-183,RATANLAL MANOJ KUMAR(HUF),Proprietorship / Family Estate,Tinsukia,"D. M. LOHIA ROAD, P.O. & DIST; TINSUKIA, ASSAM, PIN: 786125",no,1
+gs-as-co-184,Ghooronia Tea Company Private Limited,Private Limited Company,Dibrugarh,Dibrugarh Assam,yes,1
+gs-as-co-185,Sitaram Budhkaran Choukhany & Co.,Partnership Firm,Dibrugarh,Lahoal Dibrugarh Assam 786010,yes,1
+gs-as-co-186,THE ASSAM TEA & TEASEED PLANTATIONS (P) LTD.,Private Limited Company,Dibrugarh,"SATSANG BIHAR ROAD, JYOTINAGAR, DIBRUGRAH.",no,1
+gs-as-co-187,THE BORMAH JAN TEA CO (1936) LTD,Public Limited Company,Dibrugarh,"52P3+Q78 Ouphulia tea garden factory, Unnamed Road, Ophulia T.E. No.33, Assam 786613",yes,1
+gs-as-co-188,Durgapur Tea Company partnership,Partnership Firm,Dibrugarh,H.S. Road Dibrugarh Assam 786001,yes,1
+gs-as-co-189,THE AHMED TEA CO PVT LTD,Private Limited Company,Dibrugarh,"K N C B PATH, P. O. BAIRAGIMATH, DIST: DIBRUGARH, ASSAM",yes,1
+gs-as-co-190,DINJOYE AND MAHABIRBARI TEA ESTATE,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-191,THE TELOIJAN TEA CO. LTD.,Public Limited Company,Kolkata,"34 RAJA SANTOSH RD. ALIPORE,KOL- 27",yes,1
+gs-as-co-192,Longboi Tea Company Private Limited,Private Limited Company,Dibrugarh,Rajgarh Assam,yes,1
+gs-as-co-193,MAHENDAR KUMAR KANOI,Private Limited Company,Dibrugarh,"P.O- LAHOLA, DIST- DIBRUGARH, ASSAM.",no,1
+gs-as-co-194,TAMULBARI TEA CO. (P) LTD,Private Limited Company,Dibrugarh,"TMULBARI TEA CO.(P) LTD P.B. NO 41, KADAMANI, DIST: DIBRUGARH",no,1
+gs-as-co-195,SHANTA PRASAD CHAKRAVARTY,Proprietorship / Family Estate,Dibrugarh,"T R PHUKAN ROAD, CHIRING CHAPARI, DIST; DIBRUGARH, ASSAM",yes,1
+gs-as-co-196,BINOD KUMAR KASERA,Proprietorship / Family Estate,Tinsukia,"SUNILALA SURAJMAL, P.O. PANITOLA, DIST: TINSUKIA, ASSAM",no,1
+gs-as-co-197,SURABHI PLANTATIONS,Partnership Firm,Dibrugarh,"C/O BIJOY RICE MILL, P.O. MORANHAT, DIST; DIBRUGARH, ASSAM, PIN: 785670",no,1
+gs-as-co-198,SURESHNAGAR TEA PLANTATION PVT . LTD,Private Limited Company,Dibrugarh,"SURESHNAGAR PLANTATION (P) LTD. DIBRUGARH, ASSAM.",no,1
+gs-as-co-199,GUNJUNG TEA ESTATE,Private Limited Company,Dima Hasao,"Dima Hasao, Assam",no,1
+gs-as-co-200,NAVNEET AGARWAL,Private Limited Company,Guwahati,"HOUSING COLONY ROAD, DISPUR, GHY-781006",no,1
+gs-as-co-201,RAM NIWAS NOWAL,Proprietorship / Family Estate,Guwahati,"RAFIULLA TEA & INDUSTRIES LTD, GIRISH BHAWAN, G.S.ROAD, DISPUR, GUWAHATI, ASSAM",yes,1
+gs-as-co-202,SASHI KUMAR TEA CO PVT LTD,Private Limited Company,Kolkata,"THE SASHI KUMAR TEA CO. PVT. LTD., 61-B PARKSTREET, 28 NEELAM APARTMENT KOL-16",no,1
+gs-as-co-203,SHYAMRAIPORE TEA CO.PVT.LTD,Private Limited Company,Golaghat,"P.O- DHOLAGURI, DIST-GOLAGHAT,ASSAM.",no,1
+gs-as-co-204,THE DOLAGURI TEA CO. PVT. LTD.,Private Limited Company,Kolkata,"CF- 366, SALT LACK CITY SECTOR- 1, KOLKATA- 64",no,2
+gs-as-co-205,MARANGI PVT LTD,Private Limited Company,Kolkata,"MARANGI T.E. 2ND FLOOR, ANANDALOK KOLKATA",no,2
+gs-as-co-206,RUNGAJAUN TEA & PLANTATION INDUSTRIES PVT.LIMITED,Private Limited Company,Kolkata,"CHATTERJEE INTERNATIONAL CENTRE, 7TH FLOOR, SUIT NO. 1, 33A CHOWRINGEE ROAD, KOLKATA",no,1
+gs-as-co-207,SENGAJAN TEA CO. PVT. LTD.,Private Limited Company,Golaghat,"M.C. ROAD, CHINIKUTHI, GOLAGHAT-3",no,1
+gs-as-co-208,RENGMA TEA CO (PVT) LTD,Private Limited Company,Jorhat,"K.K.B. ROAD, JORHAT, ASSAM",no,1
+gs-as-co-209,RADHABARI TEA CO.PVT.LTD.,Private Limited Company,Golaghat,"P.O. BADLIPAR, DIST: GOLAGHAT, ASSAM, PIN: 785611",no,1
+gs-as-co-210,PROBHAKAR T.E. NEG-546,Private Limited Company,Golaghat,"GXHF+5Q9 Probhakar Tea Pvt LTD, Junaki Nagar, Golaghat, Assam 785621",no,1
+gs-as-co-211,NEPUL SAIKIA,Proprietorship / Family Estate,Golaghat,"P.O BORPATHAR, DIST: GOLAGHAT, ASSAM",no,2
+gs-as-co-212,MADHUPUR TEA ESTATE PVT LTD,Private Limited Company,Golaghat,"P.O. OATING, DIST: GOLAGHAT",yes,2
+gs-as-co-213,JALLAN GOLAGHAT TEA CO PVT LTD,Private Limited Company,Golaghat,"P.O. & DIST: GOLAGHAT, ASSAM PIN: 785621",no,1
+gs-as-co-214,ARVIND KUMAR NEWAR,Proprietorship / Family Estate,Kolkata,"23/24 RADHA BAZAR STREET, KOLKATA- 700 001",yes,2
+gs-as-co-215,HALMIRAMOOK TEA(GOLAGHAT) INDUSTRIES.,Proprietorship / Family Estate,Dibrugarh,"P.O. ROTONPUR, DIST & P.O. DIBRUGARH, ASSAM",no,1
+gs-as-co-216,DIGHLIHOLA TEA ESTATE FACTORY,Private Limited Company,Golaghat,"Golaghat, Assam",no,1
+gs-as-co-217,JALLAN FURKATING TEA COMPANY (PVT) LTD.,Private Limited Company,Golaghat,NEW AMOLABATTI GOLAGHAT,no,1
+gs-as-co-218,SANJAY PRAKASH BANSAL,Private Limited Company,Kolkata,"BHUMYA TEA CO. PVT. LTD., 20 COAL BERTH, HEBOKEN ROAD, KOL-88",no,1
+gs-as-co-219,DHONESWARI WOOD PRODUCTS LTD,Public Limited Company,Golaghat,"P.O. MOHEEMA, DIST: GOLAGHAT",yes,1
+gs-as-co-220,PRABHUDAYAL VERMA,Proprietorship / Family Estate,Golaghat,"P.O. LAKHIBARI VIA OATING, DIST: GOLAGHAT, ASSAM",no,1
+gs-as-co-221,B.K. DHANDHARIA,Partnership Firm,Jorhat,"AUTO PALACE, THANA ROAD, JORHAT",no,1
+gs-as-co-222,P C BORKAKOTY,Proprietorship / Family Estate,Golaghat,"P.O. AMULAPATTY PANCHALI, DIST: GOLAGHAT, ASSAM",no,1
+gs-as-co-223,NAHORBARI TEA COMPANY PVT. LTD.,Private Limited Company,Golaghat,"1ST FLOOR, GIRISH BHAWAN, G.S. ROAD, DISPUR, GUWAHAT- 781005",yes,1
+gs-as-co-224,NAHORJAN TEA CO. (PVT) LTD,Private Limited Company,Kolkata,"SUIT NO. 120TH FLOOR 33A, JL NEHRU ROAD, KOLKATA- 71",no,1
+gs-as-co-225,NEERAJ JALLAN,Private Limited Company,Golaghat,"MANI DEVI JALLAN PATH, BAGICHA NAGAR, BENGANAKHOWA, GOLAGHAT, ASSAM, PIN: 785621",no,2
+gs-as-co-226,B. BORKAKOTI,Partnership Firm,Golaghat,"P.O-AMLAPATTI PACHAI, GOLAGHAT.",no,1
+gs-as-co-227,RAJENDRA PP. VARMA,Proprietorship / Family Estate,Golaghat,"P.O - LAKHIBARI, DIST - GOLAGHAT",no,1
+gs-as-co-228,SAHIRAM PAREEK,Private Limited Company,Golaghat,"KATHONI TEA ESTATE, LETEKUJAN",no,2
+gs-as-co-229,MD. MOFIDUL ISLAM,Proprietorship / Family Estate,Golaghat,"KOOPAHUATING, P.O- BOKOJAI, DIST- GOLAGHAT, ASSAM.",no,1
+gs-as-co-230,GOTIND CH. DEVAGOSWAMI,Proprietorship / Family Estate,Golaghat,ANANDAPUR T.E. P.O. -BOKAKHAT,no,1
+gs-as-co-231,PORAG JYOTI SAIKIA,Proprietorship / Family Estate,Golaghat,"P.O- BORJAN, DIST- GOLAGHAT, ASSAM.",no,1
+gs-as-co-232,THE ASSAM TEA CORPORATION LTD. GOVT OF ASSAM,Corporate Conglomerate,Guwahati,HOUSE FED COMPLEX 6 BLOCK 7TH FLOOR BAISISTA ROAD. GUWAHATI,yes,1
+gs-as-co-233,RCP SOLUTIONS & SERVICES PRIVATE LIMITED,Private Limited Company,Kolkata,"THE METHONI TEA CO. LTD. 75/C, PARK STREET- KOL-16",no,1
+gs-as-co-234,ABHOYJAN TEA COMPANY PVT LTD,Private Limited Company,Golaghat,"NEW AMOLAPATTY, DIST & P.O. GOLAGHAT, ASSAM",no,2
+gs-as-co-235,SINGHI INDUSTRIES PVT LTD,Private Limited Company,Jorhat,"RAJA MAIDAN ROAD, JORHAT-785001",no,1
+gs-as-co-236,DHANDHARIA TEA COMPANY,Partnership Firm,Golaghat,"P.O- BADULIPAR, DIST- GOLAGHAT, ASSAM.",no,1
+gs-as-co-237,BIKASH SINGHANIA,Partnership Firm,Golaghat,"A.T. ROAD,CHABUA,ASSAM",no,1
+gs-as-co-238,"MR.T.K.ROY,MRS P.K.ROY,MR.R.K.ROY",Private Limited Company,Golaghat,"LETEKUJAN POST,GOLAGHAT DISTRICT -785613",no,1
+gs-as-co-239,DALOWJAN TEA CO PVT LTD,Private Limited Company,Golaghat,"DALOWJAN TEA CO PVT LTD, BARUA HOUSE, STATION ROAD, GOLAGHAT-785621",no,1
+gs-as-co-240,DUKENHENGRA TEA PVT LTD,Private Limited Company,Kolkata,"23/24- RADHA BAZAR STREET, KOLKATA- 700 001",no,1
+gs-as-co-241,BIJULEE TEA ESTATE NEG-699,Private Limited Company,Golaghat,"Bijulee Tea Private Ltd. Head Office, 6, near Shiv Mandir, Alupatty, Ward No- 4, Assam 785621",no,1
+gs-as-co-242,NARAYAN PRASAD GATTANI,Partnership Firm,Jorhat,"P.O. PURANA TITABOR, VIA TITABOR, DIST: JORHAT, ASSAM",no,1
+gs-as-co-243,MOUCHAK AGRO LLP,LLP,Titabor,"Rajabari Tea Estate & Factory, Rajabari Tea Estate, Rajabahar, P.O Borholla, Titabor, Assam 785631",no,1
+gs-as-co-244,P.C. JHA,Private Limited Company,Kolkata,"23N.S. ROAD, KOL-1",no,1
+gs-as-co-245,NAND LAL SHARDA,Partnership Firm,Hailakandi,"SHREE KARNI TEA CO., P.O: & DIST: HAILAKANDI, ASSAM",no,1
+gs-as-co-246,RAHUL TUSNIAL,Proprietorship / Family Estate,Hailakandi,"P.O.CHANDIPUR DIST.HAILAKANDI,ASSAM",no,1
+gs-as-co-247,RAMWATER AGARWAL,Proprietorship / Family Estate,Tinsukia,"CHAMBER ROAD, TINSUKIA-786125",no,1
+gs-as-co-248,BURNIE BRAES TEA CO.,Partnership Firm,Kolkata,12 INDIA EXCHANGE PLACE KOLKATA-1,no,1
+gs-as-co-249,B. GUPTA (TEA) PVT LTD,Private Limited Company,Hailakandi,"P.O. JAFFRIBUND, DIST: HAILAKANDI, ASSAM",no,1
+gs-as-co-250,BHUWALKA TRADING AND TEA CO (P) LTD,Private Limited Company,Kolkata,"135, BRB BASU ROAD, KOLKATA - 700 001",yes,1
+gs-as-co-251,LALLAMUKH TEA CO. PVT. LTD,Private Limited Company,Kolkata,"""AZIMGANJ HOUSE"" , 5TH FLOOR, 7, CAMAC STREET, KOLKATA-700017",no,1
+gs-as-co-252,LALLACHERRA TEA CO. PVT. LTD.,Private Limited Company,Kolkata,6 LYON'S RANGE KOLKATA-1,no,1
+gs-as-co-253,KUNCHUNPORETEA CO. LTD.,Public Limited Company,Kolkata,"24.CH. AVENUE,6TH FLOOR, KOLKATA-13",yes,1
+gs-as-co-254,SHRI RAM TEA COMPANY PRIVATE LIMITED,Private Limited Company,Kolkata,"24, R.N. MUKHERJEE ROAD, 6TH FLOOR, KOLKATA-1",no,1
+gs-as-co-255,MANIPUR TEA CO. PRIVATE LIMITED,Private Limited Company,Kolkata,"MANIPUR TEA CO PVT LTD, CONTINENTAL CHAMBER, 4TH FLOOR,15 AHEMANTA BASU SARANI, KOLKATA -700001",yes,1
+gs-as-co-256,NARSINGPORE TEA CO LTD,Public Limited Company,Hailakandi,"P.O. JAFFRIBUND, DIST: HAILAKANDI, ASSAM",yes,1
+gs-as-co-257,DHELAI TEA CO. PVT. LTD,Private Limited Company,Kolkata,"M/S DHELAI TEA CO. PVT. LTD. ""CHATTERJEE INTERNATIONAL CENTRE"" 33A, JAWAHARLAL NEHRU ROAD,16 TH FLOOR,SUITE NO.9, KOLKATA-700071.",no,1
+gs-as-co-258,NIDHI PACKARA PVT LTD,Private Limited Company,Kolkata,25A CR AVENUE KOLKATA- 700072,no,1
+gs-as-co-259,CHERRA KANDSARI SUGAR MILL,Partnership Firm,Tinsukia,"CHAMBER ROAD, TINSUKIA",no,1
+gs-as-co-260,CACHAR NATIVE GOINT STOCK CO.LTD,Public Limited Company,Karimganj,"P.O. VERNERPUR, DIST:KARIMGANJ,ASSAM",yes,1
+gs-as-co-261,UMABARI TEA CO. PVT. LTD.,Private Limited Company,Jorhat,"PADAM HOUSE, RAJBARI, JORHAT.",no,1
+gs-as-co-262,TYROON TEA COMPANY,Private Limited Company,Kolkata,"TYROON TEA COMPANY LTD. MCLEOD HOUSE, 3, N.S. ROAD, KOLKATA-700001",yes,1
+gs-as-co-263,N P GHATTANI,Proprietorship / Family Estate,Jorhat,"DHANSIRI TEA PLANTATION PVT LTD, P.O. PURANA TITABOR, DIST: JORHAT,ASSAM",no,1
+gs-as-co-264,H.P. BAROOAH,Private Limited Company,Kolkata,"11 PARK STREET, 9TH FLOOR, KOL-16",yes,2
+gs-as-co-265,POPULAR TIE-UP PVT LTD,Private Limited Company,Kolkata,"1004/05, KIRSHNA BUILDING, 10TH FLOOR, 224,A.J.C.BOSE ROAD, KOLKATA-700017",no,1
+gs-as-co-266,DIRECTOR TOCKLAI EXPERIMENTAL STATION,Proprietorship / Family Estate,Jorhat,"P.O. CINNAMARA, DIST: JORHAT, ASSAM",no,2
+gs-as-co-267,RONTU BARUAH,Proprietorship / Family Estate,Golaghat,"P.O. & DIST: GOLAGHAT, ASSAM",no,1
+gs-as-co-268,PADAM PLANTATIONS PVT LTD,Private Limited Company,Jorhat,"PADAM HOUSE, RAJABARI, JORHAT, ASSAM",no,1
+gs-as-co-269,SOUTH BORSAIKOTA TEA ESTATE,Private Limited Company,Jorhat,"Jorhat, Assam",no,1
+gs-as-co-270,MADHAB SAIKIA,Proprietorship / Family Estate,Jorhat,"NA-ALI, BANGALPUKHURI, JORHAT- 1",no,1
+gs-as-co-271,NAINA JOHAR,Proprietorship / Family Estate,Kolkata,"1004/05, KIRISHNA BUILDING, 10TH FLOOR 224,A.J.C.BOSE ROAD, KOLKATA-700017",no,1
+gs-as-co-272,DURGABARI TEA ESTATE WORKERS CO-OPERATIVE SOCIETY LTD.,Public Limited Company,Jorhat,"JAIL ROAD,JORHAT",yes,1
+gs-as-co-273,THE CHAMONG TEA CO LTD,Corporate Conglomerate,Golaghat,"P.O. TITABAR, DIST:GOLAGHAT",yes,1
+gs-as-co-274,SHYAM TEA PLANTATIONS,Proprietorship / Family Estate,Jorhat,"GORAJAN HOUSE, P.O. BORHOLLA, DIST; JORHAT, ASSAM",no,1
+gs-as-co-275,Sangam Devcon Pvt. Ltd.,Private Limited Company,Kolkata,"BHASKAR TEA & IND. LTD2, B.T.M. SARANI, KOL-1",no,1
+gs-as-co-276,THE SCOTTISH ASSAM (INDIA) LTD,Corporate Conglomerate,Jorhat,HEELEAKAH T.E. P.O. KHARIKATIA,yes,1
+gs-as-co-277,PRADIP BARUAH,Proprietorship / Family Estate,Jorhat,"P.O. CHOWTANG, DIST: JORHAT, ASSAM",no,1
+gs-as-co-278,R N SHARMA(HUF),Proprietorship / Family Estate,Jorhat,"P.O. GOHAINBARI, DIST: JORHAT, ASSAM",no,1
+gs-as-co-279,GOBINDAPORE TEA CO. PVT LTD,Private Limited Company,Jorhat,"MADHUPUR HOUSE, JORHAT",no,1
+gs-as-co-280,A.BHATIA,Proprietorship / Family Estate,Guwahati,"BAPL, ULUBARJI,GUWAHATI.",no,1
+gs-as-co-281,NARAYANPUR TEA CO.(P) LTD.,Private Limited Company,Jorhat,"MITHAPUKHURI ROAD, JORHAT",no,1
+gs-as-co-282,NEW SONWAL TEA CO.(PVT) LTD,Private Limited Company,Jorhat,"LAXMI NAGAR, CLUB ROAD, JORHAT, ASSAM",no,1
+gs-as-co-283,ANIL SHARMAH,Proprietorship / Family Estate,Jorhat,"P.O. KAKAJAN, DIST: JORHAT, ASSAM",no,1
+gs-as-co-284,SONTONZA CONSTRUCTION AND CARRIERS PVT LTD,Private Limited Company,Guwahati,"P.O.& DIST: GUWAHATI, ASSAM",no,1
+gs-as-co-285,JAGANATH DEV GOSWAMI,Proprietorship / Family Estate,Jorhat,"P.O. SOTAI, DIST: JORHAT, ASSAM",no,1
+gs-as-co-286,SHRI SHRI DAKHINPAT SATRA SATRADHIKAR,Proprietorship / Family Estate,Jorhat,"P.O. CHENIJAN, DIST: JORHAT, ASSAM",no,1
+gs-as-co-287,KAMALPUR (ASSAM) T.E. (P) LTD.,Private Limited Company,Jorhat,"K K B ROAD, P.O. & DIST: JORHAT, ASSAM",yes,3
+gs-as-co-288,VIJAY KUMAR KASERA,Proprietorship / Family Estate,Jorhat,C/O PARSURAM TEA CO. P-15 BARLING K STREET 3R FLOOR R.N-9,no,1
+gs-as-co-289,PURANIMATI PLANTATION PRIVATE LTD,Private Limited Company,Guwahati,"HAZARIKA COMPLEX, CROSSING PLAZA, G S ROAD, GANESHGURI, GUWAHATI- 781 006",no,1
+gs-as-co-290,UMACHARAN BARUA AND OTHERS,Partnership Firm,Jorhat,"C/O BANI BARUA, LAKHIBARI TEA ESTATE, P.O. CHENIJAN, DIST: JORHAT, ASSAM",no,2
+gs-as-co-291,P.K. BEZBARUAH,Private Limited Company,Jorhat,"A T ROAD, TARAJAN, P.O. & DIST: JORHAT, ASSAM, PIN: 785 001",yes,7
+gs-as-co-292,LOHPOHIA TEA COMPANY PVT.LTD,Private Limited Company,Jorhat,"MARWARY PATTY JORHAT- 2, ASSAM",no,1
+gs-as-co-293,KAKADONGA T.E.S. PVT LTD,Private Limited Company,Jorhat,K.B. ROAD JORHAT,no,1
+gs-as-co-294,PRABHUNI TEA COMPANY,Proprietorship / Family Estate,Jorhat,"P.O. GOTONGA, DIST: JORHAT, ASSAM",yes,3
+gs-as-co-295,BAHANI TEA CO. PVT. LTD.,Private Limited Company,Jorhat,"P.O. BAHANI, DIST:JORHAT, ASSAM",no,1
+gs-as-co-296,BHASKAR JYOTI BARUAH,Proprietorship / Family Estate,Jorhat,"VILL: HAMDOI, P.O. PURANA TITABOR, DIST: JORHAT, ASSAM",no,1
+gs-as-co-297,"S S K EXPORTS, LTD.",Public Limited Company,Kolkata,"37, SHALESPANE SANIL KOLKATA- 17",yes,1
+gs-as-co-298,PROBHAT KAMAL BEZBORUAH,Private Limited Company,Jorhat,"P.O - NAKACKARI, DIST - JORHAT,ASSAM.",yes,1
+gs-as-co-299,BOKAHOLA TEA CO. (P) LTD.,Private Limited Company,Jorhat,"TARAJAN, JORHAT, ASSAM",yes,3
+gs-as-co-300,McLeod Russel India Limited,Corporate Conglomerate,Kolkata,"Mcleod Russel India limited, Surendra Mohan Ghosh Sarani, 4, Mangoe Ln, Kolkata, West Bengal 700001",yes,1
+gs-as-co-301,M.C. KHAUND,Proprietorship / Family Estate,Jorhat,"JORHAT, ASSAM",no,1
+gs-as-co-302,JOTIN BORCHETIA,Proprietorship / Family Estate,Jorhat,"PULIBOR JONAKI NAGAR, P.O. & DIST: JORHAT, ASSAM",no,1
+gs-as-co-303,S.V. MEHTA,Private Limited Company,Jorhat,"P.O. MARIANI, DIST: JORHAT, ASSAM",no,1
+gs-as-co-304,B.K. SHARMA,Proprietorship / Family Estate,Guwahati,"P.O. GITANAGAR, HOUSE NO 1, ANANDA PAT, 300NARANGI ROAD,GUWAHATI, ASSAM-781021",no,1
+gs-as-co-305,ASSAM TEA CORPORATION LTD.,Corporate Conglomerate,Guwahati,"HOUSEFED COMPLEX, BELTOLA, GUWAHATI - 6",yes,1
+gs-as-co-306,JISHNU BARUAH,Proprietorship / Family Estate,Jorhat,"BARUAH ESTATES (P) LTD, J.B. ROAD, JORHAT",no,2
+gs-as-co-307,SYEDBARI TEA COMPANY PVT LTD,Private Limited Company,Jorhat,"B.G. ROAD, P.O. & DIST: JORHAT, ASSAM",no,1
+gs-as-co-308,A.N. SECURITIES PVT.LTD.,Private Limited Company,Kolkata,"23/24 RADHA BAZAR STREET,4TH FLOO KOLKATA-700001",yes,1
+gs-as-co-309,SOTAI TEA CO PVT LTD,Private Limited Company,Jorhat,"P.O BHOKOTGAON, DIST: JORHAT",no,1
+gs-as-co-310,TIRUAL BORTIMAN TEA CO (P) LTD,Private Limited Company,Jorhat,"AROHON, MITHAPUKHURI ROAD, P.O. & DIST: JORHAT, ASSAM",no,1
+gs-as-co-311,SANDHAN PRASAD BAROOAH,Proprietorship / Family Estate,Jorhat,"OPP. JORHAT COLLEGE, NA ALI, JORHAT",no,1
+gs-as-co-312,SONAPUR TEA CO PVT LTD,Private Limited Company,Kolkata,"61-B PARK STREETS, NEELAM APT., FLT NO. 2B, KOLKATA- 16",no,1
+gs-as-co-313,BARDUAR TEA ESTATE,Private Limited Company,Kamrup,"WFM9+8XX Barduar Tea Gardens, Barduar, Lichu Bagan, Barduar Tea Garden No.2, Assam 781120",no,1
+gs-as-co-314,RANI TEA ESTATE,Private Limited Company,Kamrup,"3J66+7HP Rani Tea Garden, Kallapara, Assam 781131",no,1
+gs-as-co-315,BHAGAWATI TEA ESTATE,Private Limited Company,Karbi Anglong,"Karbi Anglong, Assam",no,1
+gs-as-co-316,PELE KHEZIE,Proprietorship / Family Estate,Karbi Anglong,"P.O. LAHORIJAN, DIST: KARBI ANGLONG",no,1
+gs-as-co-317,MAA SURJEE NEG-1117,Private Limited Company,Karbi Anglong,"Karbi Anglong, Assam",no,1
+gs-as-co-318,DEOPANI TEA ESTATE,Private Limited Company,Karbi Anglong,"Deopani Durga Temple, 01, Near Deopani Gate NH39, Deopani, Karbi Anglong, Assam 782470, Assam 785602",no,1
+gs-as-co-319,BHAWANI TEA ESTATE NEG-492,Private Limited Company,Guwahati,"HOUSE NO, Bhawani Tea Industries, 13, Jyoti Path, Subash Pally, Shyam Nagar, Dhirenpara, Guwahati, Assam 781025",no,1
+gs-as-co-320,BOKAJAN TEA CO PVT LTD,Private Limited Company,Dimapur,"HUSSAIN HOUSE, CIRCULAR ROAD, DIMAPUR, NAGALAND",no,1
+gs-as-co-321,BANASPATY TEA & INDUSTRIES PVT. LTD.,Private Limited Company,Karbi Anglong,"BANASPATY TEA & INDUSTRIES PVT. LTD.P.O- DEOPANI, DIST- KARBIANGLONG, ASSAM",no,1
+gs-as-co-322,BARPATHAR TEA COMPANY ((P) LTD.,Private Limited Company,Karbi Anglong,"P.O-BARPATHAR, DIST-KARBIANGLONG, ASSAM",no,1
+gs-as-co-323,AMBA TEA ESTATE NEG-398,Private Limited Company,Sivasagar,"Ward Number 5, Amba Tea Company, JP Agarwalal Path, Sivasagar, Assam 785640",no,1
+gs-as-co-324,NIRJA TEA ESTATE NEG-1118,Private Limited Company,Karbi Anglong,"Karbi Anglong, Assam",no,1
+gs-as-co-325,PRATIMA DAS,Proprietorship / Family Estate,Karbi Anglong,"P.O. DHANSIRIPAR, DIST: KARBIANGLONG, ASSAM",no,1
+gs-as-co-326,RANGSALI TEA COMPANY PVT. LTD.,Private Limited Company,Golaghat,"JALLAN HOUSE, G.F. ROAD, GOLAGHAT.",no,1
+gs-as-co-327,SAKAMBARI NEG-,Private Limited Company,Karbi Anglong,"Karbi Anglong, Assam",no,1
+gs-as-co-328,INDRA BALLABH GOSWAMI,Proprietorship / Family Estate,Karbi Anglong,"P.O. DISIRIGAON SATRA, DIST: KARBI ANGLONG, ASSAM",no,1
+gs-as-co-329,SURMA VILLY PLANTATION PVT LTD,Private Limited Company,Silchar,"AMBIKAPATTY,CHERCH ROAD. P.O- SILCHAR. DIST- CACHAR",no,1
+gs-as-co-330,BASANTIPUR TEA CO LTD,Public Limited Company,Cachar,"P.O. MEDELY, DIST: CACHAR, ASSAM",yes,1
+gs-as-co-331,BARAK VALLEY CEMENT LTD.,Public Limited Company,Kolkata,"CF-361 SALT LAKE CITY, KOLKATA-64",yes,3
+gs-as-co-332,DEWAN MANIKCHAND WARDS ESTATE,Government / PSU,Guwahati,"HOUSEFED COMPLEX DISPUR,GUWAHATI-6",yes,2
+gs-as-co-333,RABBANIA TE,Private Limited Company,Karimganj,"Karimganj, Assam",no,1
+gs-as-co-334,RAJARAMPORE TEA& INDUSTRIES (P) LTD.,Private Limited Company,Silchar,"M/S RAJARAMPORE TEA& INDUSTRIES (P) LTD.SAMGAM BAZAR, SILCHAR -1",no,1
+gs-as-co-335,LILI MORE,Proprietorship / Family Estate,Kolkata,"23 N.S. ROAD, KOL-1",no,1
+gs-as-co-336,MANTRI TEA COMPANY PRIVATE LTD,Private Limited Company,Kolkata,"CONTINENTAL CHAMBER, 4TH FLOOR, 15A HEMANTA BASU SARANI, KOLKATA- 700 001",yes,1
+gs-as-co-337,BIJOY KRISHNA SADHAN ASHRAM TRUST BOARD,Proprietorship / Family Estate,Karimganj,"P.O. NARENDRAPUR, 24- PARAGANAS, WEST BENGAL",no,1
+gs-as-co-338,VISHNU TEA & INDUSTRIES PVT LTD,Private Limited Company,Kolkata,"C-3/3, GILLANDER HOUSE, 8- N. S ROAD, KOLKATA- 700 001",no,1
+gs-as-co-339,HANUMAN TEXNIT & INDUSTRIES LTD,Public Limited Company,Karimganj,NICCO HOUSE 2 HARE STREET6TH FI,yes,1
+gs-as-co-340,B.L. SUTODIA,Private Limited Company,Kolkata,"24 R.N. MUKHERJEE ROAD, KOLKATA-700001",no,1
+gs-as-co-341,BAITAKHAL PLANTATIONS (P) LTD.,Private Limited Company,Karimganj,"B-1/24,SECTOR-A ALIJANG, LUCKNOO-24",no,1
+gs-as-co-342,S.S. BAGARIA,Private Limited Company,Kolkata,"SHYAMKUNJ 12C, LORD SINHAROAD, KOLKATA-700001",no,1
+gs-as-co-343,SAKHENDU SHAKHAR DEB,Proprietorship / Family Estate,Karimganj,"P.O - BAZARGHAT, DIST - KARIMGANJ, ASSAM.",no,1
+gs-as-co-344,SYLHET TEA OF INDUSTRY LTD.,Public Limited Company,Karimganj,"R.K. MISSION RD, P.O & DIST-KARIMGANJ",yes,1
+gs-as-co-345,GUTTU & CO (P) LTD,Private Limited Company,Silchar,"M/S GUTTU & CO (P) LTD, JANIGANJ BAZAAR, SILCHAR-788001",no,1
+gs-as-co-346,BIJINI DOOARS TEA COMPANY LTD,Public Limited Company,Kolkata,KOLKATA,yes,1
+gs-as-co-347,EASTERN DOOARS TEA CO. LTD,Public Limited Company,Kolkata,"SHANTINIKETAN BUILDING, 8 CAMAC STREET ,KOLKATA",yes,2
+gs-as-co-348,NORTHERN EVANGELICAL LUTHERAN CHARCH,Proprietorship / Family Estate,Kolkata,"P.O. DUMKA, JHARKHAND",no,1
+gs-as-co-349,KANOI PLANTATIONS PVT. LTD.,Private Limited Company,Kolkata,"4, HASTINGS PANK OAD, CALCUTTA-27",yes,1
+gs-as-co-350,SILONIBARI TEA COMPANY LIMITED,Public Limited Company,Kolkata,"NIHARIKA, FLAT NO 103, 17/1C, ALIPORE ROAD, KOLKATA- 700 028",yes,1
+gs-as-co-351,BENGAL TEA & FABRICS LTD.,Public Limited Company,Kolkata,M/S BENGAL T.E. CENTURY TOWER KOLKATA-700017,yes,3
+gs-as-co-352,UPPER GANGES SUGER@INDUSTRIES LTD.,Public Limited Company,Kolkata,"9/1, R.N. UKHERJEE RD, KOLKATA-1",yes,1
+gs-as-co-353,M.K. SHAH EXPORTS LIMITED,Corporate Conglomerate,Mumbai,"M.K. HOUSE, PLOT NO. 19, NORTH SOUTH ROAD NO. 12, J.V.P.D. SCHEME VILLE PARLE (W), MUMBAI-400049",yes,1
+gs-as-co-354,MADHUPUR TEA ESTATE PVT.LTD.,Private Limited Company,Jorhat,"MADHUPUR HOUSE, K.K.B. ROAD, JORHAT- 785 001",yes,1
+gs-as-co-355,GOPAL KRISHNA TEA CO. PVT. LTD.,Private Limited Company,Jorhat,"P.O. MARWARI PATTY, JORHAT,ASSAM",no,2
+gs-as-co-356,RAJEN GOSWAMI,Proprietorship / Family Estate,Nagaon,"P.O. CHAPANALLA, DIST: NAGAON, ASSAM",yes,1
+gs-as-co-357,HANUMAN PLANTATIONS LTD.,Public Limited Company,Kolkata,"HANUMAN PLANTATIONS LTD, NICCO HOUSE, 2, HARE STREET, KOLKATA-700001",yes,1
+gs-as-co-358,ZIAUDDIN AHMED,Proprietorship / Family Estate,Dibrugarh,"C.R. BUILDING, BHAIRAGIMOTH, DIBRUGARH,ASSAM",no,1
+gs-as-co-359,NABA GOPANI,Partnership Firm,Nagaon,"P.O.JHUMARMUR DIST.NAGAON, ASSAM",yes,1
+gs-as-co-360,ASSAM COMMERCIAL COMPANY,Partnership Firm,Nagaon,"MARWARY PATTY, NAGAON ,ASSAM",yes,1
+gs-as-co-361,PROMODE CHANDRA GOSWAMI,Proprietorship / Family Estate,Nagaon,"P.O. CHAPANALLA, DIST: NAGAON",yes,1
+gs-as-co-362,IMRAN JAFAR HAQUE,Proprietorship / Family Estate,Guwahati,"S.K. BHUYAN ROAD, 304 SURYA APARTMENT, GUWAHATI-1",no,1
+gs-as-co-363,G.D.TIE-UP PVT LIMITED,Private Limited Company,Nagaon,"P.O.JAKHALABANDHA DIST.NAGAON,ASSAM",no,1
+gs-as-co-364,ATCL,Government / PSU,Guwahati,"ASSAM TEA CORPORATION LTD. HOUSEFED COMPLEX, DISPUR, GUWAHATI-6",yes,1
+gs-as-co-365,LT NUMAN MAHAMMAD,Proprietorship / Family Estate,Nagaon,"P.O. & DIST: NAGAON, ASSAM",no,1
+gs-as-co-366,SHREE KRISHNA TEA CO.(PVT) LTD,Private Limited Company,Nagaon,"P.O. AMSOI BAZAR, DIST: NAGAON, ASSAM",no,1
+gs-as-co-367,ALOME AHMED & OTHERS,Proprietorship / Family Estate,Nagaon,"KUTUBUDDIN AHMED ROAD, P.O. NAGAON",no,1
+gs-as-co-368,I. HOLANI,Private Limited Company,Kolkata,"RNT PLANTATION LTD. 1/2 OLD COURT HOUSE, KOLKATA.",yes,1
+gs-as-co-369,MODINAGAR TEA CO. (P) LTD,Private Limited Company,Dibrugarh,"JALANNAGAR, DIBRUGARH-786005, ASSSAM",yes,1
+gs-as-co-370,S L MORE,Proprietorship / Family Estate,Sivasagar,"USHAPUR, P.O. MORANHAT, DIST: SIVSAGAR, ASSAM",no,1
+gs-as-co-371,BANSHIDHAR SEWBHAGOVAN & CO,Private Limited Company,Sivasagar,"Sivasagar, Assam",no,2
+gs-as-co-372,RAFIULLA TEA AND INDUSTRIES PVT LTD,Private Limited Company,Dibrugarh,"SEUJPUR, P.O. & DIST: DIBRUGARH",no,1
+gs-as-co-373,AMGOORIE INDIA LTD,Public Limited Company,Kolkata,"AIL,CAMELLIN HOUSE 14, GURUSADAR ROAD KOL- 19",yes,1
+gs-as-co-374,MAHENDRA KUMAR AGARWALLA,Proprietorship / Family Estate,Sivasagar,"RIVER VALLEY TEA CO PVT LTD, BISHMILE, P.O. CHABUA-786184",no,1
+gs-as-co-375,J.P. KANARIA,Partnership Firm,Kolkata,"ATMARAM & CO., 4, INDIA EXCHANGE PLACE, KOLKATA- 700 001",no,1
+gs-as-co-376,AMGOORIE INDIA LIMITED,Public Limited Company,Kolkata,ALL CAMELLIA HOUSE 14GURUSADAY ROAD KOL- 19,yes,1
+gs-as-co-377,A. AGARWAL,Proprietorship / Family Estate,Dibrugarh,"P.O. SWJPUR, DIBRUGARH-786001",no,1
+gs-as-co-378,BIHUBARI TEA ESTATE,Private Limited Company,Sivasagar,"Sivasagar, Assam",no,1
+gs-as-co-379,MADOORIE TEA ESTATE PVT LTD,Private Limited Company,Kolkata,"11- R. N. MUKHERJEE ROAD, 7TH FLOOR, NILHAT HOUSE, KOLKATA- 700 001",no,1
+gs-as-co-380,BANSIDHAR BADRIDASS MODI (P) LTD,Private Limited Company,Dibrugarh,"JALANNAGAR, DIBRUGARH, ASSAM, PIN: 786 005",yes,1
+gs-as-co-381,N.K. PODDAR,Proprietorship / Family Estate,Sivasagar,P.O. SONARI. DISY. SIVSAGAR.ASSAM,no,1
+gs-as-co-382,DURGA PRASAD AGARWALLA,Partnership Firm,Sivasagar,"P.O. SIMLUGURI, DIST: SIVSAGAR, ASSAM",no,1
+gs-as-co-383,KANCO TEA & INDUSTRIES LTD,Corporate Conglomerate,Kolkata,"31 SHAKESPEARE SARANI, JASMINE TOWER, 3RD FLOOR, KOL-17",yes,2
+gs-as-co-384,KRISHNABEHARI TEA CO. LTD.,Public Limited Company,Kolkata,"KRISHNABEHARI TEA CO. LTD. 5 FANCY LANE, KOLKATA- 1",yes,1
+gs-as-co-385,JYOTI HOLDINGS PVT LTD,Government / PSU,Kolkata,"29B, RABINDRA SARANI, ROOM NO 4 3RD FLOOR KOL-73",yes,1
+gs-as-co-386,MR.AJIT CHALIAHA(MANAGING PARTNAR),Partnership Firm,Sivasagar,"P.O.NO.57 DIBRUGARRH,ASSAM",no,1
+gs-as-co-387,BEHUBAR TEA CO PVT LTD,Private Limited Company,Dibrugarh,"MODI HOUSE, JALLAN NAGAR, DIBRUGARH, ASSAM",no,1
+gs-as-co-388,RUKMINI TEA INDISTRIES (P) LTD,Private Limited Company,Kolkata,"NILHAT HOUSE, 7TH FLOOR, 11, R. N. MUKHERJEE ROAD, KOLKATA- 700001. ( WEST BENGAL)",no,1
+gs-as-co-389,NOORBARI TEA COMPANY PVT. LTD.,Private Limited Company,Guwahati,"21 M.C. ROAD, GHY-3",no,1
+gs-as-co-390,PANBARI TEA COMPANY LTD,Public Limited Company,Kolkata,"NICCO HOUSE, 4TH FLOOR, 7 CHURCH LANE KOL-1",yes,1
+gs-as-co-391,PULSAR COMMERCE PRIVATE LTD,Private Limited Company,Kolkata,"33A JLN ROAD, CHATTERJEE INTERNATIONAL CENTRE, 11TH FLOOR, FLAT NO.10, KOL-71",no,1
+gs-as-co-392,DR. PROMOD KANOI,Private Limited Company,Sonitpur,P.O. DHAKIAJULI. DIST- SONITPUR,no,1
+gs-as-co-393,KARAN PAUL,Partnership Firm,Sonitpur,"P.O. THAKURBARI, DIST: SONITPUR, ASSAM",yes,2
+gs-as-co-394,SANTUS KR. BAGRODIA,Private Limited Company,Kolkata,"GANGA JAMUNA, 28/1 SHAKESPEARE SARANI, KOL-17",yes,1
+gs-as-co-395,ITP LIMITED,Public Limited Company,Kolkata,"KISHORE BHAWAN, 17- R. N MUKHERJEE ROAD, KOLKATA- 700 001",yes,1
+gs-as-co-396,ISHWARI PRASAD KANOI,Private Limited Company,Kolkata,M/S TULIP TEA CO. LTD. KOL-20,no,1
+gs-as-co-397,HIAJULI TEA COMPANY LIMITED,Public Limited Company,Kolkata,"CHATTERJEE INT.CENTRE,33A, JL NRHRU ROAD KOLKATA-70001",yes,1
+gs-as-co-398,SPBP TEA PLANTATION LTD.,Public Limited Company,Sonitpur,"P.O. BINDUKURI, DIST: SONITPUR",yes,3
+gs-as-co-399,DHENDAI TEA AND INDUSTRIES PVT LTD,Private Limited Company,Kolkata,"9,BRABOURNE ROAD 3RD FLOOR,KOLKATA- 700001",no,1
+gs-as-co-400,HOOGRAJULI (ASSAM) TEA CO. LTD.,Public Limited Company,Kolkata,"HOOGRAJULI (ASSAM) TEA CO. LTD 7 CHURCH LANE, KOL-1",yes,1
+gs-as-co-401,BAGHMARI TEA CO.LTD.,Public Limited Company,Kolkata,"3- NETAJI SUBHAS ROAD, KOLKATA-700 001",yes,1
+gs-as-co-402,SONABHEEL TEA LTD.,Public Limited Company,Kolkata,"41, SHAKESPEAR SARANI KOLKATA- 17",yes,2
+gs-as-co-403,BELSERI TEA COMPANY INDIA LTD,Public Limited Company,Kolkata,BESERI TEA CO.(I)LTD21 RNMUKHARJEE ROAD. KOLKATA-1,yes,1
+gs-as-co-404,MANISH KANOI,Private Limited Company,Kolkata,"NICCO HOUSE, 4TH FLOOR, 7- CHUCH LANE, KOLKATA- 1",yes,1
+gs-as-co-405,THE BORMAHJAN TEA CO.(1936) LTD.,Public Limited Company,Kolkata,"3 NETAJI SUBHAS ROAD, KOLKATA - 1",yes,2
+gs-as-co-406,KESAR COMMERCIAL PVT. LTD.,Private Limited Company,Kolkata,"21, R. N. MUKHERJEE ROAD, KOLKATA- 700 001",no,1
+gs-as-co-407,KOLONY TEA ESTATE PVT LTD,Private Limited Company,Kolkata,"24 HEMANT BASU SARANI, KOL-1",no,2
+gs-as-co-408,DIPANKAR CHATTERJEE,Private Limited Company,Kolkata,"ITP LTD. 17 R.N. MUKHERJEE ROAD, KOL-1",yes,1
+gs-as-co-409,ASSAMBROOK LIMITED,Public Limited Company,Kolkata,"16, BONFIELD LANE, KOLKATA-700 001",yes,1
+gs-as-co-410,MOSIR AHMED,Partnership Firm,Sonitpur,"P.O. PANIBHARAL, VIA BISWANATH CHARIALI, DIST: SONITPUR, ASSAM",no,1
+gs-as-co-411,HANUMAN TEA CO LTD,Public Limited Company,Kolkata,"FMC FORTUNA, 1ST FLOOR, KOLKATA- 700 020",yes,1
+gs-as-co-412,Sookerating Tea Estate Private Limited,Private Limited Company,Doomdooma,Doomdooma Assam 786151,yes,1
+gs-as-co-413,KANOI ESTATES PVT. LTD.,Private Limited Company,Kolkata,"24, R.N. MUKHARJEE ROAD, KOLKATA- 700 001.",no,1
+gs-as-co-414,PADMADHAR TEA CO(P) LTD,Private Limited Company,Tinsukia,"P.O. DIGBOI, DIST: TINSUKIA, ASSAM",no,1
+gs-as-co-415,JALANNAGAR DEVELOPMENT PVT. LTD.,Corporate Conglomerate,Dibrugarh,"P.O. JALAN NAGAR, DIST: DIBRUGARH, ASSAM",yes,4
+gs-as-co-416,MADHUKAR KHEMKA,Proprietorship / Family Estate,Dibrugarh,"P.O. JALANNAGAR, CHANDMANGHAT, PALTAN BAZAR, DIST: DIBRUGARH, ASSAM",yes,1
+gs-as-co-417,SHRI M.K.BHATTACHARJEE,Proprietorship / Family Estate,Tinsukia,"KONAPATHAR T.E., P.O.- KOTHALGURI, DIST: TINSUKIA (ASSAM)",no,1
+gs-as-co-418,Lankashi Tea and Seed Estates Private Limited,Private Limited Company,Tinsukia,Makum Junction Tinsukia Assam 786170,yes,1
+gs-as-co-419,LIMBUGURI TEA PVT LTD,Private Limited Company,Dibrugarh,"P.O. JALANNAGAR, DIST: DIBRUGARH",yes,1
+gs-as-co-420,LEDO TEA COMPANY LIMITED,Public Limited Company,Kolkata,"LEDO TEA CO LTD, SIR RNM HOUSE, 3B LAL BAZAR STREET, KOLKATA- 700 001",yes,1
+gs-as-co-421,Ghanashyam Lahoti proprietorship,Partnership Firm,Tinsukia,Doomdooma / Tinsukia Assam,yes,1
+gs-as-co-422,C. K. DHANUKA,Proprietorship / Family Estate,Kolkata,"4A, WOODBURN PARK, KOLKATA-20",yes,1
+gs-as-co-423,J.N. Sarma and other HUF legal heirs,Proprietorship / Family Estate,Tinsukia,Buridihing Khatangpani P.O. Pengaree Tinsukia Assam 786176,yes,1
+gs-as-co-424,KISSNESS T.E.,Private Limited Company,Tinsukia,"JITANI HOUSE BASBARI, TINSUKIA",no,1
+gs-as-co-425,SUNITA DHANUKA,Proprietorship / Family Estate,Doom Dooma,"P.O. DOOMDOOMA, UCHAMATI",no,1
+gs-as-co-426,ASHOK PARASRAMPURIA,Partnership Firm,Dibrugarh,"KHALIAMARI, DIST: DIBRUGARH, ASSAM",no,1
+gs-as-co-427,ROSSELL TEA (DIVISION OF ROSSELL INDIA LIMITED),Corporate Conglomerate,Kolkata,"WARREN TEA LTD., SUVIRA HOUSE, 4B, HUNGERFORD STREET, KOLKATA-17",yes,4
+gs-as-co-428,O.P. CHOKHANI,Private Limited Company,Tinsukia,"SADIYA FRONTIER TEA CO. (P) LTD., P.O. MAKUM",yes,2
+gs-as-co-429,CHARALI TEA & TEA SEED ESTATE,Private Limited Company,Tinsukia,"C8QX+R64 Charali Tea Factory, Chototingrai Te. 7/8 Nlr, Monkhooli, Assam 786148",no,1
+gs-as-co-430,Chandmari Tea Co Pvt Ltd,Private Limited Company,Tinsukia,Borguri Assam 786126,yes,1
+gs-as-co-431,MR. HEMANTA KUMAR GOGOI,Partnership Firm,Dibrugarh,GOGOI COMPLEX THANA CHARIALI DIBRUGARH,no,1
+gs-as-co-432,MAUD TEA & SEED CO. LTD.,Public Limited Company,Kolkata,"2 N C DUTTA SARANI, UNIT 1, KOLKATA - 700 001",yes,2
+gs-as-co-433,BAZALONI GROUP LTD,Public Limited Company,Kolkata,"9 NEW ROAD, KOLKATA-27",yes,1
+gs-as-co-434,Baghbari Tea Company Private Limited,Private Limited Company,Tinsukia,Lunpuria Bangali Gaon / Panitola Assam,yes,1
+gs-as-co-435,BAJRANGPUR CLONAL TEA PVT LTD,Private Limited Company,Dibrugarh,"R.K. BORDOLOI ROAD, DIBRUGARH",no,1
+gs-as-co-436,BUDHKARAN PRABHUDAYAL CHOUKHANY(HUF),Partnership Firm,Dibrugarh,"GOENKA MARKET, R K BORDOLOI PATH, DIBRUGARH, PIN: 786 001",no,1
+gs-as-co-437,GITA DEVI AGARWALLA & OTHERS,Partnership Firm,Tinsukia,"MAIN ROAD, P.O. DOOMDOOMA, DIST: TINSUKIA,ASSAM",no,1
+gs-as-co-438,The Ananda Bag Tea Company Limited,Public Limited Company,Tinsukia,Makum Junction Assam 786170,yes,1
+gs-as-co-439,NABIN CHANDRA CHAKRABORTY,Proprietorship / Family Estate,Tinsukia,"NEAR NAMGHAR, BORDOLOI NAGAR, P.O. & DIST: TINSUKIA, ASSAM, PIN: 786125",no,1
+gs-as-co-440,MONOHAR JALAN HUF,Proprietorship / Family Estate,Kolkata,"FLAT 1A, PARAMOUNT 25 BALLYGUNGE CIRCULAR ROAD, KOL-19",yes,1
+gs-as-co-441,HOLLONGHABI TEA ESTATE PVT. LTD.,Private Limited Company,Dibrugarh,"P.O. MOHANAGHAT, DIST; DIBRUGARH, ASSAM",no,1
+gs-as-co-442,Balabux Laxmi Narayan partnership - current group fit unresolved,Partnership Firm,Tinsukia,Rungagora Road Tinsukia Assam 786125,yes,1
+gs-as-co-443,KHMANI TEA COMPANY PVT. LTD.,Private Limited Company,Tinsukia,"MANCOTTA ROAD, CHOWKIDINGHEE, DIBRUGRAH-786001",no,1
+gs-as-co-444,Gangabari Tea Company Private Limited,Private Limited Company,Tinsukia,Chotahapjan Assam,yes,1
+gs-as-co-445,GAUTAM BERIA,Proprietorship / Family Estate,Dibrugarh,"OPP. SBI REGIONAL OFFICE, CHOWKIDINEE, DIBRUGARH,ASSAM",no,2
+gs-as-co-446,BURAGOHAIN AGRO ASSOCIATES,Partnership Firm,Tinsukia,"P.O. SAIKHOWAGHAT, DIST: TINSUKIA, ASSAM",no,1
+gs-as-co-447,Gillapukri Tea Company Limited,Public Limited Company,Tinsukia,Borguri Assam 786126,yes,1
+gs-as-co-448,TONGANAGAON TEA CO PVT LTD,Private Limited Company,Kolkata,"1002, HIMADRI APARTMENT, 22- BALLYGUNGE PARK ROAD, KOLKATA- 700 019",yes,1
+gs-as-co-449,SACHIN KASERA,Partnership Firm,Tinsukia,H.S.ROAD DIBRUGRAH,no,1
+gs-as-co-450,Segunbari Tea Company Limited,Public Limited Company,Margherita,Margherita Assam,yes,1
+gs-as-co-451,SAVITRI DEVI RASIWASIA,Partnership Firm,Tinsukia,"SIVSAKTI FLOUR MILL, TINSUKIA, ASSAM",no,1
+gs-as-co-452,Sankar Tea Company Private Limited,Private Limited Company,Tinsukia,Saikhowaghat / Dholla Assam 786154,yes,1
+gs-as-co-453,DULAL DAS AND OTHERS,Partnership Firm,Tinsukia,"OPP. RLY GATE NO 4, A T ROAD, HIJUGURI, DIST: TINSUKIA, ASSAM",no,1
+gs-as-co-454,Sadasiva Tea Company Private Limited,Private Limited Company,Tinsukia,Tinsukia Assam,yes,1
+gs-as-co-455,FATHEPUR TEA COMPANY,Private Limited Company,Tinsukia,"JHJP+FQ Fathepur Tea Estate Company, Rangajan Gaon No-1, Assam 786156",no,1
+gs-as-co-456,DHARMA BAHADUR SONER,Proprietorship / Family Estate,Tinsukia,P.O: MARGHERITA DIST TINSUKIA ASSAM,no,1
+gs-as-co-457,ONKARMAL KASERA,Proprietorship / Family Estate,Tinsukia,"P.O. PANITOLA, DIST: TINSUKIA",no,1
+gs-as-co-458,SATYANARAYAN KASERA,Proprietorship / Family Estate,Dibrugarh,"P.O. PANITOLA, DIST: DIBRUGARH",no,1
+gs-as-co-459,BALABUX LAXMINARAYAN,Private Limited Company,Tinsukia,"G8JF+Q4R Padumani Tea Estate, Bozaltoli Bongali Gaon, Assam 786126",yes,1
+gs-as-co-460,Prabhat Tea Estate Assam Private Limited,Private Limited Company,Doomdooma,Rupai Siding Doomdooma Assam 786153,yes,1
+gs-as-co-461,KANTI PRASAD TIBREWALA,Proprietorship / Family Estate,Tezpur,"KANTI PRASAD TIBREWALA, SINGRIMARI MAYUR BHAWAN TEZPUR.",yes,1
+gs-as-co-462,SUBHASH KUMAR BHARTIA,Partnership Firm,Moran,"C/O BHARTIA COMMERCIAL, MORAN",no,1
+gs-as-co-463,M/S DHUNSERI TEA & INDUSTRIES LIMITED,Corporate Conglomerate,Kolkata,DHUNSERI PETROCHEM &TEA LTD. DHUNSERI HOUSE 4A WOODBUM PARK KOLKATA-20,yes,1
+gs-as-co-464,GILLANDERS ARBUTHNOT & CO. LTD.,Corporate Conglomerate,Kolkata,"C4, GILLANDER HOUSE, N.S. ROAD, KOLKATA- 1",yes,7
+gs-as-co-465,DARSHANLAL ANAND PRAKASH & SONS PVT LTD,Private Limited Company,Kolkata,"KANAK BUILDING, 41- CHOWRINGHEE ROAD, KOLKATA-71",no,1
+gs-as-co-466,ARUNACHAL SAMAJ KALYAN SAMITY,Proprietorship / Family Estate,Silchar,"P.O: AMBIKAPATTY, DIST: SILCHAR, ASSAM",no,1
+gs-as-co-467,GILLANDERS ARBUTHNOT & CO. LTD,Corporate Conglomerate,Tinsukia,"KOTHARI NIWAS, 6B PENN ROAD, ALIPORE, KOLKAT- 27",yes,2
+gs-as-co-468,S.V. MOHTA,Proprietorship / Family Estate,Kolkata,"BHASKAR TEA & IND LTD. 2 , B.T.M. SONARI. KOLKATA-700001",no,1
+gs-as-co-469,SUBLIME AGRO LIMITED,Public Limited Company,Kolkata,"THE SUBLIME AGRO LTD., LORDS, 2ND FLOOR, LORDS SINHA ROAD, KOLKATA-71",yes,1
+gs-as-co-470,CONTEMPORARY INDUSTRIES LTD (TARAJAN TEA ESTATE),Public Limited Company,Dibrugarh,"TARAJAN TEA CO (P) LTD H.S.ROAD DIBRUGARH,ASSAM",yes,1
+gs-as-co-471,THE GROB TEA CO LTD,Corporate Conglomerate,Kolkata,GROB TEA CO. LTD.KOLKATA-700001,yes,1
+gs-as-co-472,AJIT KUMAR KHETAN,Proprietorship / Family Estate,Karbi Anglong,"SANTIPUR, P.O. BARPATHAR, DIST: KARBI ANGLONG, ASSAM",yes,1
+gs-as-co-473,BAGRODIA PLANTATIONS & INDUSTRIES (P) LTD.,Private Limited Company,Dibrugarh,"P.N. ROAD, SHANTIPARA, DIBRUGARH",yes,1
+gs-as-co-474,BATELI TEA CO LTD,Public Limited Company,Kolkata,"130,COTON STREET,KOLKATA- 700001",yes,1
+gs-as-co-475,BUDLAPARA TEA LLP,LLP,Kolkata,"15-PARK STREET, KOLKATA",yes,1
+gs-as-co-476,COSSIPORE TEA COMPANY PVT LTD,Private Limited Company,Kolkata,234/3A AJC BOSE RD KOLKATA-700020,no,1
+gs-as-co-477,MOHEEMA LTD,Public Limited Company,Dibrugarh,"H.S ROAD, DIBRUGARH, ASSAM",yes,2
+gs-as-co-478,L.N.CHOUDHARY,Private Limited Company,Guwahati,"DUGAR BHAWAN, FANCY BAZAR, GUWAHATI-781001",no,2
+gs-as-co-479,U S BORA,Private Limited Company,Guwahati,"SONTONZA CONSTRUCTION AND CARRIERS PVT LTD, GUWAHATI,ASSAM",no,2
+gs-as-co-480,BISHNUPUR TEA CO. PVT. LTD.,Private Limited Company,Guwahati,"DUGAR BHAWAN H.B. ROAD ,FANCYBAJAR, GUWAHATI.",no,1
+gs-as-co-481,DOYAPORE TEA INDUSTRIES (P) LTD.,Private Limited Company,Kolkata,"DOYAPORE TEA INDUSTRIES (P) LTD., 37 SHAKESPEARE SARANI, 2ND FLOOR, KOLKATA-17",yes,1
+gs-as-co-482,RYDAK SYNDICATE LIMITED,Corporate Conglomerate,Kolkata,"4 CLIVE ROW, KOL-1",yes,3
+gs-as-co-483,KARBI ANGLONG KHETAN TEA COMPANY,Partnership Firm,Golaghat,"G F ROAD, P.O. AND DIST: GOLAGHAT, ASSAM, PIN: 785621",no,1
+gs-as-co-484,ROSSEL TEA LIMITED,Public Limited Company,Baksa,"P.O. NAGRIJULI, DIST: BASKA, ASSAM",yes,4
+gs-as-co-485,SALONAH TEA PVT LTD,Private Limited Company,Kolkata,"52 CHOWRHINGEE ROAD, KOL-71",yes,1
+gs-as-co-486,BIDHAN CHANDRA DEB,Partnership Firm,Golaghat,"P.O. BORPATHAR, DIST: GOLAGHAT, ASSAM",no,1
+gs-as-co-487,SINGH ENTERPRISES,Partnership Firm,Tinsukia,"P.O. MANKHOOLI, TINSUKIA, (ASSAM)",no,1
+gs-as-co-488,MOKALBARI KANOI TEA ESTATE (P) LTD,Private Limited Company,Kolkata,"SHREE MANJARI, 2ND FLOOR, SUIT NO 7,8/1A, SIR WILLIAM JONES SARANI, KOLKATA- 71",yes,2
+gs-as-co-489,BORNEWRIA TEA CO. PVT. LTD.,Private Limited Company,Karbi Anglong,"P.O- BORPATHAR, DIST- KARBIANGLONG, ASSAM.",yes,2
+gs-as-co-490,JOREHAUT GROUP LIMITED,Public Limited Company,Kolkata,"26- SHAKESPEARE SARANI, KOLKATA-700017",yes,1
+gs-as-co-491,RAJEN SAIKIA,Partnership Firm,Golaghat,"JONAKI NAGAR, P.O. & DIST: GOLAGHAT, ASSAM",no,1
+gs-as-co-492,DARSHANLAL JAGDISHPARSHAD PRIVATE LIMITED.,Private Limited Company,Sonitpur,SHAKOMATO35@GMAIL.COM,no,1
+gs-as-co-493,KESAVA PLANTATIONS PVT LTD,Private Limited Company,Kolkata,"P-21, GOLF CLUB ROAD, KOLKATA-33",no,1
+gs-as-co-494,KANKARIA TEA COMPANY,Partnership Firm,Udalguri,"P.O. TANGLA, DIST: UDALGURI, BTAD, ASSAM",no,1
+gs-as-co-495,MAHADEOBARI TEA CO. PVT. LTD,Private Limited Company,Tinsukia,MAKUM JUNCTION DIST: TINSUKIA,yes,1
+gs-as-co-496,NIRAYAN KUMAR AGARWALLA,Private Limited Company,Dibrugarh,"H/O PEALINAGAR, MORANHAT, DIBRUGARH, ASSAM,PIN:785670",no,1
+gs-as-co-497,A. K. SMALL GROWERS MPCS LTD.,Public Limited Company,Kolkata,"DHUNSERI HOUSE,4A-WOODBURN PARK KOLKATA-700020",yes,1
+gs-as-co-498,"S L KHEMKA, AJJAY KHEMKA, MRS ANJU KHEMKA",Partnership Firm,Guwahati,"101 PRIME APARTMENT, AMRAWATI PATH, CHRISTIAN BASTI, GUWAHATI- 781 005",no,1
+gs-as-co-499,ANANDABARI TEA CO PVT LTD,Corporate Conglomerate,Dibrugarh,"R. K BORDOLOI PATH, P.O. & DIST: DIBRUGARH, ASSAM",yes,1
+gs-as-co-500,SANJIT KR. KHITAN,Proprietorship / Family Estate,Karbi Anglong,"P.O- KARBI ANGLONG, DIST- BORPATHAR, ASSAM.",yes,1
+gs-as-co-501,ATMARAM & CO.,Partnership Firm,Kolkata,"4- INDIA EXCHANGE PLACE, KOLKATA- 700 001",no,2
+gs-as-co-502,WINSONE TEAPLANTATON PVT. LTD.,Private Limited Company,Kolkata,"WINSOME TEA PLANTATION PVT.LTD 28/1 SHAKESPEAR SORANI, KOLKATA-17",no,1
+gs-as-co-503,LUCIL REHMAN,Proprietorship / Family Estate,Dibrugarh,MILAN NAGAR P.O. RATANPUR,yes,1
+gs-as-co-504,THE GROB TEA CO. LTD.,Corporate Conglomerate,Kolkata,"10C HUNGER FORD STREET, KOLKATA- 17",yes,3
+gs-as-co-505,GIRISH CHANDRA DUARAH,Proprietorship / Family Estate,Dibrugarh,"P.O. MORAN, DIST: DIBRUGARH, ASSAM, PIN: 785669",no,1
+gs-as-co-506,MARUDHAR TEA CO. PVT. LTD.,Private Limited Company,Jorhat,"P.O-TORAJAN, DIST- JORHAT",yes,1
+gs-as-co-507,BASANTA SHARMA,Proprietorship / Family Estate,Tinsukia,"PENGAREE CHARIALI, P. O. PENGARE, DIGBOI, ASSAM",no,1
+gs-as-co-508,MD GUNI AHMED,Proprietorship / Family Estate,Jorhat,"CLUB ROAD, P O & DIST: JORHAT, ASSAM",no,1
+gs-as-co-509,ASHOK BARUAH,Proprietorship / Family Estate,Sivasagar,"AMOLAPATTY, P.O. & DIST: SIVSAGAR., ASAAM",no,1
+gs-as-co-510,N.C. BORDOLOI,Proprietorship / Family Estate,Jorhat,"JAIL ROAD, JORHAT, ASSAM-785001",no,1
+gs-as-co-511,DEHA ASSAM TEA CO (P) LTD,Private Limited Company,Jorhat,"P.O. JORHAT AND DIST: JORHAT, ASSAM",no,1
+gs-as-co-512,RATAN BENERJEE,Partnership Firm,Kolkata,"29- RAMMOHAN DUTTA ROAD, KOLKATA- 700 020",no,1
+gs-as-co-513,SREE JAGADAMBA TEA CO PVT LTD,Private Limited Company,Jorhat,"P.O. JORHAT, TARAJAN,, DIST: JORHAT, ASSAM",yes,1
+gs-as-co-514,PUTUL PHUKON,Private Limited Company,Jorhat,"K.K. BARUAH ROAD, TARAJAN, JORHAT",no,1
+gs-as-co-515,ILTAF HUSSAIN,Proprietorship / Family Estate,Golaghat,"P.O-BOKOLAI, DIST-GOLAGHAT, ASSAM.",no,1
+gs-as-co-516,BHERGAON TEA INDUSTRIES PVT. LTD.,Private Limited Company,Guwahati,"BHERGAON TEA ESTATE CENIKUTHI, GHY-781003",no,1
+gs-as-co-517,SHRI HARIRAM GARG,Private Limited Company,Kolkata,"ASIAN TEA & EXPORTS LTD. SIKKIM COMMERCE HOUSE. 4/1. MIDDLETON STREET, KOLKATA- 700071",no,1
+gs-as-co-518,RAYM COMMERCE & PLANTATIONS LTD,Public Limited Company,Kolkata,"1/1A VANSITTART ROW, ROOM NO- 9C KOLKATA- 700001",yes,1
+gs-as-co-519,SURAJ KUMAR AGARWALLA,Proprietorship / Family Estate,Doom Dooma,"P.O. DOOMDOOMA, LOHAMATI",no,1
+gs-as-co-520,NIRMAL PAL,Partnership Firm,Jorhat,"NAMSISU, P.O. SELENGHAT, DIST: JORHAT, ASSAM",no,1
+gs-as-co-521,LATE B ZAMAN'S FAMILY,Proprietorship / Family Estate,Jorhat,"PO BIRINASAYER, VIA TITABOR, DIST: JORHAT, ASSAM",no,1
+gs-as-co-522,THE JOREHEUT TEA LTD.,Public Limited Company,Kolkata,"THE JOREHAUT TEA LTD. 26 SHAKESPEARE SARANI, KOLKATA-700017",yes,1
+gs-as-co-523,NAMBURNADI TEA CO LTD,Public Limited Company,Kolkata,"35 CHITTARANJAN AVENUE, KOL-71",yes,1
+gs-as-co-524,MAZBAT TEA ESTATE LTD,Public Limited Company,Kolkata,"90/31 DIAMOND HARBOUR ROAD, KOLKATA",yes,1
+gs-as-co-525,PRITHUNAGAR TEA CO. (P) LTD.,Private Limited Company,Dibrugarh,"MILON NAGAR, P.O. - C.CR BUILDING",no,1
+gs-as-co-526,MUSTAFIZUR RAHMAN,Proprietorship / Family Estate,Jorhat,"P.O. BIRINA, DIST: JORHAT, ASSAM",no,1
+gs-as-co-527,BHUTAN DUARS TEA ASSOCIATION LTD,Public Limited Company,Kolkata,"11, R.N. MUKHERJEE ROAD, KOL-1",yes,1
+gs-as-co-528,GROB TEA CO LTD,Corporate Conglomerate,Kolkata,"10C HUNGERFORD STREET, KOLKATA- 17",yes,1
+gs-as-co-529,B S BAGARIA,Proprietorship / Family Estate,Dibrugarh,"R K B PATH, P.O. & DIST: DIBRUGARH, ASSAM",no,1
+gs-as-co-530,SUKHDEV SINGH VIRDI,Proprietorship / Family Estate,Dibrugarh,"JAIN TEMPLE ROAD, GRAHAM BAZAR, P.O. & DIST: DIBRUGARH, ASSAM",no,1
+gs-as-co-531,DINJOYE TEA ESTATE(P) LIMITED,Private Limited Company,Dibrugarh,"JALAN INDUSTRIES(P) LIMITED,P.O.JALAN NAGAR,DIBUGRAH H-786005.ASSAM",yes,1
+gs-as-co-532,BADULIPAR LIMITED,Public Limited Company,Golaghat,"P.O. BADLIPUR, DIST: KOOMTAI",yes,1
+gs-as-co-533,NAWKA TEA PLANTATIONS,Partnership Firm,Golaghat,"P.O. FURKATING, DIST: GOLAGHAT",no,1
+gs-as-co-534,JOREHAUT GROUP LTD,Public Limited Company,Kolkata,"26, SHAKESPEARE SARANI, KOL-17",yes,1
+gs-as-co-535,MANKHOWA TEA COMPANY,Partnership Firm,Dibrugarh,"OPP. SBI REGIONAL OFFICE,CHOWKIDINGEE, DIBRUGARH,ASSAM",no,1
+gs-as-co-536,M. GOMES,Proprietorship / Family Estate,Kolkata,"THE JOREHAUT TEA LTD. 26, SHAKESPEARE SARANI, KOLKATA - 17",yes,1
+gs-as-co-537,MURLIDHAR KHETAN,Proprietorship / Family Estate,Karbi Anglong,"P.O. BARPATHAR, SANTIPUR, DIST: KARBI ANGLONG, ASSAM",yes,1
+gs-as-co-538,RAMESH SAIKIA,Proprietorship / Family Estate,Golaghat,"P.O- SUNDARPUR, DIST- GOLAGHAT, ASSAM",no,1
+gs-as-co-539,Rumai Gabharu Tea Estate Private Limited,Private Limited Company,Tinsukia,Care of Classic Tea Company Private Limited Parbatia Road Tinsukia 786125,yes,1
+gs-as-co-540,Debendra Tea and Company Private Limited,Private Limited Company,Tinsukia,No 1 Chotahapjan Assam,yes,1
+gs-as-co-541,L.K. Tea Company Private Limited,Private Limited Company,Dibrugarh,Diksam Naharpara Borbil Dibrugarh Assam 786612,yes,1
+gs-as-co-542,Kishore Agarwal proprietorship,Proprietorship / Family Estate,Tinsukia,Talap Tinsukia Assam 786156,yes,1
+gs-as-co-543,PRITHVI TEA CO. PVT. LTD,Private Limited Company,Cachar,"P.O. Udharbond, Cachar, Assam 788030",no,1
+gs-as-co-544,SHANTIPUR TEA INDUSTRIES,BLF Processor,Charaideo,"SHANTIPUR TEA ESTATE, Vohra Tea industries pvt ltd., Lakili Habi, Assam 785693",no,1
+gs-as-co-545,VOHRA TEA & INDUSTRIES PVT. LTD.,Private Limited Company,Charaideo,"SHANTIPUR TEA ESTATE, Vohra Tea industries pvt ltd., Lakili Habi, Assam 785693",no,1
+gs-as-co-546,Bhagatram Tea Industries,BLF Processor,Dibrugarh,"P.O. Dumordollong, Dibrugarh, Assam",no,1
+gs-as-co-547,SALMARA TEA COMPANY,BLF Processor,Dibrugarh,"P.O. Naharkatia, Dibrugarh, Assam",no,1
+gs-as-co-548,AGARWAL (ASSAM) TEA ESTATE,BLF Processor,Dibrugarh,"P.O. Khowang, Dibrugarh, Assam",no,1
+gs-as-co-549,MEGHA TEA COMPANY PRIVATE LIMITED,Private Limited Company,Dibrugarh,"P.O. Dibrugarh Jyoti Nagar, Dibrugarh, Assam",yes,1
+gs-as-co-550,SHRI VASUPRADA PLANTATIONS LIMITED,Public Limited Company,Dibrugarh,"P.O. Borbam, Dibrugarh, Assam",yes,2
+gs-as-co-551,SURAJ (ASSAM) TEA MANUFACTURING CO.PVT.LTD,Private Limited Company,Tinsukia,"P.O. Rupai Siding, Tinsukia, Assam 786153",no,1
+gs-as-co-552,JALLAN FURKATING TEA CO. PVT. LTD.,Private Limited Company,Golaghat,"P.O. Furkating, Golaghat, Assam 785610",no,1
+gs-as-co-553,Krishna Tea Factory,BLF Processor,Golaghat,"P.O. Lakshmibari, Golaghat, Assam 785603",no,1
+gs-as-co-554,Koopahuating Tea Factory,BLF Processor,Golaghat,"P.O. Bokolai, Golaghat, Assam 785621",no,1
+gs-as-co-555,FOGAWALA BALAJI TEA UNIT,BLF Processor,Jorhat,"Jorhat, Assam",no,1
+gs-as-co-556,NEW SONWAL TEA CO. (P) LTD,Private Limited Company,Jorhat,"J85P+W8W New Sonwal TE, Nagajangka, Assam 785634",no,1
+gs-as-co-557,JOGIBHETA TEA PRODUCER CO. LTD.,Public Limited Company,Jorhat,"P.O. Sotai, Jorhat, Assam 785001",yes,1
+gs-as-co-558,CHANDRABALI COMMERCIAL (I) PVT.LTD.,Private Limited Company,Jorhat,"Damayanti Tea Industries, Assam Trunk Rd, Athabari Gaon, Assam 786012",no,1
+gs-as-co-559,SUYASH TEA COMPANY PRIVATE LIMITED,Private Limited Company,Golaghat,"GX6C+PC8 Suyash Tea Company Private Limited, GF Rd, near Bandhan Bank, Golaghat, Assam 785621",no,1
+gs-as-co-560,WEST BENGAL MANUFACTURING PVT. LTD,Private Limited Company,Sonari,"22QC+666 Tiok Tea Factory, Sonari, Teok Gaon, Assam 785690",no,1
+gs-as-co-561,APEEJAY TEA LIMITED,Corporate Conglomerate,Sonitpur,"P.O. Borjuli, Sonitpur, Assam 784504",yes,1
+gs-as-co-562,BHOLAGURI TEA INDUSTRIES,BLF Processor,Lakhimpur,"P.O. Gohpur, Lakhimpur, Assam 784168",no,1
+gs-as-co-563,J M AGRO INDUSTRIES,BLF Processor,Tinsukia,"P.O. Saikhowaghat, Tinsukia, Assam 786154",no,1
+gs-as-co-564,DHUNSERI TEA AND INDUSTRIES LTD,Corporate Conglomerate,Tinsukia,"P.O. Tinsukia, Tinsukia, Assam 786125",yes,2
+gs-as-co-565,TALUP TEA ESTATE COMPANY,BLF Processor,Dibrugarh,"MH8V+8FH Talup Tea Factory, Dangari T.E. 100/41/158 No., Assam 786156",yes,1
+gs-as-co-566,ATMARAM & COMPANY,BLF Processor,Dibrugarh,"QJJ7+F57 Borsillah Tea Estate, Borsillah Rd, Borsila Grant, Assam 785684",no,1
+gs-as-co-567,CHANDPUR TEA PLANTERS & INDUSTRIES.,BLF Processor,Chabua,"F5JG+8WP Chandpur Tea Planters & Industries, Bangalipara-Fakiragram Rd, Chabua, Assam 786184",no,1
+gs-as-co-568,DHANSRI TEA INDUSTRIESDHANSRI TEA FACTORY & STGS,BLF Processor,Dibrugarh,"1 NO CHOTAHAPJAN CHOTAHAPJAN, Dhansri Tea Industries, Chuta Hapjan T.E. 56 Wl, Assam 786150",no,1
+gs-as-co-569,HATIBARI TEA COMPANY,BLF Processor,Dibrugarh,"RPH9+7RJ Hatibari Tea Estate, No.2 Hatibari T.E., Assam 784505",yes,1
+gs-as-co-570,Gorompani Agro Industries Private Limited,Private Limited Company,Golaghat,"FV4Q+4CC Gorompani Tea Factory, No.3 Rangajan, Assam 785702",yes,1
+gs-as-co-571,LAKHESHWARI TEA INDUSTRIES,BLF Processor,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-572,MADHHUPUR TEA ESTATE PVT LTD,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-573,MURARI TEA INDUSTRIES,BLF Processor,Dibrugarh,"P.O. Makum Junction, Dibrugarh, Assam 786170",no,2
+gs-as-co-574,RAMESHWARA TEA PROCESSING UNIT,BLF Processor,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-575,RAMJULI TEA COMPANYRAMJULI TEA FACTORY,BLF Processor,Tezpur,"PQPF+FPC RAMJULI TEA COMPANY, Solagaon, Bindukuri T.E., Tezpur, Assam 784105",no,1
+gs-as-co-576,ROYAL TEA COMPANYPARVATI TEA FACTORY & STG,BLF Processor,Dibrugarh,"Parvati Tea Factory(Royal Tea Company), Chuta Hapjan T.E. 129 Fs., Assam 786150",yes,1
+gs-as-co-577,SANJIV TEA INDUSTRIES PVT LTD,Private Limited Company,Golaghat,"SANJIV TEA INDUSTRY PVT LTD, Dhulia Gaon, Golaghat, Assam 785702",no,1
+gs-as-co-578,MANAKAMNA TEA INDUSTRIES PRIVATE LIMITED,Private Limited Company,Dibrugarh,"G66W+J34 Manakamna tea industries pvt ltd, Bara Paikpara Arazi, West Bengal 734425",yes,1
+gs-as-co-579,RANGLAL TEA & INDUSTRIES (P) LTD.,Private Limited Company,Dibrugarh,"F25H+HP3 Ranglal Tea & Industriese Pvt. Ltd., Miripothar. 16 No.F.S, Assam 786012",no,1
+gs-as-co-580,A & T ASSOCIATES,BLF Processor,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-581,ABG CHA UDYOG,BLF Processor,Sivasagar,"WM5P+RFG Joya Tea Estate, Maduri Chah Bagicha, Assam 785685",no,2
+gs-as-co-582,Abutani Tea Company,BLF Processor,Dibrugarh,"HQX3+FF Abutani Tea Co, No.1 Chila Pathar Block Part, Assam 787059",no,1
+gs-as-co-583,Aditya Mini Tea Processing Unit,BLF Processor,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-584,AFT TECHNO TRADE.,BLF Processor,Dibrugarh,"AFT TechnoTrade, Unnamed Road, Maijan Hindu Kodomoni, Assam 786101",no,1
+gs-as-co-585,BAROOAHS & ASSOCIATES PRIVATE LIMITED,Corporate Conglomerate,Dibrugarh,"Dibrugarh, Assam",yes,1
+gs-as-co-586,AMVED TEA PRIVATE LIMITED,Private Limited Company,Biswanath,"Amved Tea Pvt. Ltd., Near Amiyo Bhawan, Monabari Basti, Biswanath Charali, Assam 784176",no,1
+gs-as-co-587,"ANJANI TEA COMPANY,",BLF Processor,Tinsukia,"P.O. Talap, Tinsukia, Assam 786156",no,1
+gs-as-co-588,Ankur Tea Industries,BLF Processor,Dibrugarh,"GF9J+V56 Ankur Tea Industries, Chuta Hapjan G Aon No-1, Assam 786150",no,1
+gs-as-co-589,ANOKHI TEA BARI,BLF Processor,Dibrugarh,"9J97+V89 Anokhi tea bari, Golai Gaon No.1, Assam 786171",no,1
+gs-as-co-590,ANUPAM TEA PVT.LTD.,Private Limited Company,Dibrugarh,"4VJF+P3F ANUPAM TEA FACTORY, Khatkhoti Bagicha, Assam 785670",no,1
+gs-as-co-591,ARIN TEA PVT.LTD.,Private Limited Company,Golaghat,"FXQG+6C2 ARIN TEA PVT.LTD., Golaghat - Kachomari Rd, Tetelital, Assam 785702",no,1
+gs-as-co-592,Aronai Tea Factory,BLF Processor,Dibrugarh,"ARONAI TEA FACTORY, Unnamed Road, Amjuli, Duwamokha, Assam 784510",no,1
+gs-as-co-593,Arotee Agro Pvt Ltd,Private Limited Company,Dibrugarh,"C25X+54X Arotee Agro Pvt Ltd, Bamun Gaon, Mahimelia, Assam 785603",no,1
+gs-as-co-594,ARYAAN TEA COMPANY.,BLF Processor,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-595,Ashirvad Tea Industry,BLF Processor,Dibrugarh,"QX29+6C Ashirvad Tea Industry, Dheka Mising, Assam 787061",no,1
+gs-as-co-596,ASSAM GOLD TEA PVT. LTD,Private Limited Company,Tinsukia,"P.O. Chota-Hapjan, Makum Junction, Tinsukia, Assam 786170",no,1
+gs-as-co-597,ASSAM GOLD TEA PVT.LTD.,Private Limited Company,Dibrugarh,"Assam Surabhi Gold Tea, 201, Ashok Rd, near Krishna Prasad Road, Dibrugarh, Assam 786001",no,1
+gs-as-co-598,ASSAM NATURAL TEA PRODUCTS,BLF Processor,Dibrugarh,"Assam Natural Tea Products, Chabuk Dhora Gaon, Assam 785626",no,1
+gs-as-co-599,ASSAM TEA INDUSTRIES.,BLF Processor,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-600,ATCO TEA CO.(P) LTD.,Private Limited Company,Dibrugarh,"P.O. Rupai Siding, Dibrugarh, Assam 786153",no,2
+gs-as-co-601,AUGURI TEA INDUSTRY,BLF Processor,Tinsukia,"P.O. Rupai Siding, Tinsukia, Assam 786153",no,1
+gs-as-co-602,AURO TEA CO.PVT.LTD.,Private Limited Company,Golaghat,"P.O. Dergaon, Golaghat, Assam 785614",no,1
+gs-as-co-603,B L Tea Factory,BLF Processor,Dibrugarh,"4VH5+6FF B L TEA FACTORY, Jhalam, Assam 785673",no,1
+gs-as-co-604,Baghamvar Tea Company,BLF Processor,Dibrugarh,"Q7W2+Q5 BAGHAMVAR TEA COMPANY, No.2 Ratowa, Assam 784176",no,1
+gs-as-co-605,BAGRODIA PLANT. & INDS. PVT. LTD,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",yes,1
+gs-as-co-606,COPPER INFUSION AGRO LLP,LLP,Dibrugarh,"Dibrugarh, Assam",yes,1
+gs-as-co-607,BALAJI TEA INDUSTRIES,BLF Processor,Dibrugarh,"FWJ2+JPW Balaji Tea Centre, Cole Rd, Dibrugarh, Assam 786001",no,2
+gs-as-co-608,BALIJAN TEA COMPANY PVT.LTD.,Private Limited Company,Dibrugarh,"G5V8+J4F Balijan noth Tea Factory, Assam 786184",no,1
+gs-as-co-609,BALIJAN TEA COMPANY.,BLF Processor,Dibrugarh,"G5V8+J4F Balijan noth Tea Factory, Assam 786184",no,1
+gs-as-co-610,BANZARA TEA INDUSTRIES,BLF Processor,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-611,Barekuri Organic Farmers and Tea Producer Company Limited,Public Limited Company,Dibrugarh,"Dibrugarh, Assam",yes,1
+gs-as-co-612,BARMAN TEA COMPANY,BLF Processor,Dibrugarh,"Barman Tea Company, Sirajuli, Assam 784117",no,1
+gs-as-co-613,BASUMATI KSHUDRA CHA UTPADAK SWANIRVAR WELFARE SOCIETY,BLF Processor,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-614,Begoti Tea Producer Company Limited,Public Limited Company,Dibrugarh,"Dibrugarh, Assam",yes,1
+gs-as-co-615,BHABENDRA NARAH MTG & TEA INDUSTRY,BLF Processor,Dibrugarh,"BHABENDRA NARAH MTG & TEA INDUSTRY, Rangkop Bulakata, Sissiborgaon, No.2 Bulakata, Assam 787057",no,1
+gs-as-co-616,THE JOREHAUT AGRO LIMITED,Public Limited Company,Dibrugarh,"Dibrugarh, Assam",yes,1
+gs-as-co-617,BINANI TEA & INDUSTRIES,BLF Processor,Dibrugarh,"Binani Tea and Industries (Fallangani), Naharbari Tin Ali, Fallangani, Assam 785702",no,1
+gs-as-co-618,Bhairabi Tea Producer Company Limited,Public Limited Company,Dibrugarh,"Dibrugarh, Assam",yes,1
+gs-as-co-619,Bhavani Tea Industries,BLF Processor,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-620,BHAWANIPUR TEA CO PVT LTD.,Private Limited Company,Dibrugarh,"Bhawanipur Tea Company pvt ltd, Sepon-Suffry Rd, Barpothar, Naphuk Gaon, Assam 785689",no,1
+gs-as-co-621,M/s BIJAYLAKSHMI TEA INDUSTRIES,BLF Processor,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-622,BIMALA CHHA UDYOG,BLF Processor,Dibrugarh,"BIMALA CHHA UDYOG, Naloni Daloni, Assam 785675",no,1
+gs-as-co-623,Bishnupriya Tea Industries,BLF Processor,Dibrugarh,"XQ54+CX8 BISHNUPRIYA TEA INDUSTRIES, Panibil, Assam 785685",no,1
+gs-as-co-624,BISWANATH TEA INDUSTRY.,BLF Processor,Biswanath,"Biswanath Tea Industry, NH 15, No.2 Bihpukhuri, No.2 Monabari, Assam 784176",no,1
+gs-as-co-625,BL TEA INDUSTRIES,BLF Processor,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-626,RAJAKHAT TEA INDUSTRIES LLP,LLP,Dibrugarh,"C445+WGG Bochapathar tea factory, Bocha Gaon, Assam 786101",no,2
+gs-as-co-627,BOGIBEEL TEA INDUSTRIES LLP,LLP,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-628,BOHAGI TEA COMPANY PVT.LTD,Private Limited Company,Moran,"Bohagi Tea Factory, Moran Childrens' Park, Assam Trunk Rd, Jhalam, Assam 785670",no,1
+gs-as-co-629,BOHNIMAN TEA PVT. LTD.,Private Limited Company,Jorhat,"P63W+GP3 Bohniman Tea Pvt Ltd, Jorhat Mariani Rd, Cinnamara, Jorhat CD Block Part, Assam 785704",no,1
+gs-as-co-630,BORA TEA PVT.LTD,Private Limited Company,Dibrugarh,"Bora Tea Factory, Jyoti Nagar Path, Jyoti Nagar, Makum, Assam 786170",no,1
+gs-as-co-631,BORBIL TEA COMPANY.,BLF Processor,Tinsukia,"P.O. Digboi, Tinsukia, Assam 786170",no,1
+gs-as-co-632,BORPATHER TEA CO. LLP,LLP,Karbi Anglong,"P.O. Bokajan, Karbi Anglong, Assam 782480",no,1
+gs-as-co-633,BRAHMAPUTRA TEA INDUSTRIES,BLF Processor,Dibrugarh,"C3MX+7W Brahmaputra Tea Industry, Dimom T.E., Assam 786101",no,1
+gs-as-co-634,Buridehing Tea Company,BLF Processor,Dibrugarh,"CQVH+VW5 Buridehing Tea Company, Pengeri, Assam 786174",no,1
+gs-as-co-635,CENTURY TEA COMPANY,BLF Processor,Tinsukia,"P.O. Borhapjan, Tinsukia, Assam 786150",no,1
+gs-as-co-636,CHA-INDICA (P) LTD.,Private Limited Company,Tinsukia,"P.O. Tingrai, Digboi, Tinsukia, Assam 786171",no,1
+gs-as-co-637,GOPAL BHOROLI TEA CO. (P) LTD.,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-638,Chandra Tea Factory,BLF Processor,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-639,Chandraawati Tea LLP,LLP,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-640,Chandramohan Tea Factory,BLF Processor,Dibrugarh,"GG7F+V6 Chandramohan Tea Factory, Borhapjan Gaon, Pavojan T.E.223/221, Assam 786150",no,1
+gs-as-co-641,Charaideo Orthodox & Green Tea,BLF Processor,Charaideo,"CHARAIDEO ORTHODOX & GREEN TEA (FACTORY), Chola Chah Bagicha, Assam 785688",no,1
+gs-as-co-642,CHENIMAI TEA COMPANY,BLF Processor,Tinsukia,"P.O. C/o-J. Ali, Changlang Road, Margherita, Tinsukia, Assam 786181",no,1
+gs-as-co-643,CHESSA TEA FACTORY PRIVATE LIMITED,Private Limited Company,Dibrugarh,"Chessa Tea Factory Private Limited, Simaluguri Block No.1, Letekujan, Assam 784165",no,1
+gs-as-co-644,CHUNGIBARIE TEA ESTATES P LTD,Public Limited Company,Dibrugarh,"Dibrugarh, Assam",yes,1
+gs-as-co-645,CHUNGIBARIE TEA ESTATES PRIVATE LIMITED,Private Limited Company,Dibrugarh,"RFF5+7CM Chungibarie Tea Estate, Kaliapani, Tipomia, Changmai Gaon, Assam 785112",no,1
+gs-as-co-646,CLASSIC TEA CO.PVT.LTD.,Private Limited Company,Tinsukia,"P.O. Rupai Siding, Tinsukia, Assam 786153",no,1
+gs-as-co-647,CLASSIC TEA COMPANY P. LTD,Public Limited Company,Dibrugarh,"Dibrugarh, Assam",yes,1
+gs-as-co-648,CONTEMPORARY INDUSTRIES LIMITED,Public Limited Company,Dibrugarh,"Dibrugarh, Assam",yes,1
+gs-as-co-649,Copper Infusion Agro LLP-Bagrodia East Tea Factory,LLP,Dibrugarh,"Dibrugarh, Assam",yes,1
+gs-as-co-650,CORNHILL TEA (P) LTD.,Private Limited Company,Tinsukia,"P.O. Selenguri,via- Kakopathar, Tinsukia, Assam 786152",no,2
+gs-as-co-651,DALANI TEA PRODUCER COMPANY LIMITED,Public Limited Company,Dibrugarh,"Dibrugarh, Assam",yes,1
+gs-as-co-652,DEBENDRA TEA & COMPANY PVT. LTD.,Private Limited Company,Tinsukia,"P.O. Makum Junction, Tinsukia, Assam 786170",no,1
+gs-as-co-653,DEHA CHAH UDYOG,BLF Processor,Jorhat,"P.O. Jorhat, Jorhat, Assam 785001",no,1
+gs-as-co-654,FINMAN FINANCE (INDIA) PVT LTD,Private Limited Company,Dibrugarh,"P.O. Rajmai, Dibrugarh, Assam",yes,1
+gs-as-co-655,DEMOJA ASSOCIATES (P) LTD.,Private Limited Company,Dibrugarh,"DEMOJA ASSOCIATES, A.T Road, Marwari Patty, Dibrugarh, Assam 786001",no,1
+gs-as-co-656,DEOBAARI TEA INDUSTRY,BLF Processor,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-657,DEODARSHAN TEA CO.PVT.LTD,Private Limited Company,Tinsukia,"P.O. Tinsukia, Tinsukia, Assam 786125",no,1
+gs-as-co-658,LONGTHARAI INTERNATIONAL PRIVATE LIMITED,Private Limited Company,Dibrugarh,"Longtharai International Pvt. Ltd., Block-B, BE/39, BE Block(Newtown), Action Area 1B, New Town, Bidhannagar, West Bengal 700163",no,1
+gs-as-co-659,DHANASHREE TEA INDUSTRIES,BLF Processor,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-660,"DHANSHIRI TEA FACTORY,",BLF Processor,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-661,"DHANSHREE TEA INDUSTRIES,",BLF Processor,Dibrugarh,"Dibrugarh, Assam",no,2
+gs-as-co-662,Dhansiri Bhavani Tea Private Limited,Private Limited Company,Dibrugarh,"6V8H+P82 Dhansiri Bhavani Tea Private Limited, Saru Sewaguri, Assam 785602",no,1
+gs-as-co-663,DHAPI TEA COMPANY,BLF Processor,Dibrugarh,"P.O. Jeypore, Dibrugarh, Assam",no,1
+gs-as-co-664,Dhemajibari Tea Private Limited,Private Limited Company,Dhemaji,"R72G+8G4 Dhemajibari Tea Factory BLF, Bargang, No.2 Dhemaji Bari, Assam 784176",no,1
+gs-as-co-665,GANGA TEA INDUSTRIES PVT. LTD.,Private Limited Company,Dibrugarh,"Dhoolie Tea Estate Factory, Dhoolie Tea Estate , Pin-785630 Titabar, Assam 785630",no,1
+gs-as-co-666,DHURJYOTI TEA CO. PVT. LTD.,Private Limited Company,Dibrugarh,"Dhurjyoti Tea Factory, Brahmajan, Pengeri, Assam 786174",no,1
+gs-as-co-667,Diamond Tea Industries,BLF Processor,Dibrugarh,"Diamond Tea Industry, Unnamed Road, Upartalap No.1, Assam 786156",no,1
+gs-as-co-668,AMALGAMATED PLANTATIONS PVT LTD,Corporate Conglomerate,Guwahati,"Amalgamated Plantations Guwahati, GS Rd, Ananda Nagar, Christian Basti, Guwahati, Assam 781005",yes,3
+gs-as-co-669,Dihingia Tea Processing Unit,BLF Processor,Dibrugarh,"V848+Q9 Dihingia Tea Processing Unit, No.1 Jelam, Assam 787060",no,1
+gs-as-co-670,Divijuli Tea Factory,BLF Processor,Dibrugarh,"Divijuli Tea Factory, Suklai, Atherikhat Jangle, Assam 784527",no,1
+gs-as-co-671,DOHUTIA TEA COMPANY,BLF Processor,Tinsukia,"P.O. Makum Digboi Road, Makum Junction, Tinsukia, Assam 786170",no,1
+gs-as-co-672,DOWAMARA TEA CO.PVT.LTD.,Private Limited Company,Tinsukia,"P.O. Rupai Siding, Tinsukia, Assam 786153",no,1
+gs-as-co-673,DURGA TEA COMPANY,BLF Processor,Dibrugarh,"Durga Tea Company (Malpani), Dihingia Gaon, Silonijan, Assam 785602",no,1
+gs-as-co-674,Durga Tea Factory,BLF Processor,Dibrugarh,"Durga Tea Company (Malpani), Dihingia Gaon, Silonijan, Assam 785602",no,1
+gs-as-co-675,Eugene Tea Producer Company Limited,Public Limited Company,Dibrugarh,"Dibrugarh, Assam",yes,1
+gs-as-co-676,EVERASSAM TEA PVT.LTD,Private Limited Company,Tinsukia,"P.O. Laipuli, Panitola, Tinsukia, Assam 786183",no,1
+gs-as-co-677,ASSAM VALLEY TEA & TRADING CO PVT LTD,Private Limited Company,Dibrugarh,"FWJ2+WMQ Assam Valley Tea Co., Cole Rd, Akbarptty, Dibrugarh, Assam 786001",no,1
+gs-as-co-678,SURAJ ASSAM MANUFACTURING TE CO. P.LTD,Public Limited Company,Dibrugarh,"Dibrugarh, Assam",yes,1
+gs-as-co-679,FEROZE TEA CO.PVT.LTD,Private Limited Company,Dibrugarh,"FEROZE TEA COMPANY PVT LTD, CHOTA HAPJAN, near SHIKSHA THE GURUKUL SCHOOL, P.O, Borhapjan Gaon, Assam 786150",no,1
+gs-as-co-680,Friends Tea Industries,BLF Processor,Dibrugarh,"RMRW+PG Friends Tea Industries, Hatsoi Grant -II, Assam 785696",no,1
+gs-as-co-681,Gamiri Tea Producer Company Limited,Public Limited Company,Dibrugarh,"Dibrugarh, Assam",yes,1
+gs-as-co-682,GANGOTRI TEA & INDUSTRIES PVT.LTD.,Private Limited Company,Dibrugarh,"Gangotri Tea Factory, Tingkhong, Dighalia No.3, Tingkhong, Assam 786612",no,1
+gs-as-co-683,NOT APPLICABLE,BLF Processor,Dibrugarh,"9692+QQC Jyotsna Tea Factory, Panimudi Gaon, Assam 786103",no,2
+gs-as-co-684,GAURIPUR TEA INDUSTRY,BLF Processor,Dibrugarh,"Gauripur Tea Industry, Tetelital, Assam 785702",no,1
+gs-as-co-685,GAUTAMBARI TEA,BLF Processor,Tinsukia,"P.O. Borhapjan, Tinsukia, Assam 786150",no,1
+gs-as-co-686,G J PLANTATIONS PRIVATE LIMITED,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-687,DUARAH TEA INDUSTRIES,BLF Processor,Tinsukia,"Goipani tea company, Rumaigabharu, Tinsukia, 36, Kumchang T.E. No-15/25/63 Wl., Assam 786160",no,1
+gs-as-co-688,GOLAGHAT BIO TEA PROCESSING UNIT,BLF Processor,Golaghat,"Golaghat Bio Tea Processing Unit, Junaki Nagar, Industrial Area, Golaghat, Assam 785621",no,1
+gs-as-co-689,GOLAGHAT TEA MAKERS,BLF Processor,Golaghat,"FVG6+4H Golaghat Tea Makers, Thurajan T.E., Assam 785702",no,1
+gs-as-co-690,GOSHAINBHETI TEA ESTATE,BLF Processor,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-691,GREEN ASSAM TEA INDUSTRIES.,BLF Processor,Dibrugarh,"9VF8+J77 Green Assam Tea Industry (Dibruhghar), No-Hazar Konwar Gaon, Assam 786006",no,1
+gs-as-co-692,GREEN ASSAM TEA INDUSTRIES,BLF Processor,Tinsukia,"P.O. Gandhi Park Road, Tinsukia, Tinsukia, Assam 786125",no,1
+gs-as-co-693,GREEN ASSAM CO.PVT.LTD.,Private Limited Company,Dibrugarh,"Green Energy Solutions, FW93+HJ5 P. N ROAD TINIALI, Chiring Chapori, Dibrugarh, Assam 786001",yes,1
+gs-as-co-694,GREEN GOLD TEA INDUSTRIES,BLF Processor,Tinsukia,"P.O. Borgolai, Margherita, Tinsukia, Assam 786181",no,1
+gs-as-co-695,Green Heritage Tea Factory,BLF Processor,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-696,Green Twigs Tea Company,BLF Processor,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-697,Green Valley STG,BLF Processor,Tinsukia,"P.O. Barmajan, Pangree, Tinsukia, Assam 786174",no,1
+gs-as-co-698,Greenfield Crops Private Limited,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-699,GRIP TEA INDUSTRIES,BLF Processor,Dibrugarh,"G28J+6V6 Grip Tea Industry, Bamun Gaon, Assam 785702",no,1
+gs-as-co-700,Gubinda Mohaprobhu Tea Factory,BLF Processor,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-701,Gwrlwi Bilai Stg Society,BLF Processor,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-702,Habung Tea & Industries Pvt Ltd,Private Limited Company,Dibrugarh,"Habung tea & Industry PVT Ltd, 9GHH+R96, Vill Butikur, near Dhemaji - Machkhowa Road, P.O, Kaha Tiniali, Kachari Pathar, Hiloi Para, Assam 787058",no,1
+gs-as-co-703,HAISWARIYA TEA PRIVATE LIMITED,Private Limited Company,Dibrugarh,"Haiswariya Tea Private Limited, NH.15, near Indian Oil Petrol Pump, Pakaribari, Orang, Assam 784114",no,1
+gs-as-co-704,HAMUKJAN TEA PVT.LTD.,Private Limited Company,Tinsukia,"P.O. Ledo, Tinsukia, Assam 786182",no,1
+gs-as-co-705,HANDIQUE TEA PVT.LTD,Private Limited Company,Charaideo,"P.O. Sapekhati, Charaideo, Assam 785692",no,1
+gs-as-co-706,GHORAMARA TEA MANUFACTURING PRIVATE LIMITED,Private Limited Company,Dibrugarh,"C29W+2Q7 GHORAMARA TEA MANUFACTORINH PRIVATE LTD, Ghoramara, Rongpuria, Tamulbari T.E., Assam 786010",no,1
+gs-as-co-707,HORUJAN TEA COMPANY.,BLF Processor,Dibrugarh,"HORUJAN TEA COMPANY, River Side Rd, Joypur Chariali, Assam 786614",no,1
+gs-as-co-708,Hukajan Tea Industry Llp,LLP,Dibrugarh,"Shop No 01, Hukajan Tea Industry, Barangabari, Assam 784172",no,1
+gs-as-co-709,HUNJYOTI TEA & INDUSTRIES PRIVATE LIMITED,Private Limited Company,Dibrugarh,"C3J5+GW3 Hunjyoti Tea Industry , Moderakhat, Hatkhula Gaon, Assam 786101",no,1
+gs-as-co-710,HUPLONGCHERRA TEA CO. LTD,Public Limited Company,Dibrugarh,"Dibrugarh, Assam",yes,1
+gs-as-co-711,INDO ASSAM TEA CO.PVT.LTD,Private Limited Company,Dibrugarh,"P3PW+4V5 Indo Assam Tea Co. Pvt. Lmt., Tingtingia, Assam 785108",no,1
+gs-as-co-712,ISHAR TEA COMPANY PVT LTD,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-713,ISHWAR TEA COMPANY PVT.LTD.,Private Limited Company,Charaideo,"P.O. Sonari, Charaideo, Assam 785690",no,1
+gs-as-co-714,JAGUNBARI TEA COMPANY,BLF Processor,Tinsukia,"P.O. Ananda Para, Digboi, Tinsukia, Assam 786171",no,1
+gs-as-co-715,JAI HANUMAN TEA CO.PVT.LTD.,Private Limited Company,Dibrugarh,"House No. 180 Ward No. 16, Jai Hanuman Tea Co. Pvt. Ltd., Mahabir Pd. Goenka, C/O, Mahalaya Rd, Dibrugarh, Assam 786001",no,1
+gs-as-co-716,Jai Shree Krishna Tea Company,BLF Processor,Dibrugarh,"JAI SHREE KRISHNA TEA COMPANY, Hebeda Bongali Gaon, Assam 786170",no,1
+gs-as-co-717,JAIGURU AGRO PRODUCTS,BLF Processor,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-718,Jallan Mani Tea Co. Pvt. Ltd.,Private Limited Company,Dibrugarh,"9XFJ+6Q2 Jallan Mani Tea Factory, No.1 Jamuguri, Nugura Grant, Assam 785603",no,1
+gs-as-co-719,JALLAN MANI TEA CO. PVT. LTD.,Private Limited Company,Dibrugarh,"9XFJ+6Q2 Jallan Mani Tea Factory, No.1 Jamuguri, Nugura Grant, Assam 785603",no,1
+gs-as-co-720,PATCO NOMINEES PRIVATE LIMITED,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-721,JANGFAI TEA PRIVATE LIMITED,Private Limited Company,Dibrugarh,"Jangfai Tea Factory., No 2 Borengajuli, Assam 784527",no,1
+gs-as-co-722,Japi Tea Factory,BLF Processor,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-723,JAYANTI TEA PVT. LTD.,Private Limited Company,Dibrugarh,"JAYANTI TEA PRIVATE LIMITED, Unnamed Road, Chunigaon, Assam 785614",no,1
+gs-as-co-724,J. G. TEA INDUSTRY,BLF Processor,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-725,Jodhpur Tea & Industries (P) Ltd,Private Limited Company,Dibrugarh,"P.O. Hoogrijan, Dibrugarh, Assam",no,1
+gs-as-co-726,JORBAGH TEA COMPANY,BLF Processor,Dibrugarh,"Dibrugarh, Assam",no,2
+gs-as-co-727,JWNGLARY AGRO & TEA PRODUCER COMPANY LTD,Public Limited Company,Dibrugarh,"Dibrugarh, Assam",yes,1
+gs-as-co-728,KADAMBA TEA COMPANY,BLF Processor,Dibrugarh,"C3GG+H3X Kadamba Tea Company, Dikom Road, Alimur Gaon, Phukanar Khat, Assam 786101",no,1
+gs-as-co-729,KAKO TEA PVT. LTD.,Private Limited Company,Tinsukia,"P.O. Borhapjan, Tinsukia, Assam 786150",no,1
+gs-as-co-730,KAKOPATHAR TEA COMPANY PVT LTD,Private Limited Company,Tinsukia,"P.O. No. 1 Selenguri, Kakopathar, Tinsukia, Assam 786152",no,1
+gs-as-co-731,KAMLA TEA PROCESSING UDYOG,BLF Processor,Dibrugarh,"GGW9+8VP Kamla Tea Processing Udyog., Mulan Pathar Gaon, Assam 786171",no,1
+gs-as-co-732,KAMARBANDHA TEA FACTORY.,BLF Processor,Dibrugarh,"G2GW+V45 Kamarbandha tea factory, Namsonia, Assam 785625",no,1
+gs-as-co-733,KANGCHENJUNGA TEA PRODUCER COMPANY LIMITED,Public Limited Company,Dibrugarh,"Dibrugarh, Assam",yes,1
+gs-as-co-734,Kankaria Tea Llp,LLP,Tangla,"MW45+HJW Kankaria Tea Company, Tangla-Tamulpur Rd, Aamtola, Dakhin Nalbari, Tangla, Assam 784521",no,1
+gs-as-co-735,THE JOREHAUT GROUP LTD,Public Limited Company,Dibrugarh,"Dibrugarh, Assam",yes,1
+gs-as-co-736,KESARIA ( ASSAM)TEA COMPANY.,BLF Processor,Tinsukia,"P.O. Borhapjan, Tinsukia, Assam 786150",no,1
+gs-as-co-737,KESHAN TEA INDUSTRIES,BLF Processor,Dibrugarh,"P.O. Makum Junction, Dibrugarh, Assam 786170",no,2
+gs-as-co-738,KHANGKIO TEA INDUSTRIES.(PROP:CHOW KITONG KHANGKIO),BLF Processor,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-739,KHARSANG TEA COMPANY PVT. LTD.,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-740,KHAWRANG VALLEY TEA PRODUCER COMPANY LIMITED,Public Limited Company,Dibrugarh,"Dibrugarh, Assam",yes,1
+gs-as-co-741,RUDWMSA SMALL TEA GROWERS SOCIETY,BLF Processor,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-742,Kherem Tea Company,BLF Processor,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-743,M/S KINGLY AGROTECH,BLF Processor,Mangaldai,"KINGLY AGROTECH TEA FACTORY, Duni, Mangaldai, Assam 784148",no,1
+gs-as-co-744,KISHANLAL RUKMANIDEVI TEA PVT LTD,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-745,Konyak Tea Products,BLF Processor,Dibrugarh,"V3JQ+QH Konyak Tea Industries, Tizit Village, Nagaland 798602",no,1
+gs-as-co-746,KORIAPANI TEA INDUSTRY,BLF Processor,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-747,KRISSHIVSAI TEA PRODUCERS,BLF Processor,Doom Dooma,"JG7P+7WW KRISSHIVSAI TEA PRODUCERS, Circle, Doom Dooma, Asamia Balijan Gaon, Assam 786153",no,1
+gs-as-co-748,KUHIPAT TEA INDUSTRIES,BLF Processor,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-749,KUNGFRA TEA COMPANY PVT. LTD.,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-750,LAKHESWARI TEA INDUSTRIES,BLF Processor,Dhekiajuli,"PF55+2HF Lakheswari Tea Factory, NH 15, Dhekiajuli, Assam 784110",no,1
+gs-as-co-751,LAKHIMI TEA INDUSTRIES.,BLF Processor,Dibrugarh,"Lakhimi Tea Farm , Chutia Goon, kaliapani village, Gelakey, Na-Pam Baruoti, Assam 785684",no,1
+gs-as-co-752,LALBAGAN TEA LLP,LLP,Dibrugarh,"Dibrugarh, Assam",no,2
+gs-as-co-753,LALUK TEA FACTORY,BLF Processor,Dibrugarh,"LALUK TEA FACTORY, Tekelabora gaon, North, Laluk, Assam 784160",no,1
+gs-as-co-754,LAOJAN TEA COMPANY PVT.LTD,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-755,LAXMI TEA INDUSTRIES.,BLF Processor,Dibrugarh,"P.O. C/o. Podumoni TE, Tinsukia, Dibrugarh, Assam 786125",no,2
+gs-as-co-756,LAXMI TEA PROCESSORS COMPANY PVT LTD,Private Limited Company,Golaghat,"Laxmi Tea Processors Co Pvt Ltd, Tapan Nagar, Golaghat, Assam 785621",no,1
+gs-as-co-757,LAXMI TEA PROCESSORS COMPANY PVT.LTD.,Private Limited Company,Golaghat,"Laxmi Tea Processors Co Pvt Ltd, Tapan Nagar, Golaghat, Assam 785621",no,1
+gs-as-co-758,LEKHAPANI TEA CO.PVT.LTD,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-759,WAMEKEN VALLEY TEA PRODUCER CO LTD.,Public Limited Company,Dibrugarh,"Dibrugarh, Assam",yes,1
+gs-as-co-760,LONGTONG TEA COMPANY.,BLF Processor,Tinsukia,"P.O. Digboi, Tinsukia, Assam 786171",no,1
+gs-as-co-761,M/S JAGADAMBA TEA & FOOD INDUSTRIES,BLF Processor,Dibrugarh,"JAGADAMBA TEA AND FOOD INDUSTRIES, Village: - 3 No. Rampur Gaon, P.O.: - Rampur 5 Mile, Via: P.S.: - Lekhapani 27.362907907200853, 95.87582708581789, Jagun, Assam 786182",no,1
+gs-as-co-762,M/S. Bishnu Tea Company Pvt Ltd,Private Limited Company,Dibrugarh,"P.O. C/o Segunbari Tea co, Chowkidinghee, Dibrugarh, Tinsukia, Assam 786001",no,1
+gs-as-co-763,DHANSRI TEA INDUSTRIES,BLF Processor,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-764,HATIDUBI TEA COMPANY,BLF Processor,Bokakhat,"JH7J+729 Hatidubi Tea Company, Bokakhat, Panbari N.C., Assam 785612",no,1
+gs-as-co-765,M/S. Lakshmi Tea Factory,BLF Processor,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-766,RAMJULI TEA COMPANY,BLF Processor,Tezpur,"PQPF+FPC RAMJULI TEA COMPANY, Solagaon, Bindukuri T.E., Tezpur, Assam 784105",no,1
+gs-as-co-767,M/S. Rongpur Tea Industries,BLF Processor,Tinsukia,"Rongpur Tea Industries, No-2 Patia Pathar Gaon, Rongpuria, Nau-Pukhri Rd, Tinsukia, Assam 786145",no,1
+gs-as-co-768,Maa Kamakhya Tea Industry,BLF Processor,Dibrugarh,"Maa Kamakhya Tea Industry, Rangajan, Assam 784179",no,1
+gs-as-co-769,Maa Tea Industry,BLF Processor,Tinsukia,"P.O. 1 no. Balupara, Borguri, Tinsukia, Assam 786126",no,1
+gs-as-co-770,Maha Laxmi Tea Co.,BLF Processor,Dibrugarh,"Maha Laxmi Tea Co., NH 15, Bindukuri T.E., Assam 784105",no,1
+gs-as-co-771,MAHAKALI TEA CO PVT LTD,Private Limited Company,Dibrugarh,"MAHAKALI TEA ESTATE MANAGER BUNGALOW, Mohakali Te.328/388 Nlr. Grt, Assam 786148",no,1
+gs-as-co-772,Mahalaxmi Tea Industry,BLF Processor,Dibrugarh,"WVPR+JXM Mahalaxmi Tea Industry, Unnamed Road, No.3 Bokupukhuri Habi, Assam 785686",no,1
+gs-as-co-773,MALIBRU TEA INDUSTRIES,BLF Processor,Tinsukia,"P.O. Bordubi Mazgaon, Gabhorubheti, Doomdooma, Tinsukia, Assam 786151",no,1
+gs-as-co-774,"MANDHANIA TEA & INDUSTRIES,",BLF Processor,Tinsukia,"P.O. Balugada, Makum Road, Hukanpukhri, Tinsukia, Assam 786146",no,1
+gs-as-co-775,M/S MANGLA TEA FACTORY,BLF Processor,Golaghat,"Mangla Tea Factory, 0, Singimari Rd, Kalyani Para, Barpathar, Assam 785602",no,1
+gs-as-co-776,MANPASAND TEA COMPANY.,BLF Processor,Dibrugarh,"99HH+4C6 Manpasand Tea Company, Nowholia-Bokuloni Chariali Road, Jaliabosti, Assam 786191",no,1
+gs-as-co-777,MARUTI TEA INDUSTRIES.,BLF Processor,Dibrugarh,"239G+M4 Shree Maruti tea factory, Raidongia Na-Kachari, Assam 785690",no,1
+gs-as-co-778,Mayank Tea Company,BLF Processor,Dibrugarh,"Mayank tea Pvt Ltd, Man Khowa, NH 15, Rupai Siding, Man Khowa Gaon, Assam 786153",no,1
+gs-as-co-779,Mayuri Tea Industry,BLF Processor,Dibrugarh,"MAYURI TEA INDUSTRY, near TAIRAI GAON, CHATIONAGURI, Sapekhati, Chatiyana Guri Borah, Assam 785690",no,1
+gs-as-co-780,MCM Tea Company,BLF Processor,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-781,MEZENGAH TEA INDUSTRY,BLF Processor,Jorhat,"P.O. Titabor, Jorhat, Assam 785630",no,1
+gs-as-co-782,MODI TEA & INDUSTRIES PVT. LTD.,Private Limited Company,Charaideo,"P.O. Sapekhati, Charaideo, Assam 785692",yes,1
+gs-as-co-783,MOHINI TEA & INDUSTRIES.,BLF Processor,Tinsukia,"P.O. Hukanpukhri, Tinsukia, Assam 786146",no,1
+gs-as-co-784,Moirong Tea Factory,BLF Processor,Dibrugarh,"FVM9+X25 Moirong Tea Factory, Fallangani, No.1 Balijan, Assam 785702",no,1
+gs-as-co-785,MONKHOOLI TEA CO.,BLF Processor,Tinsukia,"P.O. Monkhooli, Tinsukia, Tinsukia, Assam",no,1
+gs-as-co-786,ATHABARI TEA ASSOCIATES,BLF Processor,Dibrugarh,"4P2W+32G Athabari tea garden, Demow, Kaliyapani Grant, Assam 785662",no,1
+gs-as-co-787,MUNIN PHUKAN AGRO ESTATE,BLF Processor,Dibrugarh,"P.O. Barmajan, Pengree, Dibrugarh, Assam 786174",no,1
+gs-as-co-788,N. R. TEA,BLF Processor,Dibrugarh,"HQ5M+2MX N. R. Tea Factory, No.1 Panka Gaon, Assam 785699",no,1
+gs-as-co-789,NABIBON TEA COMPANY,BLF Processor,Dibrugarh,"NABIBON TEA COMPANY, p.o borhapjan, Assam 786147",no,2
+gs-as-co-790,NAHORJURI TEA COMPANY PVT.LTD.,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-791,Nalapara Tea Company,BLF Processor,Dibrugarh,"QQRC+5QQ Nalapara tea company, Unnamed Road, Badalapara T.E., Assam 784526",no,1
+gs-as-co-792,NALINI TEA MFG.CO. PVT.LTD,Private Limited Company,Dibrugarh,"35F6+GGQ Nalini Tea factory, Nalini Tea Manufacturing Co, Dhodar Ali Rd, Balikhatia, Assam 785692",no,1
+gs-as-co-793,NALTOLI TEA PRIVATE LIMITED,Private Limited Company,Dibrugarh,"HX68+P38 NALTOLI TEA, Hatbor, Dolgaon, Assam 782136",no,1
+gs-as-co-794,Namashya Tea Llp,LLP,Dibrugarh,"Nowapara, XQQ5+G8R Namashya Tea LLP, Dudhnoi, Assam 783124",no,1
+gs-as-co-795,NARAYANA TEA INDUSTRIES,BLF Processor,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-796,NARAYANPUR TEA COMPANY PVT LTD,Private Limited Company,Jorhat,"P.O. Titabor, Jorhat, Assam 785630",no,1
+gs-as-co-797,MAHESHPUR TEA & INDUSTRIES (P) LTD,Private Limited Company,Dibrugarh,"F53G+VXH Tea Manufacture Maheshpur, Maheshpur, Bishnupur, Tripura 799261",no,1
+gs-as-co-798,NAU-PUKHURI TEA COMPANY.,BLF Processor,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-799,NEELAMBER TEA LLP,LLP,Dibrugarh,"7W55+CQH Neelamber Tea LLP, Dulia Lahowal Gaon, Assam 785675",no,1
+gs-as-co-800,Nefaa Tea Industries,BLF Processor,Tinsukia,"P.O. Borgolai, Margherita, Tinsukia, Assam 786181",no,2
+gs-as-co-801,NEW HAPJAN TEA CO.PVT. LTD.,Private Limited Company,Dibrugarh,"New Hapjan Tea Company Private Limited, Chuta Hapjan G Aon No-1, Assam 786150",no,1
+gs-as-co-802,Nirmalbari Tea Company,BLF Processor,Tinsukia,"P.O. Makum Junction, Tinsukia, Assam 786170",no,1
+gs-as-co-803,NIVEDITA TEA INDUSTRY,BLF Processor,Tinsukia,"P.O. Borgolai, Margherjta, Tinsukia, Assam 786181",no,1
+gs-as-co-804,NORTH BANK TEA COMPANY.,BLF Processor,Dibrugarh,"NORTH BANK TEA COMPANY, F.S. 23/28, T.E, Sadharu, Sadharu T.E. F.S. 23/28, Assam 784176",no,1
+gs-as-co-805,O.G.M. TEA COMPANY,BLF Processor,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-806,PADMA TEA FACTORY,BLF Processor,Dibrugarh,"23J7+GG2 Padma Tea Factory, SH 1, Na-Kachari, Assam 785690",no,1
+gs-as-co-807,Padumoni Tea Factory,BLF Processor,Dibrugarh,"HX9R+52G Padumoni Tea Factory, Tiniali, Sensowa Gaon, Assam 785622",no,1
+gs-as-co-808,Pakowal Tea Company,BLF Processor,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-809,PARAMESHWARI TEA COMPANY,BLF Processor,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-810,PARMESHWARI TEA COMPANY,BLF Processor,Golaghat,"GW5X+QRW Parameswari tea h.o, Maruwaripotty, Golaghat, Assam 785621",no,1
+gs-as-co-811,PARVATI TEA COMPANY,BLF Processor,Tinsukia,"P.O. 1 No. Chotahapjan Village, Makum Junction, Tinsukia, Assam 786179",no,1
+gs-as-co-812,Parvati Tea Factory (A Unit Of Royal Tea Company),BLF Processor,Tinsukia,"Parvati Tea Factory(Royal Tea Company), Chuta Hapjan T.E. 129 Fs., Assam 786150",no,1
+gs-as-co-813,PATKAI TEA CO.(P) LTD.,Private Limited Company,Tinsukia,"P.O. Bishnupur, Jagun, Tinsukia, Assam 786188",no,1
+gs-as-co-814,Patkai Tea Industry,BLF Processor,Dibrugarh,"PATKAI TEA INDUSTRY, F.S. 14/9 Diplonga, Assam 784175",no,1
+gs-as-co-815,PATWARI TEA,BLF Processor,Tinsukia,"P.O. Rupai Siding, Tinsukia, Assam 786153",no,1
+gs-as-co-816,PENGREEGARH TEA COMPANY,BLF Processor,Dibrugarh,"Dibrugarh, Assam",no,2
+gs-as-co-817,PHUNG TEA LLP,LLP,Dibrugarh,"MWQ5+VXM PHUNG TEA LLP, Sastrapara, Assam 784521",no,1
+gs-as-co-818,PREMIER TEA INDUSTRIES,BLF Processor,Golaghat,"Premier Tea Trade & Industries, 459, Dhruba Nagar, Golaghat, Assam 785621",no,1
+gs-as-co-819,PRISHNIBHA TEA INDUSTRIES PRIVATE LIMITED,Private Limited Company,Dibrugarh,"Prishnibha tea industries private limited, Natunchang, Bihmari Jarani, Assam 784179",no,1
+gs-as-co-820,Pub Jyoti Tea Pvt Ltd,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-821,Purbanchal Tea Industries Private Limited,Private Limited Company,Kokrajhar,"PURBANCHAL TEA INDUSTRIES PVT LTD,BAHALPUR, road, beside Kokrajhar, Boropara part I, Bahalpur, Chapar, Assam 783371",no,1
+gs-as-co-822,R.K. Tea Factory,BLF Processor,Sonari,"M/S R K TEA FACTORY, Rajgarh Sonari Rd, Dangpora, Dachuk Bokalial, Assam 786611",no,1
+gs-as-co-823,RADHA TEA COMPOANY PRIVATE LIMITED,Private Limited Company,Golaghat,"GXHG+8XQ Radha Tea Co. Pvt Ltd, Kachugaon, Golaghat, Assam 785621",no,1
+gs-as-co-824,RAJSHREE TEA & INDUSTRIES (P) LTD.,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-825,BRISK AND BRIGHT AGRO LLP,LLP,Dibrugarh,"SHOP NO.21, RAMA STORE, MUKALBARI TEA ESTATE, DIBRUGARH, ROAD, Kanai Gaon, Assam 786012",no,1
+gs-as-co-826,RAMAWATARJEE TEA COMPANY.,BLF Processor,Dibrugarh,"Ramawatarjee Tea Company, P.O, Katlicherra, Assam 788161",no,1
+gs-as-co-827,RAMESWARA TEA PROCESSING UNIT,BLF Processor,Dibrugarh,"F967+P44 Rameswara tea factory, No-2 Patia Pathar Gaon, Assam 786146",no,1
+gs-as-co-828,RANGCHALI TEA COMPANY PVT.LTD.,Private Limited Company,Charaideo,"P.O. Sonari, Charaideo, Assam 785690",no,1
+gs-as-co-829,RANGDOI TEA COMPANY.,BLF Processor,Dibrugarh,"Rangdoi Tea Company, AH1 129, Salmoratup, Assam 785702",no,1
+gs-as-co-830,SHRI RANGALI TEA COMPANY,BLF Processor,Dibrugarh,"Rangoli Tea Estate, Kekuri No.2, Assam 786613",no,1
+gs-as-co-831,RATANPUR TEA COMPANY.,BLF Processor,Dibrugarh,"3322+9V2 RATANPUR TEA ESTATE, Bogoriguri Sub Way, Teok Gaon, Assam 785691",no,1
+gs-as-co-832,Ratowa Tea Producer Company Limited,Public Limited Company,Dibrugarh,"Dibrugarh, Assam",yes,1
+gs-as-co-833,REAL ASSAM TEA INDUSTRIES ( A UNIT OF L K TEA COMPANY LTD,Public Limited Company,Dibrugarh,"Dibrugarh, Assam",yes,1
+gs-as-co-834,REGINA TEA COMPANY P. LTD,Public Limited Company,Dibrugarh,"Dibrugarh, Assam",yes,1
+gs-as-co-835,REGINA TEA CO.(P) LTD.,Private Limited Company,Tinsukia,"P.O. Rupai Siding, Tinsukia, Assam 786153",no,1
+gs-as-co-836,Rekeya Tea Factory,BLF Processor,Dibrugarh,"R73H+6W Rekeya Tea Factory, No.2 Dhemaji Bari, Assam 784176",no,1
+gs-as-co-837,RELIANCE TEA INDUSTRIES,BLF Processor,Tinsukia,"P.O. Borhapjan, Tinsukia, Assam 786150",no,1
+gs-as-co-838,Rhino Industries,BLF Processor,Dibrugarh,"Rhino Industries, Build India Road, Jyoti Nagar, Dibrugarh, Assam 786001",no,1
+gs-as-co-839,Royal Tea Company,BLF Processor,Dibrugarh,"Office Block, Royal Ruby Tea and Agro Co., City Centre, G-208, Ujanu P, Matigara, Siliguri, West Bengal 734010",no,1
+gs-as-co-840,DILLIBARI TEA & INDUSTRIES,BLF Processor,Dibrugarh,"Dillibari tea & industries, Longboi-Nahulla, Dillibari, Tingkhong, Assam 786612",no,1
+gs-as-co-841,THE JOREHAUT TEA LIMITED,Public Limited Company,Dibrugarh,"Dibrugarh, Assam",yes,1
+gs-as-co-842,RUPAI TEA INDUSTRY,BLF Processor,Dibrugarh,"JG53+FJJ Rupai Tea Estate Factory, Rupai T.E. 246/244 Nlr, Assam 786153",no,1
+gs-as-co-843,RUPAI TEA PROCESSING COMPANY,BLF Processor,Tinsukia,"P.O. Doomdooma, Tinsukia, Assam 786151",no,1
+gs-as-co-844,Rupai Tea Industry,BLF Processor,Dibrugarh,"JG53+FJJ Rupai Tea Estate Factory, Rupai T.E. 246/244 Nlr, Assam 786153",no,1
+gs-as-co-845,Rwdwmsha Tea Producer Company Ltd,Public Limited Company,Dibrugarh,"Dibrugarh, Assam",yes,1
+gs-as-co-846,Sameer Tea Enterprise,BLF Processor,Dibrugarh,"SAMEER TEA ENTERPRISE, Naphuk Gaon, Assam 785689",no,1
+gs-as-co-847,SAMIRAN TEA INDUSTRY.,BLF Processor,Biswanath,"Samiran Tea Industry - Factory, Niz Baghmari, NH 15, Biswanath Charali, Assam 784176",no,1
+gs-as-co-848,SAMPRI-KIMI TEA INDUSTRIES,BLF Processor,Karbi Anglong,"Karbi Anglong, Assam",no,2
+gs-as-co-849,SANJUKTA INDUSTRIES,BLF Processor,Dibrugarh,"VJH6+G8C SANJUKTA TEA FACTORY, Mout, Assam 785666",no,1
+gs-as-co-850,Sansaar Chai Udyog Llp,LLP,Dibrugarh,"QRV6+MC7 SABSAAR CHAI YDYOG LLP, Badalapara Gaon, Assam 784526",no,1
+gs-as-co-851,KUNG INJU AGRO PVT.LTD,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-852,SARAIGHAT TEA FACTORY,BLF Processor,Dibrugarh,"J2M9+6RW Saraighat Tea Factory, Rangdhali Gaon, Assam 785618",no,1
+gs-as-co-853,TELOIJAN TECHNO AGRO LIMITED,Public Limited Company,Dibrugarh,"Dibrugarh, Assam",yes,1
+gs-as-co-854,M/S SARDA TEA INDUSTRIES,BLF Processor,Dibrugarh,"798F+XJF Sarda tea factory, SH 26, Jeypore, Baghmora Gaon, Assam 786614",no,1
+gs-as-co-855,KHUSHI TEA INDUSTRIES,BLF Processor,Dibrugarh,"HWRR+HM Sati Tea Factory, Nampong, Arunachal Pradesh 792056",no,1
+gs-as-co-856,SAVITRI SEUJ TEA PRIVATE LIMITED,Private Limited Company,Dibrugarh,"Savitri Seuj Tea Private Limited, near Tingkhong, Vetinery, Bailungbheti, Tingkhong, Assam 786610",no,1
+gs-as-co-857,SEWUJPUR TEA CO.PVT.LTD.,Private Limited Company,Sonari,"22GM+W65 Sewujpur tea co. Pvt. Ltd., SH 1, Sonari, Assam 785690",no,1
+gs-as-co-858,Shamaguri Tea Factory,BLF Processor,Dibrugarh,"CR6F+3M2 Shamaguri Tea Factory, Niz Bheleoguri, Assam 782140",no,1
+gs-as-co-859,Shankardev Tea Co. Pvt Ltd,Private Limited Company,Dibrugarh,"F246+CQ5 Shankardev Tea Factory, Athabari Gaon, Assam 786012",no,1
+gs-as-co-860,SHANTIBARI TEA PRODUCER COMPANY LTD,Public Limited Company,Dibrugarh,"Dibrugarh, Assam",yes,1
+gs-as-co-861,Shatabdi Tea Industry,BLF Processor,Dibrugarh,"P5QX+6J2 Shatabdi Tea Industry শতাব্দী চাহ উদ্যোগ, Unnamed Road, Bali Pukhuri, Assam 784176",no,1
+gs-as-co-862,JOGAMAYA TEAS,BLF Processor,Dibrugarh,"7PR2+RH7 Adi Shakti Tea Factory, Chiboo Gaon, Assam 786182",no,1
+gs-as-co-863,SHIVANI TEA & INDUSTRIES LLP,LLP,Kolkata,"Shivani Group Of Industries Limited, 4, Chowringhee Ln, Colootola, New Market Area, Dharmatala, Taltala, Kolkata, West Bengal 700016",no,1
+gs-as-co-864,Shree Balaji Industries,BLF Processor,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-865,SHREE BHAWANI TEA INDUSTRIES,BLF Processor,Dibrugarh,"Shree Bhawani Tea Industries, 1, Karticpara 2, Dibrugarh, Assam 786001",no,1
+gs-as-co-866,SHREE RAM TEA INDUSTRIES.,BLF Processor,Moran,"5W7M+96P Shree Ram Tea industries, Sarupathar Gaon No.2, Moranhat Town, Assam 785670",no,1
+gs-as-co-867,SHREE SHYAM TEA PVT LTD,Private Limited Company,Tinsukia,"SHREE SHYAM ENTERPRISES, Kaptanchuk Gaon, Tinsukia, Assam 786192",no,1
+gs-as-co-868,Shree Shyam Tea Company ( Sonari Group of Industries ),BLF Processor,Tinsukia,"P.O. Rupai Siding, Tinsukia, Assam 786153",no,1
+gs-as-co-869,SHRI VINAYAK TEA COMPANY,BLF Processor,Dibrugarh,"QR79+RFM Shri Vinayak Tea Factory, No.1 Uttar Dimakuchi, Assam 784526",no,1
+gs-as-co-870,M/S SHRISTI,BLF Processor,Dibrugarh,"Shristi Tea Factory, Udaipur Gaon, Mathurapur, No.6 Bokupukhuri Habi, Assam 785686",no,1
+gs-as-co-871,SHYAM KRIPAA INDUSTRIES,BLF Processor,Dibrugarh,"FVJC+CG8 Shyam kripaa industries, Fallangani, No.1 Balijan, Assam 785702",no,1
+gs-as-co-872,SHYAM TEA CO.,BLF Processor,Tinsukia,"P.O. Rupai Siding, Tinsukia, Assam 786153",no,1
+gs-as-co-873,SHYAM TEA PRODUCTS,BLF Processor,Dibrugarh,"SHYAM ASSOCIATES, Naliapool Bazar Rd, Naliapool, Dibrugarh, Assam 786001",no,1
+gs-as-co-874,SITAPUR TEA COMPANY.,BLF Processor,Dibrugarh,"P.O. Moran, Dibrugarh, Assam",no,1
+gs-as-co-875,VARDHMAN TEA TRADING COMPANY PRIVATE LIMITED,Private Limited Company,Tinsukia,"P.O. Borhapjan, Tinsukia, Assam 786150",no,1
+gs-as-co-876,SONAJURI TEA LLP,LLP,Dibrugarh,"SONAJURI TEA LLP, PXV ed2+JW5, Circle, Harisinga, Batiamari, Assam 784510",no,1
+gs-as-co-877,SONALI TEA INDUSTRIES,BLF Processor,Dibrugarh,"P.O. Rupai Siding, Dibrugarh, Assam 786153",yes,2
+gs-as-co-878,SONALI TEA INDUSTRIES.,BLF Processor,Dibrugarh,"Dibrugarh, Assam",yes,1
+gs-as-co-879,SOUMAR TEA PRODUCER CO.LTD.,Public Limited Company,Dibrugarh,"Dibrugarh, Assam",yes,1
+gs-as-co-880,SREE MAA TEA INDUSTRIES PVT.LTD.,Private Limited Company,Badarpur,"SREE MAA TEA STALL, S.T. ROAD, Badarpur Rly Town, Assam 788806",no,1
+gs-as-co-881,J J TEA PVT LTD,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,2
+gs-as-co-882,SRI LAXMI TEA & IND. PVT. LTD.,Private Limited Company,Dibrugarh,"Sri Laxmi Tea & Industrial (P) LTD, Beheating Industrial Area, Dibrugarh, Kamar Gaon, Assam 786004",no,1
+gs-as-co-883,Ssk Tea Co.Pvt.Ltd.,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-884,Sukafa Tea Factory,BLF Processor,Dibrugarh,"Sukafa Tea Factory, Vill, Ikorani, Mothura Pur Jungle, Assam 785689",no,1
+gs-as-co-885,SUKLAI TEA CO. PVT. LTD.,Private Limited Company,Udalguri,"PQJV+W3P SUKLAI TEA CO. PVT. LTD, Simaluguri, Assam 784526",no,1
+gs-as-co-886,SUPRABHATAM TEA CO,BLF Processor,Dibrugarh,"Suprabhatam Tea Factory, Mahkhowa No.3, Assam 786611",no,1
+gs-as-co-887,SUPREME TEA COMPANY.,BLF Processor,Jorhat,"Supreme tea & agro products, truck stand, AT ROAD, New Colony, Jorhat, Dulia Gaon, Assam 785001",no,1
+gs-as-co-888,SURYA TEA INDUSTRIES.,BLF Processor,Dibrugarh,"P.O. Talap, Dibrugarh, Assam 786156",no,2
+gs-as-co-889,Suyash Tea Company Private Limited,Private Limited Company,Golaghat,"GX6C+PC8 Suyash Tea Company Private Limited, GF Rd, near Bandhan Bank, Golaghat, Assam 785621",no,1
+gs-as-co-890,SWARNALATA FARMER PRODUCER COMPANY LTD,Public Limited Company,Dibrugarh,"Dibrugarh, Assam",yes,1
+gs-as-co-891,Swmkhwr Tea Factory,BLF Processor,Dibrugarh,"QPHJ+HPF Swmkhwr Tea Factory, No.4 Barangajuli, Assam 784527",no,1
+gs-as-co-892,Swmkhwr Valley Tea Producer Company Ltd,Public Limited Company,Dibrugarh,"Dibrugarh, Assam",yes,1
+gs-as-co-893,TANAY TEA,BLF Processor,Dibrugarh,"TANAY TEA FACTORY, Rangbong Pathar No.5, Assam 785699",no,1
+gs-as-co-894,TEA ENGINEERING ASSOCIATE,BLF Processor,Tinsukia,"Tea Engineering Associate, Balugada Rd, opposite Vaibhav tea company, Thermal gate, Tinsukia, Assam 786146",no,1
+gs-as-co-895,Teamafco Private Limited,Private Limited Company,Dibrugarh,"P.O. Alimur vis-Dikom, Dibrugarh, Assam",no,2
+gs-as-co-896,TEJASI CHAI,BLF Processor,Dibrugarh,"O Chai, A.T Rd, Tiniali, Mohanbari Hindu Gaon, Lahowal, Assam 786012",no,1
+gs-as-co-897,TEJAWAT TEA INDUSTRIES,BLF Processor,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-898,TEZAWAT TEA INDUSTRIES.,BLF Processor,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-899,TIKOK TEA COMPANY,BLF Processor,Dibrugarh,"7PXM+2HH Tikok Tea Company, Ledo, Assam 786182",yes,2
+gs-as-co-900,TIRAP GATE TEA COMPANY,BLF Processor,Tinsukia,"Tirap Gate Tea Company, Lekhapani, Tirap, Ledo, Assam 786179",no,1
+gs-as-co-901,Tribhuvan Tea Industries,BLF Processor,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-902,TSANGPOOL TEA PVT. LTD.,Private Limited Company,Dibrugarh,"8WFH+G65 Tsangpool tea factory, No.2 Herhari, Assam 785602",no,1
+gs-as-co-903,UDALGURI BEVERAGES PVT.LTD.,Private Limited Company,Udalguri,"Udalguri, Assam",no,1
+gs-as-co-904,UNIQUE TEA COMPANY PVT.LTD,Private Limited Company,Dibrugarh,"VJG5+79R Unique Tea Company Pvt. Ltd., Unnamed Road, Mout, Assam 785684",no,1
+gs-as-co-905,VAIBHAV TEA COMPANY,BLF Processor,Tinsukia,"Vaibhav Tea Company, Makum Rd, Tinsukia, Assam 786146",no,1
+gs-as-co-906,KPR ENTERPRISE,BLF Processor,Tinsukia,"P.O. Chota-Hapjan, Makum Junction, Tinsukia, Assam 786170",no,1
+gs-as-co-907,Vijaya Lakshmi Tea Company,BLF Processor,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-908,"WELCOME TEA COMPANY,",BLF Processor,Tinsukia,"P.O. Balugada, Makum Road, Tinsukia, Tinsukia, Assam 786125",no,1
+gs-as-co-909,WORTHY TEA COMPANY PVT. LTD.,Private Limited Company,Tinsukia,"P.O. Balugada, Tinsukia, Tinsukia, Assam 786125",no,1
+gs-as-co-910,"ABG CHA UDYOGABG CHA UDYOG, JOYA TEA ESTATE",BLF Processor,Dibrugarh,"WM5P+RFG Joya Tea Estate, Maduri Chah Bagicha, Assam 785685",no,1
+gs-as-co-911,BCS AGRO & MERCANTILE,BLF Processor,Nagaon,"BCS AGRO & MERCANTILE, Nagaon, Assam 782001",no,1
+gs-as-co-912,BL TEA INDUSTRIESBLTI FACTORY & STG,BLF Processor,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-913,BORPATHER TEA CO. LLPBORPATHAR TEA FACTORY & STG,LLP,Karbi Anglong,"Karbi Anglong, Assam",no,1
+gs-as-co-914,FACTORY ( A UNIT OF GOPAL BHOROLI TEA CO PVT. LTD) GOPAL BHOROLI TEA CO PVT LTD,Private Limited Company,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-915,SHYAMAGURI TEA ESTATE & FACTORY,BLF Processor,Dibrugarh,"Dibrugarh, Assam",yes,1
+gs-as-co-916,M/S MANGLA TEA FACTORYM/S MANGLA TEA FACTORY,BLF Processor,Golaghat,"Golaghat, Assam",no,1
+gs-as-co-917,SANJEEVANI TEA INDUSTRIESSANJEEVANI TEA FACTORY & STG,BLF Processor,Dibrugarh,"Sanjeevani Tea Industries, Assam Trunk Rd, Talap, Talap T.E.100/41/99/100 Fs., Assam 786156",no,1
+gs-as-co-918,SHRISTI TEA INDUSTRY SHRISTI BLF & STG,BLF Processor,Golaghat,"Shristi Tea Industry, NH-39, Rangajan, Moinapara, Assam 785702",no,1
+gs-as-co-919,THE JOREHAUT AGRO LIMITED BHADRA TEA FACTORY,Public Limited Company,Sonari,"JXW7+PFJ The Jorehaut Agro Ltd Bhadra Tea Factory, Telia Sonari Gaon, Khanikar Gaon, Assam 785618",yes,1
+gs-as-co-920,THE TELIOJAN TEA COMPANY LTD TELIOJAN TEA ESTATE & FACTORY,Public Limited Company,Dibrugarh,"Dibrugarh, Assam",yes,1
+gs-as-co-921,INDUSTRIES GREEN,BLF Processor,Dibrugarh,"Dibrugarh, Assam",no,1
+gs-as-co-922,SHREE TEA (ASSAM) MANUFACTURING INDUSTRIES LTD.,Public Limited Company,Dibrugarh,"Dibrugarh, Assam",yes,1

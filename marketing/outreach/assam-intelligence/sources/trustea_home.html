@@ -1,0 +1,4399 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="csrf-token" content="OnsyiOJysBQ4dmo8NX99xiBoHsh7GjnzwObOYlFp" />
+<title> </title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans&family=Inter&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;600&display=swap" rel="stylesheet">
+
+<link
+  href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600;1,700&display=swap"
+  rel="stylesheet">
+
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+<!-- <link rel="stylesheet" href="https://trustea.org/home/css/bootstrap.css" > -->
+<link rel="stylesheet" href="https://trustea.org/home/css/owl.carousel.min.css">
+<link rel="stylesheet" href="https://trustea.org/home/css/animate.css">
+<link rel="stylesheet" href="https://trustea.org/home/css/fadeAnimation.css">
+<link rel="stylesheet" href="https://trustea.org/home/css/style.css">
+<link rel="stylesheet" href="https://trustea.org/home/css/responsive.css">
+<link rel="shortcut icon" type="image/x-icon" href="https://trustea.org/home/images/favicon.ico" />
+<!--<link rel="stylesheet" href="https://trustea.org/home/css/viewer.css" > -->
+
+<style>
+  iframe {
+    pointer-events: none;
+  }
+</style>
+
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+
+<!--
+<script type="text/javascript" src="https://trustea.org/home/js/jquery-3.4.1.min.js"></script>
+<script type="text/javascript" src="https://trustea.org/home/js/bootstrap.js"></script> 
+<script type="text/javascript" src="https://trustea.org/home/js/jquery.js"></script> -->
+<script type="text/javascript" src="https://trustea.org/home/js/script.js"></script>
+<script type="text/javascript" src="https://trustea.org/home/js/owl.carousel.min.js"></script>
+<script type="text/javascript" src="https://trustea.org/home/js/animations.js"></script>
+<!--<script type="text/javascript" src="https://trustea.org/home/js/viewer.js"></script> -->
+<!--<script type="text/javascript" src="https://trustea.org/home/js/main-new.js"></script> -->
+
+
+<script>
+  $(document).ready(function() {
+    // - Noel Delgado | @pixelia_me
+
+    const nodes = [].slice.call(document.querySelectorAll('.gallerybox'), 0);
+    const directions = {
+      0: 'top',
+      1: 'right',
+      2: 'bottom',
+      3: 'left'
+    };
+    const classNames = ['in', 'out'].map(p => Object.values(directions).map(d => `${p}-${d}`)).reduce((a, b) => a.concat(b));
+
+    const getDirectionKey = (ev, node) => {
+      const {
+        width,
+        height,
+        top,
+        left
+      } = node.getBoundingClientRect();
+      const l = ev.pageX - (left + window.pageXOffset);
+      const t = ev.pageY - (top + window.pageYOffset);
+      const x = l - width / 2 * (width > height ? height / width : 1);
+      const y = t - height / 2 * (height > width ? width / height : 1);
+      return Math.round(Math.atan2(y, x) / 1.57079633 + 5) % 4;
+    };
+
+    class Item {
+      constructor(element) {
+        this.element = element;
+        this.element.addEventListener('mouseover', ev => this.update(ev, 'in'));
+        this.element.addEventListener('mouseout', ev => this.update(ev, 'out'));
+      }
+
+      update(ev, prefix) {
+        this.element.classList.remove(...classNames);
+        this.element.classList.add(`${prefix}-${directions[getDirectionKey(ev, this.element)]}`);
+      }
+    }
+
+
+    nodes.forEach(node => new Item(node));
+
+    setTimeout(() => {
+      window.addEventListener("load", function() {
+        window.open = function() {};
+      });
+    }, 2000);
+
+    if (/Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent)) {
+      window.open = function() {};
+    }
+
+
+
+
+    window.open = function() {
+
+      return null;
+    };
+
+
+  });
+</script>    </head>
+    <body>
+                <div class="main ">             
+            <style type="text/css">
+/* .submenu.two {
+    left: 265px;
+    top: 0px;margin: 0px !important;
+}
+.main-menu:hover .submenu {
+    position: absolute;
+    background: #ddd;
+    display: block;
+    width: 265px;
+    border-radius: 0px;
+    margin-top: 10px;
+    z-index: 999;
+    box-shadow: 0 5px 10px rgb(0 0 0 / 30%);
+}
+
+.submenu {
+    display: none;
+}
+.submenu li {
+    width: 100%;
+    list-style: none;
+    margin: 0px !important;
+    padding:5px 15px;
+}
+.main-menu .submenu li:hover .submenu.two {
+    display: block !important;
+}
+.main-menu .submenu li .submenu.two {
+    display: none !important;
+}
+.submenu li a{padding-bottom: 0px !important;
+    color: #333 !important;display: block;
+    font-size: 15px !important;
+    font-weight: 600 !important;}
+
+.submenu li:hover a i{transform: rotate(180deg) !important;color: #a7b23a !important;}
+.submenu li a i{    float: right;color: #333 !important;
+    position: relative !important;transform: rotate(0deg) !important;
+    top: 2px !important;
+    right: -8px;}
+ .submenu li{    border-bottom: 1px solid #0000001c;}
+ .submenu li:last-child{border-bottom: none;}
+ */
+/* ====================================================== */
+/* Hide submenus by default */
+/* Base hidden state */
+/* Base hidden state */
+/* Base submenu style */
+/* Base submenu style */
+.nav-sec ul li a{
+  padding-right: 12px;
+}
+.nav-sec ul li .arrowIcon{
+  position: absolute;
+  right: 0px;
+  top: 5px;
+  transform: rotate(0deg);
+  transition: all 0.3s ease;
+  line-height: 1;
+}
+.nav-sec ul li ol li a{
+  display: block;
+  padding-right: 12px;
+  position: relative;
+}
+.nav-sec ul li ol > li > .arrowIcon{
+  right: 6px;
+  top: 10px;
+  transform: rotate(0deg) !important;
+  transition: all 0.3s ease;
+}
+
+@media all and (min-width: 968px) {
+  .nav-sec ul li ol > li:hover > .arrowIcon{
+  transform: rotate(180deg) !important;
+}
+.nav-sec ul li:hover .arrowIcon{
+  transform: rotate(180deg);
+}
+.right-menu .submenu {
+  display: block;              /* keep block for layout */
+  position: absolute;
+  background: #ddd;
+  width: 265px;
+  border-radius: 0;
+  margin-top: 10px;
+  z-index: 999;
+  box-shadow: 0 5px 10px rgb(0 0 0 / 30%);
+
+  /* animation setup */
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: all 0.3s ease;
+}
+
+/* First-level submenu on hover */
+.right-menu .main-menu:hover > .submenu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* Nested submenu (any depth) */
+.right-menu .submenu li {
+  position: relative;
+}
+
+.right-menu .submenu li .submenu {
+  top: 0;
+  left: 100%; /* open to the right */
+  margin-top: 0;
+
+  /* animation setup */
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(10px);
+  transition: all 0.3s ease;
+}
+
+.right-menu .submenu li:hover > .submenu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(0);
+}
+
+/* Links styling (your design preserved) */
+.right-menu .submenu li {
+  width: 100%;
+  list-style: none;
+  margin: 0 !important;
+  padding: 5px 15px;
+  border-bottom: 1px solid #0000001c;
+}
+.right-menu .submenu li:last-child {
+  border-bottom: none;
+}
+.right-menu .submenu li a {
+  display: block;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  color: #333 !important;
+  text-decoration: none;
+  padding-bottom: 0 !important;
+}
+.right-menu .submenu li:hover a i {
+  transform: rotate(180deg) !important;
+  color: #a7b23a !important;
+}
+.right-menu .submenu li a i {
+  float: right;
+  color: #333 !important;
+  position: relative !important;
+  transform: rotate(0deg) !important;
+  top: 2px !important;
+  right: -8px;
+}
+
+}
+/* ===================================================== */
+.bis-logo{display: flex;    margin-left: 10px;}
+.bis-logo img{    height: 40px;
+    width: 100%;}
+.head-marquee{ 
+	background: #587b26;
+    padding: 0px 10px;
+	/* max-width:790px; */
+    border-bottom-left-radius: 25px;
+	width: calc(100% - 606px);
+    position: absolute;
+    right: 0;
+    /* width: 60%; */
+    margin-top: 30px;}
+	.head-feedback {
+    padding: 4px 100px 4px 10px;
+    /* max-width: 737px; */
+    border-bottom-left-radius: 25px;
+    position: absolute;
+    border: 1px solid #587b26;
+    /* right: 0; */
+    margin-top: 30px;
+}
+.head-marquee marquee .textwidget p{margin: 0;padding: 8px 8px 5px;}
+.logo-box a img {width: 95px;}
+@media screen and (max-width : 1746px){
+	.head-marquee{
+		width: calc(100% - 584px);
+	}
+}
+@media screen and (max-width : 1280px){
+	.head-feedback{
+		margin-top:22px;
+	}
+}
+@media screen and (max-width : 1280px){
+	.head-marquee {
+        margin-top: 21px !important;
+    }
+}
+</style>
+<style type="text/css">
+	.nav-sec ul{float:left;margin-top:32px;}
+	.bis-logo{float: right;}
+	.textwidget p a {
+    color: #fff;
+    border-right: 2px solid white;
+    padding-right: 0px;
+    font-size: 15px;
+    letter-spacing: .5px;
+    margin-right: 0px;
+    font-weight: 500;
+    font-family: 'Gotham', sans-serif;
+}
+</style>
+
+
+<div class="head-m-mobile">
+<div class="head-feedback">
+			<a href="javascript:void(0)" class="feedback font-weight-bold text-success" style="font-weight: bold;font-size: 17px;">Click for Ethics Complaint on Trustea System</a>
+			</div>
+	<div class="head-marquee">
+		<marquee behavior="scroll" direction="left" onmouseover="this.stop();" onmouseout="this.start();">
+			<div class="textwidget">
+				<!--<p>
+					<a href="javascript:void(0)">As an ISEAL Community member <i>trustea</i> Sustainable Tea Foundation is working to continually improve its system by taking part in ISEAL’s learning, collaboration and innovation activities</a>
+				</p>-->
+				<!-- <p><a href="home/images/EoI_for_CB_Enrolment_for_Trustea_Standard.pdf" target="_blank"> Expression of interest for Certification Body enrolment.</a></p> -->
+				<!-- <p style="color:#fff;">|</p> -->
+					<p style="color:#fff;"><i>trustea</i> is ISEAL Code Compliant. Our system has been independently evaluated against ISEAL's Codes of Good Practice.More information at  <a href="https://isealalliance.org/"  target="_blank">isealalliance.org</a></p>
+				<!-- <p style="color:#fff;">|</p>
+				<p><a href="#"><i>trustea</i> is delighted to join the member community of Cool Farm Alliance. The partnership provides a fantastic opportunity to bring about positive impact and support the transition to sustainable regenerative agriculture.</a></p> -->
+				
+				
+				
+			</div>
+		</marquee>
+	</div>
+</div>
+<header class="header" id="myHeader">
+	<div class="logo-box">
+		<a href="https://trustea.org"><img src="https://trustea.org/home/images/logo.png"></a>
+	</div>
+	<div class="logo-right-block mobile-logos">
+		<!--<a href="javascript:void(0)"><i class="fa fa-search" aria-hidden="true"></i></a>-->
+		<img class="iseal" src="https://trustea.org/home/images/iseal_white.png">
+		<img class="bis" src="https://trustea.org/home/images/bis.png">
+		<img src="https://trustea.org/home/images/seal.png">
+		<!-- <img class="bis" src="https://trustea.org/home/images/cool-farm.png"> -->
+	</div>
+
+	<div class="mobile-menu">
+		<div class="mobile-menu">
+			<div class="mobile-trigger">
+				<span></span>
+				<span></span>
+				<span></span>
+			</div>
+		</div>
+	</div>
+	<div class="nav-sec">
+		<a class="close-menu" href="javascript:void(0)"><img src="https://trustea.org/home/images/close-icon.png"></a>
+		<div class="head-m d-flex">
+			<div class="head-feedback">
+			<a href="javascript:void(0)" class="feedback font-weight-bold text-success" style="font-weight: bold;font-size: 17px;">Click for Ethics Complaint on Trustea System</a>
+			</div>
+			<div class="head-marquee">
+
+				<marquee behavior="scroll" direction="left" onmouseover="this.stop();" onmouseout="this.start();">
+					<style type="text/css">
+						.textwidget{display: flex;}
+					</style>
+					<div class="textwidget">
+						<p>
+							<!--<a href="javascript:void(0)">As an ISEAL Community member <i>trustea</i> Sustainable Tea Foundation is working to continually improve its system by taking part in ISEAL’s learning, collaboration and innovation activities</a>
+						</p>-->
+						<!-- <p><a href="home/images/EoI_for_CB_Enrolment_for_Trustea_Standard.pdf" target="_blank"> Expression of interest for Certification Body enrolment.</a></p> -->
+						<!-- <p style="color:#fff;">|</p> -->
+						<p style="color:#fff;"><i>trustea</i> is ISEAL Code Compliant. Our system has been independently evaluated against ISEAL's Codes of Good Practice.More information at  <a href="https://isealalliance.org/"  target="_blank">isealalliance.org</a></p>
+						<!-- <p style="color:#fff;">|</p>
+						<p><a href="#"><i>trustea</i> is delighted to join the member community of Cool Farm Alliance. The partnership provides a fantastic opportunity to bring about positive impact and support the transition to sustainable regenerative agriculture.</a></p> -->
+						
+						
+					</div>
+				</marquee>
+			</div>
+		</div>
+		<!-- <div class="right-menu">
+			<ul>
+				<li class="main-menu">
+					<a href="javascript:void(0)">About Us <i class="fa fa-angle-down" aria-hidden="true"></i></a>
+					<ol class="submenu">
+						 
+						<li><a href="https://trustea.org/about-us">About <span>trustea</span> <i class="fa fa-angle-right" aria-hidden="true"></i></a>
+							<ol class="submenu ">
+								<li><a href="https://trustea.org/about-us#vision-mission">Mission & Vision</a></li>
+								 <a href="https://trustea.org/trustea-secret">Our Team <i class="fa fa-angle-right" aria-hidden="true"></i></a>
+							<ol class="submenu">
+								<li><a href="https://trustea.org/trustea-secret/kolkata">Kolkata Office (HO)</a></li>
+								<li><a href="https://trustea.org/trustea-secret/dibrugarh">Dibrugarh Office</a></li>
+								<li><a href="https://trustea.org/trustea-secret/siliguri">Siliguri Office</a></li>
+								<li><a href="https://trustea.org/trustea-secret/coonoor">Coonoor Office</a></li>
+							</ol>
+
+							</ol>
+						</li>
+	        	  
+	        	<li><a href="https://trustea.org/member">Members</a></li>
+	        	<li><a href="https://trustea.org/partner">Partners</a></li>
+	        	<li><a href="https://trustea.org/governance">Governance</a></li>
+	        	<li><a href="https://trustea.org/notices-circulars">Notices & Circulars</a></li>
+	        	<li><a href="https://trustea.org/blog">Blog</a></li>
+	        	<li><a href="https://trustea.org/faq">FAQ</a></li>
+	        	<li><a href="https://trustea.org/contactus">Contact Us</a></li>
+	        	<li><a href="https://trustea.org/career">Career</a></li>
+					</ol>
+				</li>
+				<li class="main-menu"><a href="javascript:void(0)">The Code <i class="fa fa-angle-down" aria-hidden="true"></i></a>
+					<ol class="submenu">
+						<li><a href="https://trustea.org/the-code">The Code</a></li>
+					</ol>
+				</li>
+				<li class="main-menu"><a href="javascript:void(0)">Resources <i class="fa fa-angle-down" aria-hidden="true"></i></a>
+					<ol class="submenu">
+						<li><a href="https://trustea.org/publication">Publication</a>
+						</li>
+						<li><a href="https://trustea.org/press-relese"><span>trustea</span> in news</a>
+						</li>
+						<li><a href="https://trustea.org/guidelines">Policies / Guidelines</a></li>
+						<li><a href="https://trustea.org/events">Events</a></li>
+						<li><a href="https://trustea.org/success-story">Success stories from field</a>
+						</li>
+					</ol>
+				</li>
+				<li class="main-menu"><a href="javascript:void(0)">IT Inititatives <i class="fa fa-angle-down" aria-hidden="true"></i></a>
+					<ol class="submenu">
+						<li><a href="https://tracetea.org/" target="_blank">Traceability</a></li>
+						<li><a href="https://trustealms.org/" target="_blank">E-Learning</a></li>
+						<li><a href="https://www.trusteacms.in/" target="_blank">Code Management</a></li>
+						<li><a href="https://www.trusteaoffice.in" target="_blank">Trustea Office</a></li>
+						<li><a href="https://www.teaplusapp.com" target="_blank">TeaPlus</a></li>
+					</ol>
+				</li>
+				<li class="main-menu"><a href="javascript:void(0)">Certification <i class="fa fa-angle-down" aria-hidden="true"></i></a>
+					<ol class="submenu">
+						<li><a href="https://trustea.org/certification-bodies">Certification Body</a>
+						</li>
+					</ol>
+				</li>
+				<li><a href="https://trustea.org/seal-on--pack">Seal on Pack</a></li>
+				<li  class="main-menu"><a href="javascript:void(0)">ME&L <i class="fa fa-angle-down" aria-hidden="true"></i></a>
+					<ol  class="submenu">
+						<li>
+							<a href="https://trustea.org/mel">ME&L</a>
+						</li>
+						<li>
+							<a href="https://trustea.org/mel-reports">Reports</a>
+						</li>
+					</ol>
+					
+				</li>
+				<li><a href="https://www.trusteacms.in/feedback">Feedback</a></li>
+			</ul>
+			<div class="logo-right-block">
+				<img class="iseal" src="https://trustea.org/home/images/iseal_white.png">
+				<img class="bis" src="https://trustea.org/home/images/bis.png">
+				<img src="https://trustea.org/home/images/seal.png">
+				<img class="bis" src="https://trustea.org/home/images/cool-farm.png">
+			</div>
+		</div> -->
+		<div class="right-menu">
+  <ul class="mailul">
+    <li class="main-menu">
+      <a href="javascript:void(0)">About Us</a>
+      <span class="arrowIcon"><i class="fa fa-angle-down" aria-hidden="true"></i></span>
+      <ol class="submenu">
+        <li>
+          <a href="https://trustea.org/about-us">About <span>trustea</span> </a>
+          <span class="arrowIcon"><i class="fa fa-angle-right" aria-hidden="true"></i></span>
+          <ol class="submenu">
+            <li><a href="https://trustea.org/about-us#vision-mission">Mission & Vision</a></li>
+            <li>
+              <a href="#">Our Team </a>
+              <span class="arrowIcon"><i class="fa fa-angle-right" aria-hidden="true"></i></span>
+              <ol class="submenu">
+                <li><a href="https://trustea.org/trustea-secret/kolkata">Kolkata (Registered Office)</a></li>
+                <li><a href="https://trustea.org/trustea-secret/dibrugarh">Dibrugarh</a></li>
+                <li><a href="https://trustea.org/trustea-secret/siliguri">Siliguri</a></li>
+                <li><a href="https://trustea.org/trustea-secret/coonoor">Coonoor</a></li>
+              </ol>
+            </li>
+          </ol>
+        </li>
+        <li><a href="https://trustea.org/member">Members</a></li>
+        <li><a href="https://trustea.org/partner">Partners</a></li>
+        <li><a href="https://trustea.org/governance">Governance</a></li>
+        <li><a href="https://trustea.org/notices-circulars">Notices & Circulars</a></li>
+        <li><a href="https://trustea.org/blog">Blog</a></li>
+        <li><a href="https://trustea.org/faq">FAQ</a></li>
+        <li><a href="https://trustea.org/contactus">Contact Us</a></li>
+        <li><a href="https://trustea.org/career">Career</a></li>
+      </ol>
+    </li>
+
+    <li class="main-menu">
+      <a href="javascript:void(0)">The Code </a>
+      <span class="arrowIcon"><i class="fa fa-angle-down" aria-hidden="true"></i></span>
+      <ol class="submenu">
+        <li><a href="https://trustea.org/the-code">The Code</a></li>
+      </ol>
+    </li>
+
+    <li class="main-menu">
+      <a href="javascript:void(0)">Resources </a>
+      <span class="arrowIcon"><i class="fa fa-angle-down" aria-hidden="true"></i></span>
+      <ol class="submenu">
+        <li><a href="https://trustea.org/publication">Publication</a></li>
+        <li><a href="https://trustea.org/press-relese"><span>trustea</span> in news</a></li>
+        <li><a href="https://trustea.org/guidelines">Policies / Guidelines</a></li>
+        <li><a href="https://trustea.org/events">Events</a></li>
+        <li><a href="https://trustea.org/success-story">Success stories from field</a></li>
+      </ol>
+    </li>
+
+    <li class="main-menu">
+      <a href="javascript:void(0)">IT Inititatives </a>
+      <span class="arrowIcon"><i class="fa fa-angle-down" aria-hidden="true"></i></span>
+      <ol class="submenu">
+        <li><a href="https://tracetea.org/" target="_blank">Traceability</a></li>
+        <li><a href="https://trustealms.org/" target="_blank">E-Learning</a></li>
+        <li><a href="https://www.trusteacms.in/" target="_blank">Code Management</a></li>
+        <li><a href="https://www.trusteaoffice.in" target="_blank">Trustea Office</a></li>
+        <li><a href="https://www.teaplusapp.com" target="_blank">TeaPlus</a></li>
+      </ol>
+    </li>
+
+    <li class="main-menu">
+      <a href="javascript:void(0)">Certification </a>
+      <span class="arrowIcon"><i class="fa fa-angle-down" aria-hidden="true"></i></span>
+      <ol class="submenu">
+        <li><a href="https://trustea.org/certification-bodies">Certification Body</a></li>
+      </ol>
+    </li>
+
+    <li><a href="https://trustea.org/seal-on--pack">Seal on Pack</a></li>
+
+    <li class="main-menu">
+      <a href="javascript:void(0)">ME&L </a>
+      <span class="arrowIcon"><i class="fa fa-angle-down" aria-hidden="true"></i></span>
+      <ol class="submenu">
+        <li><a href="https://trustea.org/mel">ME&L</a></li>
+        <li><a href="https://trustea.org/mel-reports">Reports</a></li>
+      </ol>
+    </li>
+
+    <li><a href="https://trustea.org/blog">Blog</a></li>
+  </ul>
+
+  <div class="logo-right-block">
+    <img class="iseal" src="https://trustea.org/home/images/iseal_white.png">
+    <img class="iseal" src="https://trustea.org/home/images/license1.png">
+    <img class="iseal" src="https://trustea.org/home/images/license2.png">
+    <!-- <img class="iseal" src="https://trustea.org/home/images/iseal_white.png">
+    <img class="bis" src="https://trustea.org/home/images/bis.png">
+    <img src="https://trustea.org/home/images/seal.png"> -->
+    <!-- <img class="bis" src="https://trustea.org/home/images/cool-farm.png"> -->
+  </div>
+    </div>
+
+	</div>
+
+
+</header>
+<script>
+window.onscroll = function() {myFunction()};
+
+var header = document.getElementById("myHeader");
+var sticky = header.offsetTop;
+
+function myFunction() {
+  if (window.pageYOffset > sticky) {
+    header.classList.add("sticky");
+  } else {
+    header.classList.remove("sticky");
+  }
+}
+
+$(document).ready(function(){
+	$('.feedback').click(function(){
+		$('#exampleModal').modal('show')
+	})
+})
+
+</script>
+<script>
+  $(document).ready(function() {
+    $('.arrowIcon').on('click', function(e) {
+        e.preventDefault();
+        if ($(window).width() < 968) {
+            // alert('hi');
+            var submenu = $(this).next('.submenu');
+            if (submenu.length) {
+                // Close siblings
+                $(this).closest('li').siblings().find('.submenu').hide();
+                // Toggle this one
+                submenu.toggle();
+            }
+        }
+    });
+});
+
+</script>
+
+
+
+
+
+
+
+  
+            
+
+<div class="content">
+	<!-- <div class="overlay" style="display:none;">
+  		<div class="videoBox" id="videobox">
+    		<a class="close"></a>
+    		<iframe style="width: 100%;" height="350" src="https://trustea.org/public/home/images/homepopup.mp4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+	<iframe style="width: 100%;" height="350" src="https://www.youtube.com/embed/-N6SrvQNC94?autoplay=1&mute=1"  title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe> 
+  		</div>
+	</div> -->
+	<script>
+		/* 	$(function() {
+	  // CLOSE AND REMOVE ON ESC
+	  $(document).on('keyup',function(e) {
+	    if (e.keyCode == 27) {
+	      $('.overlay').remove();
+	    }
+	  });
+	  
+	  // CLOSE AND REMOVE ON CLICK
+	  $('body').on('click','.overlay, .close', function() {
+	    $('.overlay').remove();
+	  });
+	  
+	  // SO PLAYING WITH THE VIDEO CONTROLS DOES NOT
+	  // CLOSE THE POPUP
+	  $('body').on('click','.videoBox', function(e) {
+	    e.stopPropagation();
+	  });
+	}); */
+	</script>
+	<style type="text/css">
+		.overlay {
+			width: 100%;
+			background: rgba(0, 0, 0, .75);
+			position: fixed;
+			left: 0;
+			z-index: 999;
+			top: 0;
+			bottom: 0;
+			right: 0;
+		}
+
+		.videoBox {
+
+			position: fixed;
+			width: 90%;
+			left: 50%;
+			top: 50%;
+			transform: translateY(-50%) translateX(-50%);
+			padding: 10px;
+			text-align: center;
+			border-radius: 5px;
+		}
+
+		.close {
+			width: 36px;
+			height: 36px;
+			position: absolute;
+			top: -18px;
+			right: -18px;
+			display: block;
+			background: transparent url(images/close.png) no-repeat center center;
+			opacity: .8;
+		}
+
+		.close:hover {
+			opacity: 1;
+		}
+
+		.videoBox iframe {
+			height: 450px;
+		}
+
+		
+
+		.floating-linkedin {
+    position: fixed;
+    top: 100px;
+    right: 10px;
+    width: 76px;
+    height: 76px;
+    background-image: url(home/images/linkedin2.png) !important;
+    object-fit: fill;
+    background-repeat: no-repeat;
+    color: #fff;
+    background-size: 100%;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    z-index: 9999;
+    transition: all 0.3s ease;
+}
+
+		.floating-linkedin:hover {
+			transform: translateY(-3px);
+			/* background: #005f91; */
+			color: #fff;
+		}
+
+		/* .floating-linkedin svg {
+			width: 28px;
+			height: 28px;
+		} */
+		.floating-linkedin {
+			animation: pulse 2s infinite;
+		}
+
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(0,119,181,0.5);
+    }
+    70% {
+        box-shadow: 0 0 0 15px rgba(0,119,181,0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(0,119,181,0);
+    }
+}
+
+@media (min-width: 767px) {
+			.videoBox {
+				width: 460px;
+			}
+
+			.floating-linkedin {
+				top: 110px;
+				right: 10px;
+				width: 76px;
+				height: 76px;
+			}
+		}
+	</style>
+	
+<a href="#linkedin-feed" 
+   class="floating-linkedin"
+   aria-label="LinkedIn">
+   
+    
+</a>
+	<div class="banner_container">
+								<div class="owl-carousel home owl-theme">
+			<div class="item">
+				<div class="slider-img">
+					<img src="https://trustea.org/media/banner/inline/1668754159.jpg" class="zoomBannerImage">
+				</div>
+			</div>
+		</div>
+		<div class="banner-content moveUp">
+			<div class="container">
+				<div class="row">
+					<div class="col-md-12">
+						<div class="banner-title wow bounceInDown" data-wow-delay="0.5s">
+							<h2>Driving sustainability in Indian <img src="https://trustea.org/home/images/trustea-leaf.png"></h2>
+							<h1>tea industry</h1>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+																																																																																						
+		<div class="scroll">
+			<a href="#about-us"><img src="https://trustea.org/home/images/scroll.png"></a>
+		</div>
+	</div>
+
+
+	<div class="marquee-block">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-12">
+					<div class="marquee-row">
+						<div class="latest"> Latest Update:</div>
+						<marquee behavior="scroll" direction="left" onmouseover="this.stop();" onmouseout="this.start();">
+							<div class="textwidget">
+								<p>
+
+																																																						<a href="https://trustea.org/media/banner/download/1697604192.pdf" target="_blank"> Year Book 2022</a>
+
+																																																																																																																																																																																																																																																																																																																																																																																									</p>
+							</div>
+						</marquee>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+
+	<section class="about-us" id="about-us">
+		<div class="container">
+			<div class="row">
+																<div class="col-md-6 col-sm-6 col-xs-12">
+					<div class="about-img moveUp">
+						<img src="https://trustea.org/home/images/whytrustea.png">
+					</div>
+				</div>
+				<div class="col-md-6 col-sm-6 col-xs-12">
+					<div class="about-text moveUp">
+						<h1>As one of the largest producers and consumers of tea, India is at the center of the global tea industry. <!--As one of the largest producers and consumers of tea, India is at the center of the global tea industry. --></h1>
+						<p>Over years, the tea sector in the country has changed considerably with the emergence of small tea growers and bought leaf factories, which are tea processing factories to which the small growers sell their production. This structure of the industry also led to several sustainability challenges in the sector, including working conditions, health and well-being of plantation workers and poor quality of tea.</p>
+
+<p>trustea is an Indian sustainability code and verification system for the tea sector, which addresses some of these challenges. The Code enables producers, buyers and others involved in Indian tea businesses to obtain tea that has been produced according to agreed, credible, transparent and measurable criteria</p>
+						<div class="more">
+							<a href="https://trustea.org/about-us">Read more</a>
+						</div>
+					</div>
+				</div>
+																							</div>
+		</div>
+	</section>
+	<section class="pillar-of-trustia" style="display:none;">
+		<div class="container">
+			<div class="row" style="display: none;">
+				<div class="col-md-12 moveUp">
+					<h3>pillars of trustea <img class="animated infinite pulse slow" src="https://trustea.org/home/images/green-leaf.png"></h3>
+				</div>
+			</div>
+			<div class="row">
+				<div class="col-md-4 col-sm-4 col-xs-12">
+					<div class="pillar moveUp">
+						<a href="https://trustea.org/governance">
+							<div class="pi-number">
+								1
+							</div>
+							<div class="text">
+								<h4>GOVERNANCE</h4>
+							</div>
+						</a>
+					</div>
+				</div>
+				<div class="col-md-4 col-sm-4 col-xs-12">
+					<div class="pillar moveUp">
+						<a href="https://trustea.org/notices-circulars">
+							<div class="pi-number">
+								2
+							</div>
+							<div class="text">
+								<h4>Notices & Circulars</h4>
+							</div>
+						</a>
+					</div>
+				</div>
+				<div class="col-md-4 col-sm-4 col-xs-12">
+					<div class="pillar moveUp">
+						<a href="https://www.tracetea.org/" target="_blank">
+							<div class="pi-number">
+								3
+							</div>
+							<div class="text">
+								<h4>Traceability</h4>
+							</div>
+						</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<section class="impact">
+		<div class="container">
+																		<div class="row">
+				<div class="col-md-12">
+					<div class="title moveUp">
+						<h2>Trustea’s Impact</h2>
+						<p>trustea Code encompasses all aspects of tea manufacturing and supports sustainability across the chain by improving productivity, quality and maintaining safety standards. It supports smallholders and estates in improving the competitiveness of tea gardens by positively influencing the practices and scale of production, farm organization, processing, new technologies and supply chain development.</p>
+					</div>
+				</div>
+			</div>
+												<div class="row">
+				<!--<div class="col-md-4 col-sm-4 col-xs-12">
+<div class="impact-col moveUp"><img src="https://stagingbh8.beforegoinglive.com/trustea/public/home/images/impact-1.png" /> <label>Entities verified</label></div>
+</div>
+
+<div class="col-md-4 col-sm-4 col-xs-12 mid-col">
+<div class="impact-col moveUp"><img src="https://stagingbh8.beforegoinglive.com/trustea/public/home/images/impact-2.png" /> <label>Small tea growers verified</label></div>
+</div>
+
+<div class="col-md-4 col-sm-4 col-xs-12">
+<div class="impact-col moveUp"><img src="https://stagingbh8.beforegoinglive.com/trustea/public/home/images/impact-3.png" /> <label>Workers reached</label></div>
+</div>-->
+
+				
+				<div class="col-md-4 col-sm-4 col-xs-12">
+					<div class="impact-col moveUp">
+						<img src="https://trustea.org/home/images/impact-1.png">
+						<span class="timer count-title count-number" data-to="883 " data-speed="1500"></span>
+						<label>Entities verified</label>
+					</div>
+				</div>
+				<div class="col-md-4 col-sm-4 col-xs-12 mid-col">
+					<div class="impact-col moveUp">
+						<img src="https://trustea.org/home/images/impact-2.png">
+						<span class="timer count-title count-number" data-to="140226 " data-speed="1500"></span>
+						<label>Small tea growers verified</label>
+					</div>
+				</div>
+				<div class="col-md-4 col-sm-4 col-xs-12">
+					<div class="impact-col moveUp">
+						<img src="https://trustea.org/home/images/impact-3.png">
+						<span class="timer count-title count-number" data-to="653098 " data-speed="1500"></span>
+						<label>Workers reached</label>
+					</div>
+				</div>
+
+			</div>
+
+		</div>
+		<script type="text/javascript">
+			(function($) {
+				$.fn.countTo = function(options) {
+					options = options || {};
+
+					return $(this).each(function() {
+						// set options for current element
+						var settings = $.extend({}, $.fn.countTo.defaults, {
+							from: $(this).data('from'),
+							to: $(this).data('to'),
+							speed: $(this).data('speed'),
+							refreshInterval: $(this).data('refresh-interval'),
+							decimals: $(this).data('decimals')
+						}, options);
+
+						// how many times to update the value, and how much to increment the value on each update
+						var loops = Math.ceil(settings.speed / settings.refreshInterval),
+							increment = (settings.to - settings.from) / loops;
+
+						// references & variables that will change with each update
+						var self = this,
+							$self = $(this),
+							loopCount = 0,
+							value = settings.from,
+							data = $self.data('countTo') || {};
+
+						$self.data('countTo', data);
+
+						// if an existing interval can be found, clear it first
+						if (data.interval) {
+							clearInterval(data.interval);
+						}
+						data.interval = setInterval(updateTimer, settings.refreshInterval);
+
+						// initialize the element with the starting value
+						render(value);
+
+						function updateTimer() {
+							value += increment;
+							loopCount++;
+
+							render(value);
+
+							if (typeof(settings.onUpdate) == 'function') {
+								settings.onUpdate.call(self, value);
+							}
+
+							if (loopCount >= loops) {
+								// remove the interval
+								$self.removeData('countTo');
+								clearInterval(data.interval);
+								value = settings.to;
+
+								if (typeof(settings.onComplete) == 'function') {
+									settings.onComplete.call(self, value);
+								}
+							}
+						}
+
+						function render(value) {
+							var formattedValue = settings.formatter.call(self, value, settings);
+							$self.html(formattedValue);
+						}
+					});
+				};
+
+				$.fn.countTo.defaults = {
+					from: 0, // the number the element should start at
+					to: 0, // the number the element should end at
+					speed: 1000, // how long it should take to count between the target numbers
+					refreshInterval: 100, // how often the element should be updated
+					decimals: 0, // the number of decimal places to show
+					formatter: formatter, // handler for formatting the value before rendering
+					onUpdate: null, // callback method for every time the element is updated
+					onComplete: null // callback method for when the element finishes updating
+				};
+
+				function formatter(value, settings) {
+					return value.toFixed(settings.decimals);
+				}
+			}(jQuery));
+
+			jQuery(function($) {
+				// custom formatting example
+				$('.count-number').data('countToOptions', {
+					formatter: function(value, options) {
+						return value.toFixed(options.decimals).replace(/\B(?=(?:\d{3})+(?!\d))/g, ',');
+					}
+				});
+
+				// start all the timers
+				$('.timer').each(count);
+
+				function count(options) {
+					var $this = $(this);
+					options = $.extend({}, options || {}, $this.data('countToOptions') || {});
+					$this.countTo(options);
+				}
+			});
+		</script>
+	</section>
+	<section class="area-work">
+		<div class="container moveUp">
+			<div class="row">
+				<div class="col-md-12">
+					<div class="title">
+						<h2><i>trustea’s</i> area of work</h2>
+					</div>
+				</div>
+			</div>
+			<style type="text/css">
+				.area-work .owl-carousel.resourcess .owl-nav .owl-prev {
+					margin: 0;
+					position: absolute;
+					top: 45%;
+					left: -25px;
+					background: #fff;
+					width: 50px;
+					height: 50px;
+					border-radius: 50px;
+					color: #000;
+				}
+
+				.area-work .owl-carousel.resourcess .owl-nav .owl-next {
+					margin: 0;
+					position: absolute;
+					top: 45%;
+					right: -25px;
+					background: #fff;
+					width: 50px;
+					height: 50px;
+					border-radius: 50px;
+					color: #000;
+				}
+
+				.area-work .owl-carousel.resourcess .owl-nav button span {
+					position: relative;
+					top: -8px;
+				}
+
+				.area-work .owl-carousel.resourcess .owl-dots {
+					display: none;
+				}
+			</style>
+			<div class="row">
+				<div class="col-md-12">
+					<div class="owl-carousel resourcess owl-theme">
+																																																<div class="item moveUp in-view">
+							<div class="work-col">
+								<div class="img img-hover">
+									<img src="https://trustea.org/media/banner/inline/1671177501.jpg">
+								</div>
+								<div class="text">
+									<h4>Establishing continuous improvement in tea industry </h4>
+								</div>
+							</div>
+						</div>
+																																																																																																																																																												<div class="item moveUp in-view">
+							<div class="work-col">
+								<div class="img img-hover">
+									<img src="https://trustea.org/media/banner/inline/1671177612.jpg">
+								</div>
+								<div class="text">
+									<h4>Supporting small tea growers and estates to improve competitiveness </h4>
+								</div>
+							</div>
+						</div>
+																								<div class="item moveUp in-view">
+							<div class="work-col">
+								<div class="img img-hover">
+									<img src="https://trustea.org/media/banner/inline/1671177808.jpg">
+								</div>
+								<div class="text">
+									<h4>Driving sustainability in the Indian tea industry </h4>
+								</div>
+							</div>
+						</div>
+																								<div class="item moveUp in-view">
+							<div class="work-col">
+								<div class="img img-hover">
+									<img src="https://trustea.org/media/banner/inline/1671177891.jpg">
+								</div>
+								<div class="text">
+									<h4>Improving livelihood of smallholders and estate workers </h4>
+								</div>
+							</div>
+						</div>
+																																																																								<!--<div class="item moveUp in-view">
+							<div class="work-col">
+								<div class="img img-hover">
+									<img src="https://trustea.org/home/images/work-2.jpg">
+								</div>
+								<div class="text">
+									<h4>Supporting small tea growers<br>and estates to improve<br>competitiveness</h4>
+								</div>
+							</div>
+						</div>
+						<div class="item moveUp in-view">
+							<div class="work-col">
+								<div class="img img-hover">
+									<img src="https://trustea.org/home/images/work-3.jpg">
+								</div>
+								<div class="text">
+									<h4>Establishing continuous<br>improvement in tea<br>industry</h4>
+								</div>
+							</div>
+						</div>
+						<div class="item moveUp in-view">
+							<div class="work-col">
+								<div class="img img-hover">
+									<img src="https://trustea.org/home/images/work-4.jpg">
+								</div>
+								<div class="text">
+									<h4>Improving livelihood of smallholders and estate workers</h4>
+								</div>
+							</div>
+						</div>-->
+					</div>
+				</div>
+				<div class="col-md-4 col-sm-4 col-xs-12" style="display:none;">
+					<div class="work-col">
+						<div class="img img-hover">
+							<img src="https://trustea.org/home/images/work-1.jpg">
+						</div>
+						<div class="text">
+							<h4>Driving sustainability in <br>
+								the Indian tea <br>
+								industry</h4>
+						</div>
+					</div>
+				</div>
+				<div class="col-md-4 col-sm-4 col-xs-12" style="display:none;">
+					<div class="work-col">
+						<div class="img img-hover">
+							<img src="https://trustea.org/home/images/work-2.jpg">
+						</div>
+						<div class="text">
+							<h4>Establishing continuous <br>
+								improvement in tea <br>
+								industry</h4>
+						</div>
+					</div>
+				</div>
+				<div class="col-md-4 col-sm-4 col-xs-12" style="display:none;">
+					<div class="work-col">
+						<div class="img img-hover">
+							<img src="https://trustea.org/home/images/work-3.jpg">
+						</div>
+						<div class="text">
+							<h4>Improving livelihood of <br>
+								smallholders and estate <br>
+								workers</h4>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<section class="hestory">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-12">
+					<div class="title moveUp">
+						<h2>Our History</h2>
+					</div>
+				</div>
+			</div>
+			<div class="row">
+				<div class="col-md-12">
+					<link rel="stylesheet" href="https://trustea.org/css/story-slider-style.css" />
+					<script src="js/jquery.timelinr-0.9.7.js"></script>
+					<script>
+						$(function() {
+							$().timelinr({
+								autoPlay: 'true',
+								autoPlayDirection: 'forward',
+								cener: 'true',
+							})
+						});
+					</script>
+
+					<div id="timeline">
+						<ul id="dates">
+																																																																						<li>
+								<a href="#2013">
+									<img src="https://trustea.org/media/banner/inline/1671026848.png">
+									<span>2013</span>
+								</a>
+							</li>
+																												<li>
+								<a href="#2014">
+									<img src="https://trustea.org/media/banner/inline/1671027861.png">
+									<span>2014</span>
+								</a>
+							</li>
+																												<li>
+								<a href="#2016">
+									<img src="https://trustea.org/media/banner/inline/1671027919.png">
+									<span>2016</span>
+								</a>
+							</li>
+																												<li>
+								<a href="#2017">
+									<img src="https://trustea.org/media/banner/inline/1671027941.png">
+									<span>2017</span>
+								</a>
+							</li>
+																																																								<li>
+								<a href="#2019">
+									<img src="https://trustea.org/media/banner/inline/1671109713.png">
+									<span>2019</span>
+								</a>
+							</li>
+																												<li>
+								<a href="#2020">
+									<img src="https://trustea.org/media/banner/inline/1671109945.png">
+									<span>2020</span>
+								</a>
+							</li>
+																												<li>
+								<a href="#2021">
+									<img src="https://trustea.org/media/banner/inline/1671110230.png">
+									<span>2021</span>
+								</a>
+							</li>
+																																																																																																		<li>
+								<a href="#2022">
+									<img src="https://trustea.org/media/banner/inline/1688449602.png">
+									<span>2022</span>
+								</a>
+							</li>
+																												<li>
+								<a href="#2023">
+									<img src="https://trustea.org/media/banner/inline/1790847373.png">
+									<span>2023</span>
+								</a>
+							</li>
+																												<li>
+								<a href="#2024">
+									<img src="https://trustea.org/media/banner/inline/1790847361.png">
+									<span>2024</span>
+								</a>
+							</li>
+																												<li>
+								<a href="#2025">
+									<img src="https://trustea.org/media/banner/inline/1790847348.png">
+									<span>2025</span>
+								</a>
+							</li>
+																					
+						</ul>
+						<ul id="issues">
+																																																																						<li id="2013">
+								<div class="text">
+									<h1>2013</h1>
+									<p>trustea programme launched in July &ndash; concurrent to this launch,trustea Secretariat established</p>
+
+<p>IDH, Hindustan Unilever Limited (HUL) &amp; Tata Consumer Products Limited (TCPL) were the program founding funders</p>
+
+<p>First entity verified in November as a pilot project.</p>
+
+<p>&nbsp;</p>
+								</div>
+							</li>
+																												<li id="2014">
+								<div class="text">
+									<h1>2014</h1>
+									<p>Detailed implementation guides, audit protocols and farm diaries developed</p>
+								</div>
+							</li>
+																												<li id="2016">
+								<div class="text">
+									<h1>2016</h1>
+									<p>Verification milestone of first 100 million KGs crossed</p>
+								</div>
+							</li>
+																												<li id="2017">
+								<div class="text">
+									<h1>2017</h1>
+									<p>Wagh Bakri Group (GTPPL) came on board as a program funder&nbsp;</p>
+
+<p>20,000 STGs engaged within two years of formal implementation&nbsp;</p>
+
+<p>System assurance audit process commenced to ensure standardization and improved compliance of&nbsp;audit assessments</p>
+
+<p><!-- <p>Wagh Bakri Group (GTPPL) came on board as a program funder 20,000 STGs engaged within two years of formal implementation</p>
+
+<p>System assurance audit process commenced in 2017 to ensure standardization and improved compliance of audit assessments</p> --></p>
+								</div>
+							</li>
+																																																								<li id="2019">
+								<div class="text">
+									<h1>2019</h1>
+									<p>trustea Sustainable Tea Foundation incorporated in May</p>
+
+<p>Multi stakeholder trustea Sustainable Tea Council formed in September</p>
+
+<p>tracetea app for traceability piloted in November</p>
+
+<p>48% of Indian tea is trustea verified in December 2019</p>
+								</div>
+							</li>
+																												<li id="2020">
+								<div class="text">
+									<h1>2020</h1>
+									<p>trustea Impact Report was developed and published</p>
+<p>696 million KGs tea verified (approx. 56% of India’s production)</p>
+<p>ISO 9001:2015 certified</p>
+								</div>
+							</li>
+																												<li id="2021">
+								<div class="text">
+									<h1>2021</h1>
+									<p>trustea becomes the only domestic Agri-commodity sustainability standard to become a ISEAL Community Member</p>
+<p>trustea verified 101 million KGS (approx. 60% of India’s production) in the year 2021</p>
+<p>Launched web based trustea Code Management System (TCMS)</p>
+								</div>
+							</li>
+																																																																																																		<li id="2022">
+								<div class="text">
+									<h1>2022</h1>
+									<p>tracetea app successfully piloted with 31 companies actively using it</p>
+
+<p>20,000 small tea growers using our tracetea Farm Diaries to record daily transactions</p>
+
+<p>868 million kgs of tea verified</p>
+								</div>
+							</li>
+																												<li id="2023">
+								<div class="text">
+									<h1>2023</h1>
+									<p>trustea completes 10 years. 70% (954 Mn kgs) of the tea produced in India was trustea verified. trustea Code accorded the Code Compliant status by ISEAL. trustea Code Ver 3.0 launched. Seal-on-pack launched along with consumer promotion campaign.</p>
+								</div>
+							</li>
+																												<li id="2024">
+								<div class="text">
+									<h1>2024</h1>
+									<p>77% (979 Mn kgs) of tea produced in India was trustea verified. Tea plus+ app for small holder farmers was launched. TEC the first carbon emission calculator app for Indian Tea Industry was launched.</p>
+								</div>
+							</li>
+																												<li id="2025">
+								<div class="text">
+									<h1>2025</h1>
+									<p>74 % (1011 Mn kgs) of tea produced in India was trustea verified Advanced Ver of TEC app was launched trustea Code updated to Ver 3.1.0</p>
+								</div>
+							</li>
+																					
+						</ul>
+						<div id="grad_left"></div>
+						<div id="grad_right"></div>
+						<a href="#" id="next">+</a>
+						<a href="#" id="prev">-</a>
+					</div>
+					<!-- <style type="text/css">
+						#issues li .text {}
+						#grad_left {
+							background: linear-gradient(to right, rgba(255,255,255,1) 0%, rgba(255,255,255,0) 100%) !important;
+							width: 120px !important;
+							z-index: 20;
+							pointer-events: none;
+						}
+						#grad_right {
+							background: linear-gradient(to left, rgba(255,255,255,1) 0%, rgba(255,255,255,0) 100%) !important;
+							width: 120px !important;
+							z-index: 20;
+							pointer-events: none;
+						}
+					</style> -->
+				</div>
+			</div>
+			<div class="row" style="display: none;">
+				<div class="col-md-12">
+					<div class="owl-carousel testemonial owl-theme moveUp">
+						<div class="item moveUp in-view">
+							<img style="width: 100%;" src="https://trustea.org/home/images/2013.png">
+							<div class="text">
+								<h4 style="display:none;">Open Farm</h4>
+								<h5>2013</h5>
+								<p> <i>trustea</i> programme launched in July – concurrent to this launch, <i>trustea</i> Secretariat established</p>
+								<p>First entity verified in November as a pilot project</p>
+							</div>
+						</div>
+						<div class="item moveUp in-view">
+							<img style="width: 100%;" src="https://trustea.org/home/images/2014.png">
+							<div class="text">
+								<h4 style="display:none;">Open Farm</h4>
+								<h5>2014</h5>
+								<p>Detailed implementation guides, audit protocols and farm diaries developed</p>
+							</div>
+						</div>
+						<div class="item moveUp in-view">
+							<img style="width: 100%;" src="https://trustea.org/home/images/2015.png">
+							<div class="text">
+								<h4 style="display:none;">Open Farm</h4>
+								<h5>2016</h5>
+								<p>Verification milestone of first 100 million KGs crossed</p>
+							</div>
+						</div>
+						<div class="item moveUp in-view">
+							<img style="width: 100%;" src="https://trustea.org/home/images/history.png">
+							<div class="text">
+								<h4 style="display:none;">Open Farm</h4>
+								<h5>2017</h5>
+								<p>20,000 STGs engaged within two years of formal implementation</p>
+								<p>System assurance audit process commenced in 2017 to ensure standardization and improved compliance of audit assessments</p>
+							</div>
+						</div>
+						<div class="item moveUp in-view">
+							<img style="width: 100%;" src="https://trustea.org/home/images/history.png">
+							<div class="text">
+								<h4 style="display:none;">Open Farm</h4>
+								<h5>2019</h5>
+								<p><i>trustea</i> Sustainable Tea Foundation incorporated in May</p>
+								<p>Multi stakeholder <i>trustea</i> Sustainable Tea Council formed in September</p>
+								<p>tracetea app for traceability piloted in November</p>
+								<p>48% of Indian tea is <i>trustea</i> verified in December 2019</p>
+							</div>
+						</div>
+						<div class="item moveUp in-view">
+							<img style="width: 100%;" src="https://trustea.org/home/images/history.png">
+							<div class="text">
+								<h4 style="display:none;">Open Farm</h4>
+								<h5>2020</h5>
+								<p><i>trustea</i> Impact Report was developed and published</p>
+								<p>696 million KGs tea verified (approx. 56% of India’s production)</p>
+								<p>ISO 9001:2015 certified</p>
+							</div>
+						</div>
+						<div class="item moveUp in-view">
+							<img style="width: 100%;" src="https://trustea.org/home/images/history.png">
+							<div class="text">
+								<h4 style="display:none;">Open Farm</h4>
+								<h5>2021</h5>
+								<p><i>trustea</i> becomes the only domestic Agri-commodity sustainability standard to become a ISEAL Community Member</p>
+								<p><i>trustea</i> verified 101 million KGS (approx. 60% of India’s production) in the year 2021</p>
+								<p>Launched web based <i>trustea</i> Code Management System (TCMS)</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<section class="resources">
+		<div class="container moveUp">
+			<div class="row">
+				<div class="col-md-12">
+					<div class="title">
+						<h2>Resources</h2>
+					</div>
+				</div>
+			</div>
+			<div class="row">
+				<div class="col-md-12">
+					<div class="tabs">
+						<div class="top-tabs">
+							<ul class="nav nav-tabs course-block" role="tablist">
+								<li role="presentation" class="active">
+									<a href="#publication" aria-controls="publication" role="tab" data-toggle="tab">Publication</a>
+								</li>
+								<li role="presentation">
+									<a href="#pressrelease" aria-controls="pressrelease" role="tab" data-toggle="tab">Press Release</a>
+								</li>
+								<li role="presentation">
+									<a href="#successstories" aria-controls="successstories" role="tab" data-toggle="tab">Success stories</a>
+								</li>
+							</ul>
+						</div>
+						<div class="tab-content">
+							<div role="tabpanel" class="tab-pane active" id="publication">
+								<div class="owl-carousel resourcess owl-theme">
+
+																											<div class="item moveUp in-view">
+										<div class="item-in">
+											<div class="img">
+												<a href="https://trustea.org/media/publication/download/16714387421.pdf" target="_blank">
+													<img src="https://trustea.org/media/publication/inline/1746608641.jpg">
+												</a>
+											</div>
+										</div>
+									</div>
+																		<div class="item moveUp in-view">
+										<div class="item-in">
+											<div class="img">
+												<a href="https://trustea.org/media/publication/download/16714388801.pdf" target="_blank">
+													<img src="https://trustea.org/media/publication/inline/1746608513.jpg">
+												</a>
+											</div>
+										</div>
+									</div>
+																		<div class="item moveUp in-view">
+										<div class="item-in">
+											<div class="img">
+												<a href="https://trustea.org/media/publication/download/16714389351.pdf" target="_blank">
+													<img src="https://trustea.org/media/publication/inline/1746607864.jpg">
+												</a>
+											</div>
+										</div>
+									</div>
+																		<div class="item moveUp in-view">
+										<div class="item-in">
+											<div class="img">
+												<a href="https://trustea.org/media/publication/download/16714390321.pdf" target="_blank">
+													<img src="https://trustea.org/media/publication/inline/1746608571.jpg">
+												</a>
+											</div>
+										</div>
+									</div>
+																		<div class="item moveUp in-view">
+										<div class="item-in">
+											<div class="img">
+												<a href="https://trustea.org/media/publication/download/16714392161.pdf" target="_blank">
+													<img src="https://trustea.org/media/publication/inline/1746608595.jpg">
+												</a>
+											</div>
+										</div>
+									</div>
+																		<div class="item moveUp in-view">
+										<div class="item-in">
+											<div class="img">
+												<a href="" target="_blank">
+													<img src="https://trustea.org/media/publication/inline/1746608184.jpg">
+												</a>
+											</div>
+										</div>
+									</div>
+																		<div class="item moveUp in-view">
+										<div class="item-in">
+											<div class="img">
+												<a href="https://trustea.org/media/publication/download/16714395201.pdf" target="_blank">
+													<img src="https://trustea.org/media/publication/inline/1746608123.jpg">
+												</a>
+											</div>
+										</div>
+									</div>
+																		<div class="item moveUp in-view">
+										<div class="item-in">
+											<div class="img">
+												<a href="https://trustea.org/media/publication/download/16714396741.pdf" target="_blank">
+													<img src="https://trustea.org/media/publication/inline/1746608078.jpg">
+												</a>
+											</div>
+										</div>
+									</div>
+																		<div class="item moveUp in-view">
+										<div class="item-in">
+											<div class="img">
+												<a href="https://trustea.org/media/publication/download/16714398751.pdf" target="_blank">
+													<img src="https://trustea.org/media/publication/inline/1746608154.jpg">
+												</a>
+											</div>
+										</div>
+									</div>
+																		<div class="item moveUp in-view">
+										<div class="item-in">
+											<div class="img">
+												<a href="https://trustea.org/media/publication/download/16714399481.pdf" target="_blank">
+													<img src="https://trustea.org/media/publication/inline/1671439948.jpg">
+												</a>
+											</div>
+										</div>
+									</div>
+																											<!--<div class="item moveUp in-view">
+										<div class="item-in">
+											<div class="img">
+												<a href="images/An-Introduction-to-Indian-Tea.pdf" target="_blank">
+													<img src="https://trustea.org/home/images/resource-2.png">
+												</a>
+											</div>
+										</div>
+									</div>
+									<div class="item moveUp in-view">
+										<div class="item-in">
+											<div class="img">
+												<a href="images/trustea-Newsletter-Volume-11" target="_blank">
+													<img src="https://trustea.org/home/images/resource-3.jpg">
+												</a>
+											</div>
+										</div>
+									</div>
+									<div class="item moveUp in-view">
+										<div class="item-in">
+											<div class="img">
+												<a href="" target="_blank">
+													<img src="https://trustea.org/home/images/resource-4.jpg">
+												</a>
+											</div>
+										</div>
+									</div>
+									<div class="item moveUp in-view">
+										<div class="item-in">
+											<div class="img">
+												<a href="images/trustea-Theory-of-Change-V2-13-Aug-2021.pdf" target="_blank">
+													<img src="https://trustea.org/home/images/resource-5.jpg">
+												</a>
+											</div>
+										</div>
+									</div>
+									<div class="item moveUp in-view">
+										<div class="item-in">
+											<div class="img">
+												<a href="" target="_blank">
+													<img src="https://trustea.org/home/images/resource-6.jpg">
+												</a>
+											</div>
+										</div>
+									</div>
+									<div class="item moveUp in-view">
+										<div class="item-in">
+											<div class="img">
+												<a href="images/Newsletter-Jan-Mar-21.pdf" target="_blank">
+													<img src="https://trustea.org/home/images/resource-7.jpg">
+												</a>
+											</div>
+										</div>
+									</div>
+									<div class="item moveUp in-view">
+										<div class="item-in">
+											<div class="img">
+												<a href="images/trustea-Yearbook-2020-1.pdf" target="_blank">
+													<img src="https://trustea.org/home/images/resource-8.jpg">
+												</a>
+											</div>
+										</div>
+									</div>
+									<div class="item moveUp in-view">
+										<div class="item-in">
+											<div class="img">
+												<a href="images/Newsletter-Oct-Dec-2020.pdf" target="_blank">
+													<img src="https://trustea.org/home/images/resource-9.jpg">
+												</a>
+											</div>
+										</div>
+									</div>
+									<div class="item moveUp in-view">
+										<div class="item-in">
+											<div class="img">
+												<a href="images/Newsletter-Jul-Sep-2020-1.pdf" target="_blank">
+													<img src="https://trustea.org/home/images/resource-10.jpg">
+												</a>
+											</div>
+										</div>
+									</div>-->
+								</div>
+								<div class="slider-counter"></div>
+							</div>
+							<div role="tabpanel" class="tab-pane" id="pressrelease">
+								<div class="owl-carousel resourcess owl-theme">
+
+																											<div class="item moveUp in-view">
+										<div class="item-in">
+											<div class="img">
+												<a href="" target="_blank">
+													<img src="https://trustea.org/media/press/inline/1671174167.jpg">
+												</a>
+											</div>
+										</div>
+									</div>
+																		<div class="item moveUp in-view">
+										<div class="item-in">
+											<div class="img">
+												<a href="" target="_blank">
+													<img src="https://trustea.org/media/press/inline/1671174402.jpg">
+												</a>
+											</div>
+										</div>
+									</div>
+																		<div class="item moveUp in-view">
+										<div class="item-in">
+											<div class="img">
+												<a href="" target="_blank">
+													<img src="https://trustea.org/media/press/inline/1671174571.jpg">
+												</a>
+											</div>
+										</div>
+									</div>
+																		<div class="item moveUp in-view">
+										<div class="item-in">
+											<div class="img">
+												<a href="" target="_blank">
+													<img src="https://trustea.org/media/press/inline/1671174725.jpg">
+												</a>
+											</div>
+										</div>
+									</div>
+																		<div class="item moveUp in-view">
+										<div class="item-in">
+											<div class="img">
+												<a href="" target="_blank">
+													<img src="https://trustea.org/media/press/inline/1671175066.jpg">
+												</a>
+											</div>
+										</div>
+									</div>
+																		<div class="item moveUp in-view">
+										<div class="item-in">
+											<div class="img">
+												<a href="" target="_blank">
+													<img src="https://trustea.org/media/press/inline/1671175193.jpg">
+												</a>
+											</div>
+										</div>
+									</div>
+																		<div class="item moveUp in-view">
+										<div class="item-in">
+											<div class="img">
+												<a href="" target="_blank">
+													<img src="https://trustea.org/media/press/inline/1671175283.jpg">
+												</a>
+											</div>
+										</div>
+									</div>
+																		<div class="item moveUp in-view">
+										<div class="item-in">
+											<div class="img">
+												<a href="" target="_blank">
+													<img src="https://trustea.org/media/press/inline/1671175403.jpg">
+												</a>
+											</div>
+										</div>
+									</div>
+																		<div class="item moveUp in-view">
+										<div class="item-in">
+											<div class="img">
+												<a href="" target="_blank">
+													<img src="https://trustea.org/media/press/inline/1671175621.jpg">
+												</a>
+											</div>
+										</div>
+									</div>
+																		<div class="item moveUp in-view">
+										<div class="item-in">
+											<div class="img">
+												<a href="" target="_blank">
+													<img src="https://trustea.org/media/press/inline/1671175844.jpg">
+												</a>
+											</div>
+										</div>
+									</div>
+																											<!--<div class="item moveUp in-view">
+										<div class="item-in">
+											<div class="img">
+												<a href="" target="_blank">
+													<img src="https://trustea.org/home/images/pressrelese2.jpg">
+												</a>
+											</div>
+										</div>
+									</div>-->
+								</div>
+								<div class="slider-counter"></div>
+							</div>
+							<div role="tabpanel" class="tab-pane" id="successstories">
+								<div class="owl-carousel resourcess owl-theme">
+																											<div class="item moveUp in-view">
+										<div class="item-in">
+											<div class="img">
+												<a href="#" target="_blank">
+													<img src="https://trustea.org/media/event/inline/1671168557.jpg">
+												</a>
+											</div>
+										</div>
+									</div>
+																		<div class="item moveUp in-view">
+										<div class="item-in">
+											<div class="img">
+												<a href="#" target="_blank">
+													<img src="https://trustea.org/media/event/inline/1671171379.jpg">
+												</a>
+											</div>
+										</div>
+									</div>
+																		<div class="item moveUp in-view">
+										<div class="item-in">
+											<div class="img">
+												<a href="#" target="_blank">
+													<img src="https://trustea.org/media/event/inline/1671171479.png">
+												</a>
+											</div>
+										</div>
+									</div>
+																		<div class="item moveUp in-view">
+										<div class="item-in">
+											<div class="img">
+												<a href="" target="_blank">
+													<img src="https://trustea.org/media/event/inline/1671171636.png">
+												</a>
+											</div>
+										</div>
+									</div>
+																		<div class="item moveUp in-view">
+										<div class="item-in">
+											<div class="img">
+												<a href="" target="_blank">
+													<img src="https://trustea.org/media/event/inline/1671171824.png">
+												</a>
+											</div>
+										</div>
+									</div>
+																		<div class="item moveUp in-view">
+										<div class="item-in">
+											<div class="img">
+												<a href="https://www.youtube.com/watch?v=Th-YTYxI97I&amp;feature=youtu.be" target="_blank">
+													<img src="https://trustea.org/media/event/inline/1671171930.png">
+												</a>
+											</div>
+										</div>
+									</div>
+																		<div class="item moveUp in-view">
+										<div class="item-in">
+											<div class="img">
+												<a href="https://www.youtube.com/watch?v=EuFniibesQw&amp;feature=youtu.be" target="_blank">
+													<img src="https://trustea.org/media/event/inline/1671172020.png">
+												</a>
+											</div>
+										</div>
+									</div>
+																		<div class="item moveUp in-view">
+										<div class="item-in">
+											<div class="img">
+												<a href="https://www.youtube.com/watch?v=cPSEuBaDnpQ&amp;feature=youtu.be" target="_blank">
+													<img src="https://trustea.org/media/event/inline/1671172320.png">
+												</a>
+											</div>
+										</div>
+									</div>
+																		<div class="item moveUp in-view">
+										<div class="item-in">
+											<div class="img">
+												<a href="https://www.youtube.com/watch?v=HMwubQMLrgc&amp;feature=youtu.be" target="_blank">
+													<img src="https://trustea.org/media/event/inline/1671172396.png">
+												</a>
+											</div>
+										</div>
+									</div>
+																		<div class="item moveUp in-view">
+										<div class="item-in">
+											<div class="img">
+												<a href="https://www.youtube.com/watch?v=_R00LFjvi_4&amp;feature=youtu.be" target="_blank">
+													<img src="https://trustea.org/media/event/inline/1671172460.png">
+												</a>
+											</div>
+										</div>
+									</div>
+																										</div>
+								<div class="slider-counter"></div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+
+
+
+	<script type="text/javascript">
+		$('.resourcess').on('initialized.owl.carousel changed.owl.carousel', function(e) {
+			if (!e.namespace) {
+				return;
+			}
+			var carousel = e.relatedTarget;
+			$('.slider-counter').text(carousel.relative(carousel.current()) + 1 + '/' + carousel.items().length);
+		}).owlCarousel({
+			center: true,
+			loop: true,
+			margin: 20,
+			autoplay: false,
+			nav: true,
+			responsive: {
+				0: {
+					items: 1
+				},
+				600: {
+					items: 2
+				},
+				1000: {
+					items: 3
+				}
+			}
+		});
+	</script>
+
+	<style type="text/css">
+		.slider-counter {
+			position: absolute;
+			right: 42px;
+			margin-top: 22px;
+			font-size: 20px;
+			color: #fff;
+		}
+	</style>
+
+
+
+
+
+
+
+
+	<section class="our-initative">
+		<div class="container moveUp">
+			<div class="row">
+				<div class="col-md-12">
+					<div class="title">
+						<h2>IT Initiative</h2>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<section class="slider-i moveUp">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-12">
+					<div class="owl-carousel staractures owl-theme">
+																																																																																																												<div class="item moveUp in-view">
+							<div class="item-in">
+								<div class="img">
+									<img src="https://trustea.org/media/banner/inline/1671107453.jpg">
+								</div>
+								<div class="text">
+									<h4>E-Learning Application</h4>
+									<p>A comprehensive video-based online training program that helps trustea officers, verified entities and auditors to access learning materials on the trustea Code.</p>
+								</div>
+							</div>
+						</div>
+																								<div class="item moveUp in-view">
+							<div class="item-in">
+								<div class="img">
+									<img src="https://trustea.org/media/banner/inline/1671107522.jpg">
+								</div>
+								<div class="text">
+									<h4>Traceability</h4>
+									<p>The &lsquo;Tracetea App&rsquo; - the &ldquo;farm to gate&rdquo; proprietary digital traceability solution</p>
+								</div>
+							</div>
+						</div>
+																																																												<div class="item moveUp in-view">
+							<div class="item-in">
+								<div class="img">
+									<img src="https://trustea.org/media/banner/inline/1671167832.jpg">
+								</div>
+								<div class="text">
+									<h4>Vendor Management</h4>
+									<p>Web base application for Vendor management system with invoice processing and approval / payment system</p>
+								</div>
+							</div>
+						</div>
+																								<div class="item moveUp in-view">
+							<div class="item-in">
+								<div class="img">
+									<img src="https://trustea.org/media/banner/inline/1671167912.jpg">
+								</div>
+								<div class="text">
+									<h4>Code Management</h4>
+									<p>TCMS is Customised operation management system. It conducts good practices of regular functionalities and runs on the basis of standard operation procedure of trustea certification cycle and continued process development.</p>
+								</div>
+							</div>
+						</div>
+																																																																																																											</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<link rel="stylesheet" href="https://trustea.org/home/css/linkedin-feed.css">
+<section class="linkedin-feed" id="linkedin-feed">
+	<div class="container">
+		<div class="li-head moveUp">
+			<div class="title">
+				<h2>Latest from LinkedIn</h2>
+			</div>
+			<p>Updates, stories and videos from the trustea community.</p>
+			
+		</div>
+
+		<div class="li-slider moveUp">
+			<div class="owl-carousel li-carousel owl-theme">
+				
+
+<article class="li-card ">
+
+    
+    <div class="li-media">
+
+        
+            <img
+                src="https://media.licdn.com/dms/image/v2/D5622AQFjsd4O14BYnw/feedshare-image-high-res/B56aItPSzSG4AQ-/0/1796055314010?e=1798070400&amp;v=beta&amp;t=q0Chsh-kEKqxwuuI5j-BFreexDWpI27rR3LuC_SCYX4"
+                alt="LinkedIn Image"
+                loading="lazy"
+            >
+
+        
+    </div>
+
+    <div class="li-shade" aria-hidden="true"></div>
+
+    
+    <div class="li-top">
+
+        <span class="li-badge">
+            <i class="fa fa-linkedin" aria-hidden="true"></i>
+        </span>
+
+        <span class="li-date">
+            Nov 30, 2026
+        </span>
+
+                    <span class="li-type">
+                <i class="fa fa-image"></i> Image
+            </span>
+        
+    </div>
+
+    
+    <div class="li-content">
+
+        <p>
+            Sustainability in Indian tea begins at the grassroots—with the Small Tea Growers \(STGs\) who form the backbone of the supply chain.
+
+Through our rigorous field training sessions across tea-growing regions, trustea is equipping STGs with practical, a...
+        </p>
+
+        
+        <div class="d-flex">
+      
+
+        <a
+            href="https://www.linkedin.com/feed/update/urn:li:share:7533201991964073984"
+            class="li-more"
+            target="_blank"
+            rel="noopener"
+        >
+            View on LinkedIn
+            <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+        </a>
+          </div>
+    </div>
+
+</article>
+
+
+
+<article class="li-card li-card--video">
+
+    
+    <div class="li-media">
+
+        
+            <img
+                src="https://media.licdn.com/dms/image/v2/D5605AQHeAu14uF1KVA/videocover-high/B56aIsqnbiHsBU-/0/1796045700932?e=1796886000&amp;v=beta&amp;t=CdMfEW9kjBoSjXf-UJHm5qgdSqpQHF4hJhsDK9umA8o"
+                alt="LinkedIn Video"
+                loading="lazy"
+            >
+
+            <button
+                type="button"
+                class="li-play"
+                data-video="https://dms.licdn.com/playlist/vid/v2/D5605AQHeAu14uF1KVA/mp4-720p-30fp-crf28/B56aIsqnbiHsCQ-/0/1796045704941?e=1796886000&amp;v=beta&amp;t=efsymJM-oo-I5SvMyuZWl9tTx1bYXDBVPFIlSBOueC8"
+                data-title="LinkedIn Video"
+                aria-label="Play Video"
+            >
+                <i class="fa fa-play" aria-hidden="true"></i>
+            </button>
+
+        
+    </div>
+
+    <div class="li-shade" aria-hidden="true"></div>
+
+    
+    <div class="li-top">
+
+        <span class="li-badge">
+            <i class="fa fa-linkedin" aria-hidden="true"></i>
+        </span>
+
+        <span class="li-date">
+            Nov 30, 2026
+        </span>
+
+                    <span class="li-type">
+                <i class="fa fa-video-camera"></i> Video
+            </span>
+        
+    </div>
+
+    
+    <div class="li-content">
+
+        <p>
+            Smarter pest management often starts with a simple, scalable innovation. 🌱 
+
+Meet our regen implementation champion @[Dipanjal Paul](urn:li:person:a07QUb52tZ) from Assam. 
+
+For Small Tea Growers \(STGs\), managing leaf-chewing pests presents a persi...
+        </p>
+
+        
+        <div class="d-flex">
+      
+
+        <a
+            href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7533161660719603712"
+            class="li-more"
+            target="_blank"
+            rel="noopener"
+        >
+            View on LinkedIn
+            <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+        </a>
+          </div>
+    </div>
+
+</article>
+
+
+
+<article class="li-card li-card--video">
+
+    
+    <div class="li-media">
+
+        
+            <img
+                src="https://media.licdn.com/dms/image/v2/D5605AQHv8f6Q6_aUnA/videocover-high/B56aIsKIB5IABM-/0/1796037182765?e=1796886000&amp;v=beta&amp;t=xth7zQTb8Yx9n_xyZnhMtz61jsj5PHCpMkCPoASlb9A"
+                alt="LinkedIn Video"
+                loading="lazy"
+            >
+
+            <button
+                type="button"
+                class="li-play"
+                data-video="https://dms.licdn.com/playlist/vid/v2/D5605AQHv8f6Q6_aUnA/mp4-720p-30fp-crf28/B56aIsKIB5IAB8-/0/1796037182903?e=1796886000&amp;v=beta&amp;t=A_0L2LjfMAFB78B3U__pIOfs7LtD9KcD80KBxdaD_Ho"
+                data-title="LinkedIn Video"
+                aria-label="Play Video"
+            >
+                <i class="fa fa-play" aria-hidden="true"></i>
+            </button>
+
+        
+    </div>
+
+    <div class="li-shade" aria-hidden="true"></div>
+
+    
+    <div class="li-top">
+
+        <span class="li-badge">
+            <i class="fa fa-linkedin" aria-hidden="true"></i>
+        </span>
+
+        <span class="li-date">
+            Nov 30, 2026
+        </span>
+
+                    <span class="li-type">
+                <i class="fa fa-video-camera"></i> Video
+            </span>
+        
+    </div>
+
+    
+    <div class="li-content">
+
+        <p>
+            Regenerative agriculture doesn’t just happen because a small tea grower attends a single training workshop. 🌿 
+
+True, lasting change happens when knowledge is translated into daily action on the ground. 🚜⚡ 
+
+Through Hindustan Unilever’s TeaNext Pr...
+        </p>
+
+        
+        <div class="d-flex">
+      
+
+        <a
+            href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7533125930123452416"
+            class="li-more"
+            target="_blank"
+            rel="noopener"
+        >
+            View on LinkedIn
+            <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+        </a>
+          </div>
+    </div>
+
+</article>
+
+
+
+<article class="li-card li-card--video">
+
+    
+    <div class="li-media">
+
+        
+            <img
+                src="https://media.licdn.com/dms/image/v2/D4D05AQFKdcyVda_FQA/videocover-high/B4DaIiVMImKIBM-/0/1795872312892?e=1796886000&amp;v=beta&amp;t=nROqF2BoQeaLQf2L48rW3_Ebzw9j26ZoZ1WycmT6rJw"
+                alt="LinkedIn Video"
+                loading="lazy"
+            >
+
+            <button
+                type="button"
+                class="li-play"
+                data-video="https://dms.licdn.com/playlist/vid/v2/D4D05AQFKdcyVda_FQA/mp4-720p-30fp-crf28/B4DaIiVMImKIB8-/0/1795872317533?e=1796886000&amp;v=beta&amp;t=1TkcyA_BtxmShE6vDm1hLPlijwYjlN98ygvs2xmEuoQ"
+                data-title="LinkedIn Video"
+                aria-label="Play Video"
+            >
+                <i class="fa fa-play" aria-hidden="true"></i>
+            </button>
+
+        
+    </div>
+
+    <div class="li-shade" aria-hidden="true"></div>
+
+    
+    <div class="li-top">
+
+        <span class="li-badge">
+            <i class="fa fa-linkedin" aria-hidden="true"></i>
+        </span>
+
+        <span class="li-date">
+            Nov 28, 2026
+        </span>
+
+                    <span class="li-type">
+                <i class="fa fa-video-camera"></i> Video
+            </span>
+        
+    </div>
+
+    
+    <div class="li-content">
+
+        <p>
+            What does regenerative agriculture look like at estate scale?
+
+Hear directly from Mr. @[Asheesh Tiwari](urn:li:person:2HkAnhXtSI), General Manager at Bateli Tea Estate \(MLD Group Private Limited\), on implementing trustea&#039;s Tea Regenerative Agricult...
+        </p>
+
+        
+        <div class="d-flex">
+      
+
+        <a
+            href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7532434360663351296"
+            class="li-more"
+            target="_blank"
+            rel="noopener"
+        >
+            View on LinkedIn
+            <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+        </a>
+          </div>
+    </div>
+
+</article>
+
+
+
+<article class="li-card li-card--video">
+
+    
+    <div class="li-media">
+
+        
+            <img
+                src="https://media.licdn.com/dms/image/v2/D5605AQE04oi-CE13Ng/videocover-high/B56aIhDov2KoBU-/0/1795851083061?e=1796886000&amp;v=beta&amp;t=kry7tn2ISAN2k6Hj3F43EJW-PO_IzYYsaHuc3wvc_D4"
+                alt="LinkedIn Video"
+                loading="lazy"
+            >
+
+            <button
+                type="button"
+                class="li-play"
+                data-video="https://dms.licdn.com/playlist/vid/v2/D5605AQE04oi-CE13Ng/mp4-720p-30fp-crf28/B56aIhDov2KoCQ-/0/1795850955708?e=1796886000&amp;v=beta&amp;t=c_WNEakjfRfAa3FvhBfcmLNVcVrchYpdAoCLyRItggg"
+                data-title="LinkedIn Video"
+                aria-label="Play Video"
+            >
+                <i class="fa fa-play" aria-hidden="true"></i>
+            </button>
+
+        
+    </div>
+
+    <div class="li-shade" aria-hidden="true"></div>
+
+    
+    <div class="li-top">
+
+        <span class="li-badge">
+            <i class="fa fa-linkedin" aria-hidden="true"></i>
+        </span>
+
+        <span class="li-date">
+            Nov 28, 2026
+        </span>
+
+                    <span class="li-type">
+                <i class="fa fa-video-camera"></i> Video
+            </span>
+        
+    </div>
+
+    
+    <div class="li-content">
+
+        <p>
+            At trustea Sustainable Tea Foundation, our mission comes alive on the ground—where long-term vision meets everyday practice alongside tea growers and smallholders. 🌱🍃
+
+We are deeply grateful to our key partner, Hindustan Unilever Limited, for its s...
+        </p>
+
+        
+        <div class="d-flex">
+      
+
+        <a
+            href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7532344641157824512"
+            class="li-more"
+            target="_blank"
+            rel="noopener"
+        >
+            View on LinkedIn
+            <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+        </a>
+          </div>
+    </div>
+
+</article>
+
+
+
+<article class="li-card li-card--video">
+
+    
+    <div class="li-media">
+
+        
+            <img
+                src="https://media.licdn.com/dms/image/v2/D5605AQEKVNciwniJHw/videocover-high/B56aId6OW3JQBU-/0/1795799683281?e=1796886000&amp;v=beta&amp;t=XjK_ESJ9qewYnl5X3gG3YtbBAiLMEVg8JGmhh1Dvfgw"
+                alt="LinkedIn Video"
+                loading="lazy"
+            >
+
+            <button
+                type="button"
+                class="li-play"
+                data-video="https://dms.licdn.com/playlist/vid/v2/D5605AQEKVNciwniJHw/mp4-720p-30fp-crf28/B56aId6OW3JQCQ-/0/1795798138001?e=1796886000&amp;v=beta&amp;t=HMsfaqH8Jpd9dDz-R6979G_8eyNmlYZSLQD0k4Jrv58"
+                data-title="LinkedIn Video"
+                aria-label="Play Video"
+            >
+                <i class="fa fa-play" aria-hidden="true"></i>
+            </button>
+
+        
+    </div>
+
+    <div class="li-shade" aria-hidden="true"></div>
+
+    
+    <div class="li-top">
+
+        <span class="li-badge">
+            <i class="fa fa-linkedin" aria-hidden="true"></i>
+        </span>
+
+        <span class="li-date">
+            Nov 27, 2026
+        </span>
+
+                    <span class="li-type">
+                <i class="fa fa-video-camera"></i> Video
+            </span>
+        
+    </div>
+
+    
+    <div class="li-content">
+
+        <p>
+            🌱 Healthy soil is the foundation of sustainable tea cultivation.
+
+Meet our regen implementation champion @[Ritu Raj Choudhury](urn:li:person:N6PFOqIqsC) from Assam. 
+
+When we prioritize soil health in Camellia sinensis \(tea\) plantations, we trigge...
+        </p>
+
+        
+        <div class="d-flex">
+      
+
+        <a
+            href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7532123290086187008"
+            class="li-more"
+            target="_blank"
+            rel="noopener"
+        >
+            View on LinkedIn
+            <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+        </a>
+          </div>
+    </div>
+
+</article>
+
+
+
+<article class="li-card ">
+
+    
+    <div class="li-media">
+
+        
+            <div class="li-text-post">
+                <i class="fa fa-file-text-o"></i>
+                <span>Text Post</span>
+            </div>
+
+        
+    </div>
+
+    <div class="li-shade" aria-hidden="true"></div>
+
+    
+    <div class="li-top">
+
+        <span class="li-badge">
+            <i class="fa fa-linkedin" aria-hidden="true"></i>
+        </span>
+
+        <span class="li-date">
+            Nov 26, 2026
+        </span>
+
+                    <span class="li-type">
+                <i class="fa fa-file-text-o"></i> Text
+            </span>
+        
+    </div>
+
+    
+    <div class="li-content">
+
+        <p>
+            The Indian tea industry stands at a crucial intersection of climate resilience, grower livelihoods, and global market demands. 🌱
+
+At recent IDH SUTRA 2026 Summit in New Delhi, our Director,Mr. @[Rajesh Bhuyan](urn:li:person:\_HoYOIf9uN), took the st...
+        </p>
+
+        
+        <div class="d-flex">
+      
+
+        <a
+            href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7531622176354115584"
+            class="li-more"
+            target="_blank"
+            rel="noopener"
+        >
+            View on LinkedIn
+            <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+        </a>
+          </div>
+    </div>
+
+</article>
+
+
+
+<article class="li-card ">
+
+    
+    <div class="li-media">
+
+        
+            <img
+                src="https://media.licdn.com/dms/image/v2/D4D22AQFjm5t3sapyGA/feedshare-image-high-res/B4DaINeOXZKcAU-/0/1795522356956?e=1798070400&amp;v=beta&amp;t=FUKUQbNvkDqjEprxqy_yz8yoizUOW8CLK4kNYzDwE1Y"
+                alt="LinkedIn Image"
+                loading="lazy"
+            >
+
+        
+    </div>
+
+    <div class="li-shade" aria-hidden="true"></div>
+
+    
+    <div class="li-top">
+
+        <span class="li-badge">
+            <i class="fa fa-linkedin" aria-hidden="true"></i>
+        </span>
+
+        <span class="li-date">
+            Nov 24, 2026
+        </span>
+
+                    <span class="li-type">
+                <i class="fa fa-image"></i> Image
+            </span>
+        
+    </div>
+
+    
+    <div class="li-content">
+
+        <p>
+            ☕ Beyond the Leaf: Why the Future of Tea relies on Regenerative Ecosystems 🌿 
+
+A thriving tea estate isn&#039;t just a crop—it’s a dynamic, living ecosystem. 🌍 
+
+Long-term yield and resilience depend directly on fundamental ecosystem health: healthy so...
+        </p>
+
+        
+        <div class="d-flex">
+      
+
+        <a
+            href="https://www.linkedin.com/feed/update/urn:li:share:7530966608647774208"
+            class="li-more"
+            target="_blank"
+            rel="noopener"
+        >
+            View on LinkedIn
+            <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+        </a>
+          </div>
+    </div>
+
+</article>
+
+
+
+<article class="li-card ">
+
+    
+    <div class="li-media">
+
+        
+            <img
+                src="https://media.licdn.com/dms/image/v2/D4D22AQG8F7thApZ6eQ/feedshare-shrink_1280/B4DaIIb3OSHcAI-/0/1795437851772?e=1798070400&amp;v=beta&amp;t=OVXa07sNDVC3MOUjxoBS-hy0cC535eqyQ7-y_LKLnvY"
+                alt="LinkedIn Image"
+                loading="lazy"
+            >
+
+        
+    </div>
+
+    <div class="li-shade" aria-hidden="true"></div>
+
+    
+    <div class="li-top">
+
+        <span class="li-badge">
+            <i class="fa fa-linkedin" aria-hidden="true"></i>
+        </span>
+
+        <span class="li-date">
+            Nov 23, 2026
+        </span>
+
+                    <span class="li-type">
+                <i class="fa fa-image"></i> Image
+            </span>
+        
+    </div>
+
+    
+    <div class="li-content">
+
+        <p>
+            🌱 The Economics of Regenerative Agriculture: From Soil Health to Farm Profitability 🫖📉➡️📈 
+
+Regenerative agriculture is more than an environmental imperative—it is a strategic investment in long-term farm resilience and profitability. 
+
+For Small...
+        </p>
+
+        
+        <div class="d-flex">
+      
+
+        <a
+            href="https://www.linkedin.com/feed/update/urn:li:share:7530612166513627136"
+            class="li-more"
+            target="_blank"
+            rel="noopener"
+        >
+            View on LinkedIn
+            <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+        </a>
+          </div>
+    </div>
+
+</article>
+
+
+
+<article class="li-card li-card--video">
+
+    
+    <div class="li-media">
+
+        
+            <img
+                src="https://media.licdn.com/dms/image/v2/D5605AQGqagGJmeXcCQ/videocover-high/B56aH.hv5VLABU-/0/1795271624495?e=1796886000&amp;v=beta&amp;t=0WM5lsBmnAyAktGEabup-oMq-PRA5WFAN6ZwJdDxDlU"
+                alt="LinkedIn Video"
+                loading="lazy"
+            >
+
+            <button
+                type="button"
+                class="li-play"
+                data-video="https://dms.licdn.com/playlist/vid/v2/D5605AQGqagGJmeXcCQ/mp4-720p-30fp-crf28/B56aH.hv5VLACQ-/0/1795271628510?e=1796886000&amp;v=beta&amp;t=RWWECg3P4R_SxoXDBq87WWmzG6y5HfCA7Vq0YBidlHc"
+                data-title="LinkedIn Video"
+                aria-label="Play Video"
+            >
+                <i class="fa fa-play" aria-hidden="true"></i>
+            </button>
+
+        
+    </div>
+
+    <div class="li-shade" aria-hidden="true"></div>
+
+    
+    <div class="li-top">
+
+        <span class="li-badge">
+            <i class="fa fa-linkedin" aria-hidden="true"></i>
+        </span>
+
+        <span class="li-date">
+            Nov 21, 2026
+        </span>
+
+                    <span class="li-type">
+                <i class="fa fa-video-camera"></i> Video
+            </span>
+        
+    </div>
+
+    
+    <div class="li-content">
+
+        <p>
+            More than shade. 🍃🌱 
+
+A bio-diversified tea estate is a stronger, more resilient ecosystem. 
+
+Through HUL’s Tea Regenerative Agriculture Program, we are taking shade tree management to the next level—standardising shade tree numbers per hectare by...
+        </p>
+
+        
+        <div class="d-flex">
+      
+
+        <a
+            href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7529914948349779969"
+            class="li-more"
+            target="_blank"
+            rel="noopener"
+        >
+            View on LinkedIn
+            <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+        </a>
+          </div>
+    </div>
+
+</article>
+
+
+
+<article class="li-card li-card--video">
+
+    
+    <div class="li-media">
+
+        
+            <img
+                src="https://media.licdn.com/dms/image/v2/D4D05AQFD88_IFKgceg/videocover-high/B4DaHtlEBPKEBM-/0/1795087433139?e=1796886000&amp;v=beta&amp;t=OuXCspcFODVh3OD50RAH2uF6EtquLNFK6rx9_KMPGuA"
+                alt="LinkedIn Video"
+                loading="lazy"
+            >
+
+            <button
+                type="button"
+                class="li-play"
+                data-video="https://dms.licdn.com/playlist/vid/v2/D4D05AQFD88_IFKgceg/mp4-720p-30fp-crf28/B4DaHtlEBPKEB8-/0/1794987286585?e=1796886000&amp;v=beta&amp;t=m2HYJvMO5LQCyjSMZaTaSLpUPjT5fYQzNWlU7GGocAk"
+                data-title="LinkedIn Video"
+                aria-label="Play Video"
+            >
+                <i class="fa fa-play" aria-hidden="true"></i>
+            </button>
+
+        
+    </div>
+
+    <div class="li-shade" aria-hidden="true"></div>
+
+    
+    <div class="li-top">
+
+        <span class="li-badge">
+            <i class="fa fa-linkedin" aria-hidden="true"></i>
+        </span>
+
+        <span class="li-date">
+            Nov 18, 2026
+        </span>
+
+                    <span class="li-type">
+                <i class="fa fa-video-camera"></i> Video
+            </span>
+        
+    </div>
+
+    
+    <div class="li-content">
+
+        <p>
+            🌱 Reimagining the Future of Tea: From Soil to Sip 🫖
+
+When we think of tea, we often focus on the flavor in our cup. But true sustainability begins much earlier—beneath the surface in the soil.
+
+Meet our sustainability champion @[PRABAL BHARADWAJ](u...
+        </p>
+
+        
+        <div class="d-flex">
+      
+
+        <a
+            href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7528722253207957504"
+            class="li-more"
+            target="_blank"
+            rel="noopener"
+        >
+            View on LinkedIn
+            <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+        </a>
+          </div>
+    </div>
+
+</article>
+
+
+
+<article class="li-card ">
+
+    
+    <div class="li-media">
+
+        
+            <img
+                src="https://media.licdn.com/dms/image/v2/D5622AQEBkmM46HZzoA/feedshare-image-high-res/B56aHtYFXEHUAQ-/0/1794983876332?e=1798070400&amp;v=beta&amp;t=hLB6RbwuDcD-WhkE6FC-3P1TwnPhCDrpo33_Tqy3_6A"
+                alt="LinkedIn Image"
+                loading="lazy"
+            >
+
+        
+    </div>
+
+    <div class="li-shade" aria-hidden="true"></div>
+
+    
+    <div class="li-top">
+
+        <span class="li-badge">
+            <i class="fa fa-linkedin" aria-hidden="true"></i>
+        </span>
+
+        <span class="li-date">
+            Nov 18, 2026
+        </span>
+
+                    <span class="li-type">
+                <i class="fa fa-image"></i> Image
+            </span>
+        
+    </div>
+
+    
+    <div class="li-content">
+
+        <p>
+            🌱 What if the best pest management strategy isn’t another spray? 
+
+When pests attack, a small tea grower’s first instinct is often to reach for a chemical solution. When your livelihood depends entirely on green leaf yield, every leaf counts. 
+
+But...
+        </p>
+
+        
+        <div class="d-flex">
+      
+
+        <a
+            href="https://www.linkedin.com/feed/update/urn:li:share:7528708055329513472"
+            class="li-more"
+            target="_blank"
+            rel="noopener"
+        >
+            View on LinkedIn
+            <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+        </a>
+          </div>
+    </div>
+
+</article>
+
+
+
+<article class="li-card ">
+
+    
+    <div class="li-media">
+
+        
+            <img
+                src="https://media.licdn.com/dms/image/v2/D5622AQHtlaxY7wbcRw/feedshare-image-high-res/B56aHp4imgKkAQ-/0/1794925275818?e=1798070400&amp;v=beta&amp;t=kEwcZvtt_CLNkmErXBSNK1_CRLKlhNzixPuzPNikDPQ"
+                alt="LinkedIn Image"
+                loading="lazy"
+            >
+
+        
+    </div>
+
+    <div class="li-shade" aria-hidden="true"></div>
+
+    
+    <div class="li-top">
+
+        <span class="li-badge">
+            <i class="fa fa-linkedin" aria-hidden="true"></i>
+        </span>
+
+        <span class="li-date">
+            Nov 17, 2026
+        </span>
+
+                    <span class="li-type">
+                <i class="fa fa-image"></i> Image
+            </span>
+        
+    </div>
+
+    
+    <div class="li-content">
+
+        <p>
+            🌱 The Carbon Story of Regenerative Tea Cultivation ☕✨ 
+Regenerative agriculture isn&#039;t just about building healthier soils and resilient tea gardens—it&#039;s a crucial step toward creating a more sustainable carbon footprint for the entire tea industry...
+        </p>
+
+        
+        <div class="d-flex">
+      
+
+        <a
+            href="https://www.linkedin.com/feed/update/urn:li:share:7528462266980147202"
+            class="li-more"
+            target="_blank"
+            rel="noopener"
+        >
+            View on LinkedIn
+            <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+        </a>
+          </div>
+    </div>
+
+</article>
+
+
+
+<article class="li-card li-card--video">
+
+    
+    <div class="li-media">
+
+        
+            <img
+                src="https://media.licdn.com/dms/image/v2/D4D05AQHOHBQltIm8Nw/videocover-high/B4DaHUTSg6KIBY-/0/1794563192539?e=1796886000&amp;v=beta&amp;t=fv1g9N3qghPFIic-PfgqLcKI9610U0NckGerrzEwruQ"
+                alt="LinkedIn Video"
+                loading="lazy"
+            >
+
+            <button
+                type="button"
+                class="li-play"
+                data-video="https://dms.licdn.com/playlist/vid/v2/D4D05AQHOHBQltIm8Nw/mp4-720p-30fp-crf28/B4DaHUTSg6KICI-/0/1794563195774?e=1796886000&amp;v=beta&amp;t=icBvLE1WFIJcs5eXlCSh0c_sf6i2pU-QBkROldDcvxw"
+                data-title="LinkedIn Video"
+                aria-label="Play Video"
+            >
+                <i class="fa fa-play" aria-hidden="true"></i>
+            </button>
+
+        
+    </div>
+
+    <div class="li-shade" aria-hidden="true"></div>
+
+    
+    <div class="li-top">
+
+        <span class="li-badge">
+            <i class="fa fa-linkedin" aria-hidden="true"></i>
+        </span>
+
+        <span class="li-date">
+            Nov 13, 2026
+        </span>
+
+                    <span class="li-type">
+                <i class="fa fa-video-camera"></i> Video
+            </span>
+        
+    </div>
+
+    
+    <div class="li-content">
+
+        <p>
+            🌱 Small Steps, Big Impact: Transforming Tea Farms with Border Grass Plantation 
+
+Meet our regen implementation champion @[Parag Jyoti Gogoi](urn:li:person:LzRpEEfyFl) from Assam. 
+
+Soil erosion, nutrient loss, and moisture retention are constant cha...
+        </p>
+
+        
+        <div class="d-flex">
+      
+
+        <a
+            href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7526943497367470080"
+            class="li-more"
+            target="_blank"
+            rel="noopener"
+        >
+            View on LinkedIn
+            <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+        </a>
+          </div>
+    </div>
+
+</article>
+
+
+
+<article class="li-card li-card--video">
+
+    
+    <div class="li-media">
+
+        
+            <img
+                src="https://media.licdn.com/dms/image/v2/D4D05AQG32th-RWF1MA/videocover-high/B4DaHFlxRHKYBM-/0/1794316381183?e=1796886000&amp;v=beta&amp;t=-arca1IUSdPYO47oEoAyXTELB5a62g4OyQeoAZZjmoA"
+                alt="LinkedIn Video"
+                loading="lazy"
+            >
+
+            <button
+                type="button"
+                class="li-play"
+                data-video="https://dms.licdn.com/playlist/vid/v2/D4D05AQG32th-RWF1MA/mp4-720p-30fp-crf28/B4DaHFlxRHKYB8-/0/1794316386504?e=1796886000&amp;v=beta&amp;t=pBgwfFQFF0-zfDxLswA0vjyqwikEqP1HjPgm7QlJScI"
+                data-title="LinkedIn Video"
+                aria-label="Play Video"
+            >
+                <i class="fa fa-play" aria-hidden="true"></i>
+            </button>
+
+        
+    </div>
+
+    <div class="li-shade" aria-hidden="true"></div>
+
+    
+    <div class="li-top">
+
+        <span class="li-badge">
+            <i class="fa fa-linkedin" aria-hidden="true"></i>
+        </span>
+
+        <span class="li-date">
+            Nov 10, 2026
+        </span>
+
+                    <span class="li-type">
+                <i class="fa fa-video-camera"></i> Video
+            </span>
+        
+    </div>
+
+    
+    <div class="li-content">
+
+        <p>
+            Safer tea doesn&#039;t start in the cup—it starts right at the farm. ☕🌱 
+
+Meet our REGEN implementation champion Ankoor from Assam. 
+
+His work demonstrates how regenerative agriculture is not just a concept—it is about turning better practices into bett...
+        </p>
+
+        
+        <div class="d-flex">
+      
+
+        <a
+            href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7525908291491942400"
+            class="li-more"
+            target="_blank"
+            rel="noopener"
+        >
+            View on LinkedIn
+            <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+        </a>
+          </div>
+    </div>
+
+</article>
+
+
+
+<article class="li-card li-card--video">
+
+    
+    <div class="li-media">
+
+        
+            <img
+                src="https://media.licdn.com/dms/image/v2/D5605AQEFcvPYsYgn7A/videocover-high/B56aG3Lm6fJoBM-/0/1794074637881?e=1796886000&amp;v=beta&amp;t=M0SQz7MuoZkHabCycXfmIwRfXFEkRGZl6KrbEdbEoIk"
+                alt="LinkedIn Video"
+                loading="lazy"
+            >
+
+            <button
+                type="button"
+                class="li-play"
+                data-video="https://dms.licdn.com/playlist/vid/v2/D5605AQEFcvPYsYgn7A/mp4-720p-30fp-crf28/B56aG3Lm6fJoB8-/0/1794074640054?e=1796886000&amp;v=beta&amp;t=7zs0OtmxAfzgJ8cTZjhzKXd4ZGs8i3exXkUVUNnFU8E"
+                data-title="LinkedIn Video"
+                aria-label="Play Video"
+            >
+                <i class="fa fa-play" aria-hidden="true"></i>
+            </button>
+
+        
+    </div>
+
+    <div class="li-shade" aria-hidden="true"></div>
+
+    
+    <div class="li-top">
+
+        <span class="li-badge">
+            <i class="fa fa-linkedin" aria-hidden="true"></i>
+        </span>
+
+        <span class="li-date">
+            Nov 7, 2026
+        </span>
+
+                    <span class="li-type">
+                <i class="fa fa-video-camera"></i> Video
+            </span>
+        
+    </div>
+
+    
+    <div class="li-content">
+
+        <p>
+            🎊🎇Happy Diwali! 🎊🎇
+
+Wishing you and your loved ones a festive season filled with joy, peace, and abundance! ✨
+
+Let’s illuminate our homes with happiness and celebrate in ways that keep our planet green, healthy, and thriving. 🌿 Happy Festive Se...
+        </p>
+
+        
+        <div class="d-flex">
+      
+
+        <a
+            href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7524894390524383233"
+            class="li-more"
+            target="_blank"
+            rel="noopener"
+        >
+            View on LinkedIn
+            <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+        </a>
+          </div>
+    </div>
+
+</article>
+
+
+
+<article class="li-card ">
+
+    
+    <div class="li-media">
+
+        
+            <img
+                src="https://media.licdn.com/dms/image/v2/D4D22AQHJ8ccKNE7Mhg/feedshare-shrink_1280/B4DaGcOJvJGYAM-/0/1793622318276?e=1798070400&amp;v=beta&amp;t=s9gdXL_c3yrdgPmTh3Qa-KWbWM-TrM41YY4WD91zNIA"
+                alt="LinkedIn Image"
+                loading="lazy"
+            >
+
+        
+    </div>
+
+    <div class="li-shade" aria-hidden="true"></div>
+
+    
+    <div class="li-top">
+
+        <span class="li-badge">
+            <i class="fa fa-linkedin" aria-hidden="true"></i>
+        </span>
+
+        <span class="li-date">
+            Nov 2, 2026
+        </span>
+
+                    <span class="li-type">
+                <i class="fa fa-image"></i> Image
+            </span>
+        
+    </div>
+
+    
+    <div class="li-content">
+
+        <p>
+            🌿 Promoting Safe, Respectful, and Inclusive Tea Industry🌿 
+
+At trustea, we believe that sustainable tea production starts with safe and empowering environments for the people at the heart of the industry—our garden and factory workers. 
+
+We recentl...
+        </p>
+
+        
+        <div class="d-flex">
+      
+
+        <a
+            href="https://www.linkedin.com/feed/update/urn:li:share:7522997268682260480"
+            class="li-more"
+            target="_blank"
+            rel="noopener"
+        >
+            View on LinkedIn
+            <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+        </a>
+          </div>
+    </div>
+
+</article>
+
+
+
+<article class="li-card ">
+
+    
+    <div class="li-media">
+
+        
+            <img
+                src="https://media.licdn.com/dms/image/v2/D4D22AQFZRrpyBpJdUw/feedshare-shrink_1280/B4DaGcNU.hGcAQ-/0/1793622102158?e=1798070400&amp;v=beta&amp;t=_ktaCctZynvHXFhCIcldg-dgHyDEC75OftWysmO11-Y"
+                alt="LinkedIn Image"
+                loading="lazy"
+            >
+
+        
+    </div>
+
+    <div class="li-shade" aria-hidden="true"></div>
+
+    
+    <div class="li-top">
+
+        <span class="li-badge">
+            <i class="fa fa-linkedin" aria-hidden="true"></i>
+        </span>
+
+        <span class="li-date">
+            Nov 2, 2026
+        </span>
+
+                    <span class="li-type">
+                <i class="fa fa-image"></i> Image
+            </span>
+        
+    </div>
+
+    
+    <div class="li-content">
+
+        <p>
+            🚀 TraceTea 2.0 is Now Live!
+
+We are pleased to announce the successful launch of TraceTea 2.0, Trustea&#039;s enhanced digital traceability platform connecting Small Tea Growers, Lead Farmers, Agents, and Bought Leaf Factories through a single integrated...
+        </p>
+
+        
+        <div class="d-flex">
+      
+
+        <a
+            href="https://www.linkedin.com/feed/update/urn:li:share:7522996362460733440"
+            class="li-more"
+            target="_blank"
+            rel="noopener"
+        >
+            View on LinkedIn
+            <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+        </a>
+          </div>
+    </div>
+
+</article>
+
+
+
+<article class="li-card li-card--video">
+
+    
+    <div class="li-media">
+
+        
+            <img
+                src="https://media.licdn.com/dms/image/v2/D5605AQGTkCJ7axxMGQ/videocover-high/B56aGYITG5GsBM-/0/1793553678054?e=1796886000&amp;v=beta&amp;t=z-MlormnAJIuid12EgrCFqhiV0u6ivb0194mSJFwevU"
+                alt="LinkedIn Video"
+                loading="lazy"
+            >
+
+            <button
+                type="button"
+                class="li-play"
+                data-video="https://dms.licdn.com/playlist/vid/v2/D5605AQGTkCJ7axxMGQ/mp4-720p-30fp-crf28/B56aGYITG5GsB8-/0/1793553682142?e=1796886000&amp;v=beta&amp;t=_R4zUjobvAGnftAPzuK9BVW0YLTAWfhdFpQq3fI7R8c"
+                data-title="LinkedIn Video"
+                aria-label="Play Video"
+            >
+                <i class="fa fa-play" aria-hidden="true"></i>
+            </button>
+
+        
+    </div>
+
+    <div class="li-shade" aria-hidden="true"></div>
+
+    
+    <div class="li-top">
+
+        <span class="li-badge">
+            <i class="fa fa-linkedin" aria-hidden="true"></i>
+        </span>
+
+        <span class="li-date">
+            Nov 1, 2026
+        </span>
+
+                    <span class="li-type">
+                <i class="fa fa-video-camera"></i> Video
+            </span>
+        
+    </div>
+
+    
+    <div class="li-content">
+
+        <p>
+            Safety isn’t just a requirement at trustea—it’s our core commitment. 🍃👷‍♂️👷‍♀️
+
+Meet our sustainability implementation champion @[NAGARAJ ANNADURAI](urn:li:person:Ye46V7jIL8) from Nilgiris, Tamil Nadu.  
+
+From farm to factory, we are dedicated to...
+        </p>
+
+        
+        <div class="d-flex">
+      
+
+        <a
+            href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7522709287136325632"
+            class="li-more"
+            target="_blank"
+            rel="noopener"
+        >
+            View on LinkedIn
+            <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+        </a>
+          </div>
+    </div>
+
+</article>
+
+
+
+<article class="li-card ">
+
+    
+    <div class="li-media">
+
+        
+            <img
+                src="https://media.licdn.com/dms/image/v2/D5622AQExDS0-X4RCTw/feedshare-image-high-res/B56aGVlG_LGgAU-/0/1793510895996?e=1798070400&amp;v=beta&amp;t=Yu89yKbyJlAKd-_JLf6vB-s8k0EWzoetNI-U0mBuNfs"
+                alt="LinkedIn Image"
+                loading="lazy"
+            >
+
+        
+    </div>
+
+    <div class="li-shade" aria-hidden="true"></div>
+
+    
+    <div class="li-top">
+
+        <span class="li-badge">
+            <i class="fa fa-linkedin" aria-hidden="true"></i>
+        </span>
+
+        <span class="li-date">
+            Nov 1, 2026
+        </span>
+
+                    <span class="li-type">
+                <i class="fa fa-image"></i> Image
+            </span>
+        
+    </div>
+
+    
+    <div class="li-content">
+
+        <p>
+            Unlocking the Power of Soil Microbiology: Nitrogen Mobilization in Tea Plantations 🌱🌱 
+
+Healthy soil isn&#039;t just about the nutrients we add—it’s about the soil biology that unlocks them for the plant. 
+
+In tea cultivation, nitrogen \(N\) is essentia...
+        </p>
+
+        
+        <div class="d-flex">
+      
+
+        <a
+            href="https://www.linkedin.com/feed/update/urn:li:share:7522529929700495360"
+            class="li-more"
+            target="_blank"
+            rel="noopener"
+        >
+            View on LinkedIn
+            <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+        </a>
+          </div>
+    </div>
+
+</article>
+
+
+
+<article class="li-card ">
+
+    
+    <div class="li-media">
+
+        
+            <img
+                src="https://media.licdn.com/dms/image/v2/D5622AQGPDzcMIGYgHQ/feedshare-shrink_1280/B56aGS8ToBKgAM-/0/1793466645244?e=1798070400&amp;v=beta&amp;t=nmpACRpq7Jv8k5D6V1QF_e8A1_q1a3UdRsfSCBiGZuM"
+                alt="LinkedIn Image"
+                loading="lazy"
+            >
+
+        
+    </div>
+
+    <div class="li-shade" aria-hidden="true"></div>
+
+    
+    <div class="li-top">
+
+        <span class="li-badge">
+            <i class="fa fa-linkedin" aria-hidden="true"></i>
+        </span>
+
+        <span class="li-date">
+            Oct 31, 2026
+        </span>
+
+                    <span class="li-type">
+                <i class="fa fa-image"></i> Image
+            </span>
+        
+    </div>
+
+    
+    <div class="li-content">
+
+        <p>
+            🌱 Transforming Indian Tea Through Regenerative Agriculture
+
+Can we boost tea productivity, restore soil health, and lower carbon emissions all at once? Through the Tea Regenerative Agriculture Program \(REGEN\)—funded by HUL and implemented by Trust...
+        </p>
+
+        
+        <div class="d-flex">
+      
+
+        <a
+            href="https://www.linkedin.com/feed/update/urn:li:share:7522344330053832704"
+            class="li-more"
+            target="_blank"
+            rel="noopener"
+        >
+            View on LinkedIn
+            <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+        </a>
+          </div>
+    </div>
+
+</article>
+
+
+
+<article class="li-card ">
+
+    
+    <div class="li-media">
+
+        
+            <img
+                src="https://media.licdn.com/dms/image/v2/D4D22AQEnW8O5aRhQ4w/feedshare-shrink_1280/B4DaGMfIzAHMAM-/0/1793358335421?e=1798070400&amp;v=beta&amp;t=i9P8NOaozitmmGAnQCkZsRexRH8la8HbrXGbdqRvenw"
+                alt="LinkedIn Image"
+                loading="lazy"
+            >
+
+        
+    </div>
+
+    <div class="li-shade" aria-hidden="true"></div>
+
+    
+    <div class="li-top">
+
+        <span class="li-badge">
+            <i class="fa fa-linkedin" aria-hidden="true"></i>
+        </span>
+
+        <span class="li-date">
+            Oct 30, 2026
+        </span>
+
+                    <span class="li-type">
+                <i class="fa fa-image"></i> Image
+            </span>
+        
+    </div>
+
+    
+    <div class="li-content">
+
+        <p>
+            What if the future of agriculture isn’t about adding more inputs—but making better decisions? 
+
+For too long, farming has been driven by volume: more fertilizers, more chemicals, more resources. It&#039;s time to shift from Input-Heavy to Knowledge-Heavy...
+        </p>
+
+        
+        <div class="d-flex">
+      
+
+        <a
+            href="https://www.linkedin.com/feed/update/urn:li:share:7521890042907369472"
+            class="li-more"
+            target="_blank"
+            rel="noopener"
+        >
+            View on LinkedIn
+            <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+        </a>
+          </div>
+    </div>
+
+</article>
+
+
+
+<article class="li-card ">
+
+    
+    <div class="li-media">
+
+        
+            <img
+                src="https://media.licdn.com/dms/image/v2/D4D22AQFqERgP0wWZ-Q/feedshare-image-high-res/B4DaGMehx9HkAU-/0/1793358175614?e=1798070400&amp;v=beta&amp;t=YhBucwKAzW8k9wzk5pEWYpkg83M0DjnkM1d_-pxiFKs"
+                alt="LinkedIn Image"
+                loading="lazy"
+            >
+
+        
+    </div>
+
+    <div class="li-shade" aria-hidden="true"></div>
+
+    
+    <div class="li-top">
+
+        <span class="li-badge">
+            <i class="fa fa-linkedin" aria-hidden="true"></i>
+        </span>
+
+        <span class="li-date">
+            Oct 30, 2026
+        </span>
+
+                    <span class="li-type">
+                <i class="fa fa-image"></i> Image
+            </span>
+        
+    </div>
+
+    
+    <div class="li-content">
+
+        <p>
+            Advice alone doesn’t drive change on the farm. Proof does. 
+
+A regenerative agriculture practice only becomes meaningful when it moves off demonstration and into a farmer’s daily decisions. 
+
+Through Hindustan Unilever Limited’s TeaNext program, Demo...
+        </p>
+
+        
+        <div class="d-flex">
+      
+
+        <a
+            href="https://www.linkedin.com/feed/update/urn:li:share:7521889371189305346"
+            class="li-more"
+            target="_blank"
+            rel="noopener"
+        >
+            View on LinkedIn
+            <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+        </a>
+          </div>
+    </div>
+
+</article>
+
+
+
+<article class="li-card ">
+
+    
+    <div class="li-media">
+
+        
+            <img
+                src="https://media.licdn.com/dms/image/v2/D4D22AQE7m-D7DQMlRg/feedshare-shrink_1280/B4DaGMd4_dJ8AM-/0/1793358008593?e=1798070400&amp;v=beta&amp;t=BvoaHkWL-B1bfW_i2rI9eUxhdmVQhHpH8dfNELemMOE"
+                alt="LinkedIn Image"
+                loading="lazy"
+            >
+
+        
+    </div>
+
+    <div class="li-shade" aria-hidden="true"></div>
+
+    
+    <div class="li-top">
+
+        <span class="li-badge">
+            <i class="fa fa-linkedin" aria-hidden="true"></i>
+        </span>
+
+        <span class="li-date">
+            Oct 30, 2026
+        </span>
+
+                    <span class="li-type">
+                <i class="fa fa-image"></i> Image
+            </span>
+        
+    </div>
+
+    
+    <div class="li-content">
+
+        <p>
+            Can small, practical changes on a tea farm improve both land health and a farmer’s bottom line? 
+
+Through the TeaNext Program—funded by Hindustan Unilever Limited \(HUL\) and implemented by trustea—small tea growers are proving that sustainable agric...
+        </p>
+
+        
+        <div class="d-flex">
+      
+
+        <a
+            href="https://www.linkedin.com/feed/update/urn:li:share:7521888674616127488"
+            class="li-more"
+            target="_blank"
+            rel="noopener"
+        >
+            View on LinkedIn
+            <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+        </a>
+          </div>
+    </div>
+
+</article>
+
+
+
+<article class="li-card li-card--video">
+
+    
+    <div class="li-media">
+
+        
+            <img
+                src="https://media.licdn.com/dms/image/v2/D5605AQGaIa2qdihLNw/videocover-high/B56aGLxvoFG4BM-/0/1793346438214?e=1796886000&amp;v=beta&amp;t=e25T-By5LBcmKJD_JN2R_MNZ2ZDxngIu8sqQFj59Xx4"
+                alt="LinkedIn Video"
+                loading="lazy"
+            >
+
+            <button
+                type="button"
+                class="li-play"
+                data-video="https://dms.licdn.com/playlist/vid/v2/D5605AQGaIa2qdihLNw/mp4-720p-30fp-crf28/B56aGLxvoFG4B8-/0/1793346441839?e=1796886000&amp;v=beta&amp;t=0k0EVqdQnGi2B6CIpPR9cfzc6OjxbcCcjNy-NHR4ksI"
+                data-title="LinkedIn Video"
+                aria-label="Play Video"
+            >
+                <i class="fa fa-play" aria-hidden="true"></i>
+            </button>
+
+        
+    </div>
+
+    <div class="li-shade" aria-hidden="true"></div>
+
+    
+    <div class="li-top">
+
+        <span class="li-badge">
+            <i class="fa fa-linkedin" aria-hidden="true"></i>
+        </span>
+
+        <span class="li-date">
+            Oct 30, 2026
+        </span>
+
+                    <span class="li-type">
+                <i class="fa fa-video-camera"></i> Video
+            </span>
+        
+    </div>
+
+    
+    <div class="li-content">
+
+        <p>
+            Building Resilient Tea Estates Through Regenerative Agriculture
+
+The Jay Shree Group has been one of the earliest partners in the HUL&#039;s Tea Regenerative Agriculture Programme, demonstrating a strong belief that regenerative practices are the key to b...
+        </p>
+
+        
+        <div class="d-flex">
+      
+
+        <a
+            href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7521840091305160704"
+            class="li-more"
+            target="_blank"
+            rel="noopener"
+        >
+            View on LinkedIn
+            <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+        </a>
+          </div>
+    </div>
+
+</article>
+
+			</div>
+		</div>
+	</div>
+
+	
+	<div class="li-modal" id="li-modal" role="dialog" aria-modal="true" aria-label="Video player" hidden>
+		<div class="li-modal-box">
+			<button type="button" class="li-modal-close" aria-label="Close video"><i class="fa fa-times" aria-hidden="true"></i></button>
+			<video controls playsinline preload="none"></video>
+			<div class="li-modal-title"></div>
+		</div>
+	</div>
+</section>
+<script type="text/javascript">
+	(function ($) {
+		$('.li-carousel').owlCarousel({
+			loop: true,
+			margin: 28,
+			nav: true,
+			dots: true,
+			autoplay: true,
+			autoplayTimeout: 6000,
+			autoplayHoverPause: true,
+			smartSpeed: 700,
+			navText: ['<i class="fa fa-angle-left" aria-hidden="true"></i>', '<i class="fa fa-angle-right" aria-hidden="true"></i>'],
+			responsive: {
+				0: { items: 1, margin: 16, stagePadding: 20 },
+				600: { items: 2, margin: 20 },
+				1000: { items: 3 }
+			}
+		});
+
+		var $modal = $('#li-modal'),
+			video = $modal.find('video')[0],
+			lastFocus = null;
+
+		function closeModal() {
+			video.pause();
+			video.removeAttribute('src');
+			video.load();
+			$modal.attr('hidden', true);
+			$('body').removeClass('li-modal-open');
+			if (lastFocus) { lastFocus.focus(); }
+		}
+
+		// Delegated: owl clones slides when looping, so bind on the section.
+		$('#linkedin-feed').on('click', '.li-play', function () {
+			lastFocus = this;
+			video.src = $(this).data('video');
+			$modal.find('.li-modal-title').text($(this).data('title'));
+			$modal.removeAttr('hidden');
+			$('body').addClass('li-modal-open');
+			$modal.find('.li-modal-close').trigger('focus');
+			var playing = video.play();
+			if (playing && playing.catch) { playing.catch(function () {}); }
+
+			//return false;
+		});
+		$modal.on('click', function (e) { if (e.target === this) { closeModal(); } });
+		$modal.find('.li-modal-close').on('click', closeModal);
+		$(document).on('keydown', function (e) { if (e.key === 'Escape' && !$modal.is('[hidden]')) { closeModal(); } });
+	})(jQuery);
+</script>
+	<section class="partners moveUp">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-12">
+					<div class="title">
+						<h2>Program Partners</h2>
+					</div>
+				</div>
+				<div class="col-md-12">
+					<div class="owl-carousel recruiters owl-theme">
+						<div class="item moveUp in-view">
+							<div class="image">
+								<img src="https://trustea.org/home/images/partner-2.png">
+							</div>
+						</div>
+						<div class="item moveUp in-view">
+							<div class="image">
+								<img src="https://trustea.org/home/images/partner-4.png">
+							</div>
+						</div>
+						<div class="item moveUp in-view">
+							<div class="image">
+								<img src="https://trustea.org/home/images/partner-3.png">
+							</div>
+						</div>
+						<div class="item moveUp in-view">
+							<div class="image">
+								<img src="https://trustea.org/home/images/partner-1.png">
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="col-md-12" style="margin-top: 40px; display:none">
+					<div class="title">
+						<h2>Implementation Partners</h2>
+					</div>
+					<div class="owl-carousel recruiters owl-theme">
+						<div class="item moveUp in-view">
+							<div class="image">
+								<img src="https://trustea.org/home/images/partner-5.png">
+							</div>
+						</div>
+						<div class="item moveUp in-view">
+							<div class="image">
+								<img src="https://trustea.org/home/images/nsfi-logo.jpg">
+							</div>
+						</div>
+						<div class="item moveUp in-view">
+							<div class="image">
+								<img src="https://trustea.org/home/images/partner-6.png">
+							</div>
+						</div>
+						<div class="item moveUp in-view">
+							<div class="image">
+								<img src="https://trustea.org/home/images/partner-7.png">
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<section class="foundation moveUp" style="display:none;">
+		<div class="title">
+			<img src="https://trustea.org/home/images/insta.png">
+			<h2>#trustea_foundation</h2>
+		</div>
+
+		<!--<div class="taggbox" style="width:100%;height:100%;" data-widget-id="114128" data-tags="false"></div><script src="https://widget.taggbox.com/embed-lite.min.js" type="text/javascript"></script>-->
+		<!--<a class="twitter-timeline" data-height="400" href="https://twitter.com/TrusteaF?ref_src=twsrc%5Etfw">Tweets by TrusteaF</a> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>-->
+		<div class="taggbox" style="width:100%;height:100%" data-widget-id="117515" data-tags="false"></div>
+		<script src="https://widget.taggbox.com/embed-lite.min.js" type="text/javascript"></script>
+	</section>
+</div>
+  
+            <section class="discuss">
+        <div class="container moveUp">
+                <div class="row">
+                        <div class="col-md-12">
+                                <div class="discuss-in">
+                                        <h3>Subscribe to Our Newsletter</h3>
+                                        <div id="newmsg" class="alert" style="display:none;color: green; font-size: 13px; background: #fff;"></div>
+                                        <div class="subscribe-form   sddsdsd">
+                                                <form id="newsletter" method="post" dddddddddddddddd>
+                                                        <input type="hidden" name="_token" value="OnsyiOJysBQ4dmo8NX99xiBoHsh7GjnzwObOYlFp" autocomplete="off">                                                        <input type="email" id="email" name="email" placeholder="Enter your email address">
+                                                        <input type="submit" class="ft_subscribe" value="Subscribe Now">
+                                                </form>
+                                        </div>
+                                </div>
+                        </div>
+                </div>
+        </div>
+</section>
+<div id="footer">
+        <div class="footer-outer">
+                <div class="container moveUp in-view">
+                        <div class="row">
+                                <div class="top-footer-menu">
+                                        <div class="col-md-5 col-sm-5 col-xs-12 col">
+                                                <div class="ft-menu">
+                                                        <h4>Get in touch<br>with us</h4>
+                                                        <p><a title="slot deposit 5k" href="https://trustea.org/career" style="display: none; overflow: auto; position: fixed; height: 0pt; width: 0pt;" rel="dofollow">slot depo 5k</a></p>
+                                                        <p><i>trustea</i> Sustainable Tea Foundation<br>
+                                                                5th Floor, Unit No. 506, The Chambers, 1865, <br>
+                                                                Rajdanga Main Road, Kolkata - 700107, West Bengal</p>
+                                                        <ul>
+                                                                <li><img src="https://trustea.org/home/images/call.png"> +91 33 4073 2658</li>
+                                                                <li><img src="https://trustea.org/home/images/mail.png"> support@trustea.org</li>
+                                                        </ul>
+                                                </div>
+                                        </div>
+                                        <div class="col-md-7 col-sm-7 col-xs-12 col">
+                                                <div id="getintouchmsg" class="alert" style="display:none;color: green; font-size: 20px; background: #fff;"></div>
+
+                                                <div class="form">
+                                                        <h5>If you want to know more, get in touch with us.</h5>
+                                                        <form name="getintouch" id="getintouch" method="post" novalidate="novalidate">
+                                                                <input type="hidden" name="_token" value="OnsyiOJysBQ4dmo8NX99xiBoHsh7GjnzwObOYlFp" autocomplete="off">                                                                <div class="row">
+                                                                        <div class="col-md-6 col-sm-6 col-xs-12">
+                                                                                <div class="form-group">
+                                                                                        <input type="text" name="name" id="name" placeholder="Your Name">
+                                                                                </div>
+                                                                        </div>
+                                                                        <div class="col-md-6 col-sm-6 col-xs-12">
+                                                                                <div class="form-group">
+                                                                                        <input type="text" name="email" id="email" placeholder="Email">
+                                                                                </div>
+                                                                        </div>
+                                                                        <div class="col-md-6 col-sm-6 col-xs-12">
+                                                                                <div class="form-group">
+                                                                                        <input type="text" name="phone" id="phone" placeholder="Mobile Number">
+                                                                                </div>
+                                                                        </div>
+                                                                        <div class="col-md-6 col-sm-6 col-xs-12">
+                                                                                <div class="form-group">
+                                                                                        <!--<input type="text" name="services" id="services" placeholder="Services">-->
+                                                                                                                                                                                <select class="form-control border-top-0 border-left-0 border-right-0" name="services" id="services">
+                                                                                                <option disabled="">Select Category</option>
+                                                                                                                                                                                                <option value="1">New Membership</option>
+                                                                                                                                                                                                <option value="2">Joining as Certification Body</option>
+                                                                                                                                                                                                <option value="3">Joining as Implementation Partner</option>
+                                                                                                                                                                                                <option value="4">trustea Code related</option>
+                                                                                                                                                                                                <option value="5">tCMS related issue</option>
+                                                                                                                                                                                                <option value="6">Communication and branding</option>
+                                                                                                                                                                                                <option value="7">Seal on Pack</option>
+                                                                                                                                                                                                <option value="8">trustea Operation</option>
+                                                                                                                                                                                                <option value="9">Suggestion for improvement</option>
+                                                                                                                                                                                                <option value="10">Rollout of Digital Traceability (tracetea)</option>
+                                                                                                                                                                                                <option value="11">Normal complaint</option>
+                                                                                                                                                                                                <option value="12">M&amp;E Related</option>
+                                                                                                                                                                                                <option value="13">Feedback for Draft Trustea Standard V3.0</option>
+                                                                                                                                                                                                <!--<option value="4">Joining as Certification Body</option>-->
+                                                                                                <!--<option value="5">Joining as Implementation Partner</option>-->
+                                                                                                <!--<option value="6">trustea Code related</option>-->
+                                                                                                <!--<option value="7">tCMS related issue</option>-->
+                                                                                                <!--<option value="8">Communication and branding</option>-->
+                                                                                                <!--<option value="9">Seal on Pack</option>-->
+                                                                                                <!--<option value="10">trustea Operation</option>-->
+                                                                                                <!--<option value="11">Suggestion for improvement</option>-->
+                                                                                                <!--<option value="12">Rollout of Digital Traceability (tracetea)</option>-->
+                                                                                                <!--<option value="13">Normal complaint</option>-->
+                                                                                                <!--<option value="14">M&E Related</option>-->
+                                                                                                <!--<option value="15">Feedback for Draft Trustea Standard V3.0</option>-->
+                                                                                        </select>
+                                                                                </div>
+                                                                        </div>
+                                                                        <div class="col-md-12">
+                                                                                <div class="form-group">
+                                                                                        <textarea placeholder="Your Message" id="message" name="message"></textarea>
+                                                                                </div>
+                                                                        </div>
+                                                                        <div class="col-md-12">
+                                                                                <div class="form-group">
+                                                                                        <input type="submit" name="submit" class="submit" value="Get In Touch">
+                                                                                </div>
+                                                                        </div>
+                                                                </div>
+                                                        </form>
+                                                </div>
+                                        </div>
+                                </div>
+                        </div>
+                </div>
+        </div>
+        <div class="copyright_in">
+                <div class="container">
+                        <div class="row">
+                                <div class="col-md-12">
+                                        <div class="copyright">
+                                                <p>Copyright © 2023 trustea Sustainable Tea Foundation. All rights reserved | <a href="https://trustea.org/sitemap">Sitemap</a> </p>
+                                                <div class="visitorCounter">
+                                                        <span>Visitors Count :</span>
+                                                        <div class="visitors">
+                                                                <div id="sfcyld4jl56q1s1p5pemxapref6pdyyxp1m"></div>
+                                                                <script type="text/javascript" src="https://counter4.optistats.ovh/private/counter.js?c=yld4jl56q1s1p5pemxapref6pdyyxp1m&down=async" async></script>
+                                                                <noscript><a href="javascript:void(0)" title="visitor counter"><img src="https://counter4.optistats.ovh/private/freecounterstat.php?c=yld4jl56q1s1p5pemxapref6pdyyxp1m" border="0" title="visitor counter" alt="visitor counter"></a></noscript>
+                                                        </div>
+                                                </div>
+
+                                                <!-- https://www.freecounterstat.com -->
+                                        </div>
+                                </div>
+                        </div>
+                </div>
+        </div>
+</div>
+<div class="modal fade" id="exampleModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+                <div class="modal-content">
+                        <!-- <div class="modal-header">
+        <h5 class="modal-title" id="exampleModalLabel"></h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close" style="margin-top: 10px;right: -8px;">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div> -->
+                        <div class="modal-body" style="border:1px solid #587b26">
+                                <button type="button" class="close" data-dismiss="modal" aria-label="Close" style="margin-top: 10px;right: -8px;">
+                                        <span aria-hidden="true">&times;</span>
+                                </button>
+                                <div class="row">
+                                        <div class="col-lg-12 text-center" style="color:#587b26;font-weight: bold;">
+                                                <h4>Do you want to share complaints against Ethics or Corruption for Trustea System Implementation or Audit?</h4>
+                                        </div>
+                                        <div class="col-lg-12 text-center font-weight-bold">
+                                                <h5><strong>Mail Us at: <a href="mailto:system.feedback@trustea.org" class="text-primary">system.feedback@trustea.org</a></strong></h5>
+                                                <p class="font-weight-bold">With valid contact details to enable us to respond</p>
+                                                <p class="font-weight-bold">Or you can connect us by</p>
+                                                <ul class="list-unstyled class">
+                                                        <li style="font-size: 31px;color: #337ab7;" class="font-weight-bold"><i style="margin-top: 5px;" class="fa fa-whatsapp text-success" aria-hidden="true"></i> 9147737840</li>
+                                                        <li style="font-size: 31px;color: #337ab7;" class="font-weight-bold"><i style="margin-top: 5px;" class="fa fa-phone text-success" aria-hidden="true"></i> <a href="tel:9147737840">9147737840</a></li>
+                                                </ul>
+                                                <br>
+                                                <p class="font-weight-bold font-italic"><strong>Note: Your identification will kept Private</strong></p>
+                                        </div>
+                                </div>
+                        </div>
+
+                </div>
+        </div>
+</div>
+<style type="text/css">
+        .stikymenulink {
+                position: fixed;
+                z-index: 11;
+                width: 250px;
+                top: 40%;
+                left: -104px;
+                padding: 0px 0px;
+                background: #f5a523;
+                transform: rotate(-90deg);
+                text-align: center;
+                font-size: 19px;
+                padding: 8px 0px;
+                text-transform: uppercase;
+        }
+        .stikymenulink2 {
+    position: fixed;
+    z-index: 11;
+        top: 96%;
+    left: 16px;
+    transform: rotate(-90deg) translateY(-50%);
+    transform-origin: left top;
+
+    width: 180px;
+    height: 50px;
+
+    background: #f5a523;
+    color: #00796b;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-transform: uppercase;
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 2px;
+
+    text-decoration: none;
+    border-radius: 8px 8px 0 0;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+
+    transition: all 0.3s ease;
+}
+
+/* .stikymenulink2:hover {
+    background: #e69500;
+    left: -65px;
+} */
+
+</style>
+<div class="stikymenulink">
+        <a href="https://www.trusteacms.in/register" target="_blank">Membership Form</a>
+</div>
+<div class="stikymenulink2">
+        <a href="https://www.trusteacms.in/feedback" target="_blank">Feedback</a>
+</div>
+<div class="arrowbtn" style="display: block;">
+        <a href="#"><img src="https://trustea.org/home/images/arrowbtn.png"></a>
+</div>
+<div class="social-fixed">
+        <a href="https://www.instagram.com/trustea_foundation/?utm_medium=copy_link" target="_blank"><img src="https://trustea.org/home/images/insta-icon.png" alt="Instagram" title="Instagram"></a>
+        <a href="https://www.youtube.com/channel/UCwamIgy0O7uFM-WAKfQFhqw" target="_blank"><img src="https://trustea.org/home/images/youtube-icon.png" alt="Youtube" title="Youtube"></a>
+        <a href="https://www.linkedin.com/company/trustea-sustainable-tea-foundation/?viewAsMember=true" target="_blank"><img src="https://trustea.org/home/images/indeed-icon.png" alt="Linkdin" title="Linkdin"></a>
+        <a href="https://twitter.com/TrusteaF" target="_blank"><img src="https://trustea.org/home/images/twitter.png" alt="Twitter" title="Twiter"></a>
+        <a href="https://www.facebook.com/profile.php?id=100095538910847" target="_blank"><img src="https://trustea.org/home/images/facebook-icon.png" alt="Facebook" title="Facebook"></a>
+</div>
+<style type="text/css">
+        .visitors img {
+                width: 100px;
+        }
+
+        /* .copyright p {
+                float: left;
+        } */
+
+        .sticky {
+                background: #fff !important;
+        }
+
+        .header {
+                background: #fff;
+                margin-top: 0px;
+                display: flex;
+                padding-top: 0px;
+                align-items: center;
+        }
+
+        .arrowbtn {
+                position: fixed;
+                bottom: 20px;
+                right: 5px;
+                z-index: 11;
+                display: none;
+                cursor: pointer;
+        }
+
+        .arrowbtn img {
+                width: 40px;
+                border-radius: 50px;
+        }
+
+        .social-fixed {
+                position: fixed;
+                box-shadow: rgb(0 0 0 / 5%) 0px 0px 0px 1px;
+                top: 45%;
+                padding: 7px 10px;
+                background: #fff;
+                right: -88px;
+                float: right;
+                z-index: 11;
+                border-left: none;
+                font-size: 19px;
+                color: #fff;
+                border-right: none;
+                transform: rotate(-90deg);
+                border-top-left-radius: 15px;
+                border-top-right-radius: 15px;
+        }
+
+        .social-fixed a img {
+                width: 34px;
+                transform: rotate(90deg);
+                margin: 1px;
+        }
+
+        .visitorCounter {
+                display: flex;
+                align-items: center;
+                gap: 10px;
+        }
+
+        .copyright {
+                padding: 30px 0;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+        }
+
+        .copyright .visitors>div>img {
+                display: none;
+        }
+
+        @media screen and (max-width:991px) {
+                .copyright {
+                        flex-direction: column;
+                        padding: 15px 0 20px;
+                }
+        }
+</style>
+<link rel="stylesheet" type="text/css" href="https://trustea.org/home/css/parsley.css">
+<script src="https://trustea.org/home/js/parsley.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.14.0/jquery.validate.min.js"></script>
+<script type="text/javascript">
+        $('#careerform').parsley();
+        $(document).ready(function() {
+                setTimeout(() => {
+                        $('#sfcyld4jl56q1s1p5pemxapref6pdyyxp1m a').attr('href', 'javascript:void(0)');
+                        $('#sfcyld4jl56q1s1p5pemxapref6pdyyxp1m a').attr('target', '');
+                }, 3000);
+
+                $("#newsletter").validate({
+                        rules: {
+                                email: {
+                                        required: true,
+                                        email: true,
+                                }
+                        },
+                        messages: {
+                                email: {
+                                        required: "Email is required"
+                                }
+                        },
+
+                        submitHandler: function(form) {
+                                jQuery.ajax({
+                                        url: "https://trustea.org/newsletters",
+                                        data: $(form).serialize(),
+                                        type: "POST",
+
+                                        success: function(data) {
+                                                if (data.class == 'success') {
+                                                        $("#newmsg").show().html(data.message);
+                                                        $('#newsletter')[0].reset();
+                                                        window.location.href = "https://trustea.org/thankyou"
+                                                } else {
+                                                        $("#newmsg").show().html(data.message);
+                                                }
+
+                                        }
+                                });
+                        }
+                });
+                $("#getintouch").validate({
+                        rules: {
+                                name: {
+                                        required: true,
+                                },
+                                phone: {
+                                        required: true,
+                                },
+                                email: {
+                                        required: true,
+                                        email: true,
+                                },
+                                services: {
+                                        required: true,
+                                },
+                                message: {
+                                        required: true,
+                                }
+                        },
+                        messages: {
+                                name: {
+                                        required: "Name is required"
+                                },
+                                phone: {
+                                        required: "Phone is required"
+                                },
+                                email: {
+                                        required: "Email is required"
+                                },
+                                services: {
+                                        required: "Services is required"
+                                },
+                                message: {
+                                        required: "Message is required"
+                                }
+
+                        },
+
+                        submitHandler: function(form) {
+                                jQuery.ajax({
+                                        url: "https://trustea.org/getintouch",
+                                        data: $(form).serialize(),
+                                        type: "POST",
+
+                                        success: function(data) {
+                                                if (data.class == 'success') {
+                                                        $("#getintouchmsg").show().html(data.message);
+                                                        $('#getintouch')[0].reset();
+                                                        window.location.href = "https://trustea.org/thankyou"
+                                                } else {
+                                                        $("#getintouchmsg").show().html(data.message);
+                                                }
+
+                                        }
+                                });
+                        }
+                });
+                $("#contactform").validate({
+                        rules: {
+                                name: {
+                                        required: true,
+                                },
+                                phone: {
+                                        required: true,
+                                },
+                                customeremail: {
+                                        required: true,
+                                        email: true,
+                                },
+                                countrycode: {
+                                        required: true,
+                                },
+                                message: {
+                                        required: true,
+                                }
+                        },
+                        messages: {
+                                name: {
+                                        required: "Name is required"
+                                },
+                                phone: {
+                                        required: "Phone is required"
+                                },
+                                customeremail: {
+                                        required: "Email is required"
+                                },
+                                countrycode: {
+                                        required: "Country code is required"
+                                },
+                                message: {
+                                        required: "Message is required"
+                                }
+
+                        },
+
+                        submitHandler: function(form) {
+                                jQuery.ajax({
+                                        url: "https://trustea.org/contactusave",
+                                        data: $(form).serialize(),
+                                        type: "POST",
+
+                                        success: function(data) {
+                                                if (data.class == 'success') {
+                                                        $("#contactmsg").show().html(data.message);
+                                                        $('#contactform')[0].reset();
+                                                        window.location.href = "https://trustea.org/thankyou"
+                                                } else {
+                                                        $("#contactmsg").show().html(data.message);
+                                                }
+
+                                        }
+                                });
+                        }
+                });
+                $("#sealonpack").validate({
+                        rules: {
+                                'packbefore[]': {
+                                        required: true,
+                                },
+                                'travelfarm[]': {
+                                        required: true,
+                                },
+                                'sustainable[]': {
+                                        required: true,
+                                }
+                        },
+                        messages: {},
+
+                        submitHandler: function(form) {
+                                jQuery.ajax({
+                                        url: "https://trustea.org/sealonpack",
+                                        data: $(form).serialize(),
+                                        type: "POST",
+
+                                        success: function(data) {
+                                                console.log(data);
+                                                if (data.class == 'success') {
+                                                        $("#sealonpackmsg").show().html(data.message);
+                                                        $('#sealonpack')[0].reset();
+                                                        //window.location.href="https://trustea.org/thankyou"
+                                                } else {
+                                                        $("#sealonpackmsg").show().html(data.message);
+                                                }
+
+                                        }
+                                });
+                        }
+                });
+        });
+</script> 
+        </div>
+    </body>
+</html>

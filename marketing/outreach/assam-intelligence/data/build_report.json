@@ -1,27 +1,76 @@
 {
-  "total_master_records": 736,
-  "organized_estates": 669,
-  "standalone_blfs": 67,
-  "eligible_prospect_targets": 593,
-  "conglomerate_excluded": 76,
-  "review_queue_items": 574,
-  "verified_contacts": 23,
-  "region_distribution": {
-    "Upper Assam": 510,
-    "Central Assam": 96,
-    "Barak Valley": 96,
-    "Lower Assam": 34
+  "total_master_records": 1215,
+  "organized_estates": 800,
+  "standalone_blfs": 415,
+  "eligible_prospect_targets": 682,
+  "excluded_or_held": 533,
+  "exclusion_breakdown": {
+    "excluded_large_group": 433,
+    "hold_account": 49,
+    "excluded_current_client": 14,
+    "already_contacted_sep2026": 4,
+    "excluded_active_sales": 15,
+    "follow_up_only": 6,
+    "hold_identity": 11,
+    "excluded_duplicate": 1
   },
-  "distinct_companies": 605,
-  "conglomerates_identified": {
-    "MCLEOD_RUSSEL": 19,
-    "AMALGAMATED_PLANTATIONS": 15,
-    "GOODRICKE_GROUP": 4,
-    "ANDREW_YULE": 7,
-    "APEEJAY_TEA": 6,
-    "WARREN_TEA": 6,
-    "ROSSELL_INDIA": 3,
-    "DHUNSERI_TEA": 4,
-    "ASSAM_COMPANY": 11
+  "review_queue_items": 801,
+  "contacts_rows": 872,
+  "evidence_rows": 4143,
+  "coverage": {
+    "company_known": 1026,
+    "decision_maker": 713,
+    "phone": 826,
+    "email": 553,
+    "scale_hectares": 764,
+    "hq_address_meaningful": 1083,
+    "marks": 828,
+    "maps_url": 744
+  },
+  "source_merge_stats": {
+    "directory_matched_to_tb669": 630,
+    "directory_new_estates_added": 131,
+    "pilot_matched": 30,
+    "pilot_new_estates_added": 4,
+    "marks_matched_to_estates": 740,
+    "maps_places_matched": 790
+  },
+  "region_distribution": {
+    "Upper Assam": 935,
+    "Central Assam": 119,
+    "Barak Valley": 102,
+    "Lower Assam": 59
+  },
+  "distinct_companies": 922,
+  "hygiene": {
+    "pilot_rows_loaded": 34,
+    "pilot_invalid_emails_blocked": [
+      "durgapurtea@mail.com",
+      "padumani@padumanigroup.com",
+      "sankarte@chamong.com",
+      "tinsukiaoffice@chamong.com"
+    ],
+    "master_emails_cleared_by_pilot_block": 3,
+    "pilot_holds": 24,
+    "phones_split_from_multi_number": 12,
+    "phones_dropped_invalid_or_truncated": 20,
+    "duplicate_stub_rows_merged": 4,
+    "duplicate_reg_groups_logged": 22,
+    "same_name_same_district_groups_flagged": 3,
+    "shared_contacts": {
+      "emails_gt2": 29,
+      "phones_gt2": 39,
+      "emails_2_distinct_companies": 27
+    },
+    "shared_contact_holds": 40,
+    "company_exclusion_propagated_to_siblings": 3
+  },
+  "maps_url_breakdown": {
+    "rows_with_maps_url": 744,
+    "distinct_maps_urls": 641,
+    "rows_sharing_url_with_other_rows_hq_level": 157,
+    "rows_with_unique_url_estate_level": 587,
+    "generic_hq_urls_dropped_shared_by_gt2_companies": 46,
+    "note": "maps_url is an HQ / Estate Map link. Shared URLs point to the owner HQ, not the garden."
   }
 }

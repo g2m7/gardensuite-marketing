@@ -1,706 +1,2850 @@
 garden_id,alias_name,source
 gs-as-bak-001,FATEMABAD TEA ESTATE,tea_board_registered_planters_2019
+gs-as-bak-001,FATEMABAD,tea_board_directory_assam
+gs-as-bak-001,Fatemabad Tea Estate,gtac_trustea_atepfo
 gs-as-bak-002,MENOKA TEA ESTATE,tea_board_registered_planters_2019
+gs-as-bak-002,MENOKA,tea_board_directory_assam
+gs-as-bak-002,Menoka,gtac_trustea_atepfo
+gs-as-bak-002,Moka Estates Pvt Ltd,gtac_trustea_atepfo
 gs-as-bis-001,BEHALI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-bis-001,BEHALI,tea_board_directory_assam
+gs-as-bis-001,Behali Tea Estate,gtac_trustea_atepfo
 gs-as-bis-002,BORGAON T.E,tea_board_registered_planters_2019
+gs-as-bis-002,BORGAON,tea_board_directory_assam
+gs-as-bis-002,BORGAON TEA ESTATE,ttwd_assam_list
+gs-as-bis-002,Borgaon,gtac_trustea_atepfo
 gs-as-bis-003,DHULLIE TEA ESTATE,tea_board_registered_planters_2019
+gs-as-bis-003,DHULLIE,tea_board_directory_assam
 gs-as-bis-004,KETTELA TEA ESTATE,tea_board_registered_planters_2019
+gs-as-bis-004,KETTELA,tea_board_directory_assam
+gs-as-bis-004,Kettela Tea Estate,gtac_trustea_atepfo
+gs-as-bis-004,Kettla TE,gtac_trustea_atepfo
 gs-as-bis-005,MAJULIGHUR,tea_board_registered_planters_2019
+gs-as-bis-005,Majulighur Tea Estate,gtac_trustea_atepfo
 gs-as-bis-006,MAHALUXMI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-bis-006,MAHALUXMI,tea_board_directory_assam
+gs-as-bis-006,Mahaluxmi Tea Estate,gtac_trustea_atepfo
 gs-as-bis-007,GINGIA,tea_board_registered_planters_2019
+gs-as-bis-007,GINGIA TEA ESTATE,ttwd_assam_list
+gs-as-bis-007,Gingia Tea Estate,gtac_trustea_atepfo
 gs-as-bis-008,HALEM,tea_board_registered_planters_2019
+gs-as-bis-008,HALEM TEA ESTATE,ttwd_assam_list
+gs-as-bis-008,Halem Tea Estate,gtac_trustea_atepfo
 gs-as-bis-009,MONABARIE,tea_board_registered_planters_2019
+gs-as-bis-009,Monbarie TE,gtac_trustea_atepfo
 gs-as-bis-010,MIJICAJAN,tea_board_registered_planters_2019
+gs-as-bis-010,Mijicajan Tea Estate,gtac_trustea_atepfo
+gs-as-bis-010,Nijicajan TE,gtac_trustea_atepfo
 gs-as-bis-011,NEWPURUPBARI,tea_board_registered_planters_2019
+gs-as-bis-011,New Purupbari Tea Estate,gtac_trustea_atepfo
 gs-as-bis-012,NIRMALA T.E,tea_board_registered_planters_2019
+gs-as-bis-012,NIRMALA,tea_board_directory_assam
+gs-as-bis-012,NIRMALA TEA ESTATE,ttwd_assam_list
+gs-as-bis-012,Nirmala Tea Estate,gtac_trustea_atepfo
 gs-as-bis-013,NYA GOGRA T.E,tea_board_registered_planters_2019
+gs-as-bis-013,NYA GOGRA,tea_board_directory_assam
+gs-as-bis-013,Nya Gogra Tea Estate,gtac_trustea_atepfo
 gs-as-bis-014,PERTABGHUR TEA ESTATE,tea_board_registered_planters_2019
+gs-as-bis-014,PERTABGHUR,tea_board_directory_assam
+gs-as-bis-014,Pertabghur Tea Estate,gtac_trustea_atepfo
 gs-as-bis-015,TEZALPATTY TEA ESTATE,tea_board_registered_planters_2019
+gs-as-bis-015,TEZALPATTY,tea_board_directory_assam
+gs-as-bis-015,Tezalpatty Tea Estate,gtac_trustea_atepfo
 gs-as-cac-001,SRILA TE,tea_board_registered_planters_2019
+gs-as-cac-001,SRILA,tea_board_directory_assam
+gs-as-cac-001,SRILA TEA ESTATE,ttwd_assam_list
+gs-as-cac-001,SRILA T.E.,gtac_trustea_atepfo
 gs-as-cac-002,SUBONG TEA(PRITHVI TEA CO PVT LTD),tea_board_registered_planters_2019
+gs-as-cac-002,SUBONG,tea_board_directory_assam
 gs-as-cac-003,PATHECHERRA TEA ESTATE,tea_board_registered_planters_2019
+gs-as-cac-003,PATHECHERRA,tea_board_directory_assam
+gs-as-cac-003,Pathecherra TE,gtac_trustea_atepfo
 gs-as-cac-004,PALLORBUND,tea_board_registered_planters_2019
+gs-as-cac-004,Pallorbund,gtac_trustea_atepfo
+gs-as-cac-004,Pallorbond TE,gtac_trustea_atepfo
 gs-as-cac-005,RUKNI TE,tea_board_registered_planters_2019
+gs-as-cac-005,RUKNI,tea_board_directory_assam
+gs-as-cac-005,RUKNI TEA ESTATE,ttwd_assam_list
+gs-as-cac-005,Rukni TE,gtac_trustea_atepfo
 gs-as-cac-006,ROSEKANDY TE,tea_board_registered_planters_2019
+gs-as-cac-006,ROSEKANDY,tea_board_directory_assam
+gs-as-cac-006,Rosekandy,gtac_trustea_atepfo
+gs-as-cac-006,Roskandy TE,gtac_trustea_atepfo
 gs-as-cac-007,RUTTONPORE TE,tea_board_registered_planters_2019
+gs-as-cac-007,RUTTONPORE,tea_board_directory_assam
+gs-as-cac-007,RUTTONPORE TEA ESTATE,ttwd_assam_list
+gs-as-cac-007,Ruttonpore,gtac_trustea_atepfo
+gs-as-cac-007,Ruttanpore TE,gtac_trustea_atepfo
 gs-as-cac-008,RAHMAN NAGAR,tea_board_registered_planters_2019
+gs-as-cac-008,Rahamannagar TE,gtac_trustea_atepfo
 gs-as-cac-009,RAMPORE TE,tea_board_registered_planters_2019
+gs-as-cac-009,RAMPORE,tea_board_directory_assam
+gs-as-cac-009,RAMPORE TEA ESTATE,ttwd_assam_list
+gs-as-cac-009,Rampore,gtac_trustea_atepfo
 gs-as-cac-010,POLOI TE,tea_board_registered_planters_2019
+gs-as-cac-010,POLOI,tea_board_directory_assam
+gs-as-cac-010,POLOI TEA ESTATE,ttwd_assam_list
+gs-as-cac-010,Poloi,gtac_trustea_atepfo
 gs-as-cac-011,URRUNABUND TE,tea_board_registered_planters_2019
+gs-as-cac-011,URRUNABUND,tea_board_directory_assam
+gs-as-cac-011,URRUNABUND TEA ESTATE,ttwd_assam_list
+gs-as-cac-011,Urrunabund Tea Estate,gtac_trustea_atepfo
 gs-as-cac-012,WEST JALINGA TE,tea_board_registered_planters_2019
+gs-as-cac-012,WEST JALINGA,tea_board_directory_assam
+gs-as-cac-012,West Jalanga TE,gtac_trustea_atepfo
 gs-as-cac-013,SILCURI,tea_board_registered_planters_2019
+gs-as-cac-013,SILCOORIE,tea_board_directory_assam
 gs-as-cac-014,HILARA TE,tea_board_registered_planters_2019
+gs-as-cac-014,HILARA,tea_board_directory_assam
+gs-as-cac-014,HILARA TEA ESTATE,ttwd_assam_list
+gs-as-cac-014,Hilara,gtac_trustea_atepfo
 gs-as-cac-015,IRINGMARA TEA ESTATE,tea_board_registered_planters_2019
+gs-as-cac-015,IRINGMARA,tea_board_directory_assam
+gs-as-cac-015,Irongmara TE,gtac_trustea_atepfo
 gs-as-cac-016,INDRAGARH TE,tea_board_registered_planters_2019
+gs-as-cac-016,INDRAGARH,tea_board_directory_assam
+gs-as-cac-016,INDRAGARH T.E.,gtac_trustea_atepfo
 gs-as-cac-017,JATINGA VALLEY TE,tea_board_registered_planters_2019
+gs-as-cac-017,JATINGA VALLEY,tea_board_directory_assam
+gs-as-cac-017,JATINGA VALLEY TEA ESTATE,ttwd_assam_list
 gs-as-cac-018,JELLALPORE TEA ESTATE,tea_board_registered_planters_2019
+gs-as-cac-018,JELLALPORE,tea_board_directory_assam
+gs-as-cac-018,Jellalpore,gtac_trustea_atepfo
 gs-as-cac-019,JHIRIGHAT TE,tea_board_registered_planters_2019
+gs-as-cac-019,JHIRIGHAT,tea_board_directory_assam
+gs-as-cac-019,JHIRIGHAT TEA ESTATE,ttwd_assam_list
+gs-as-cac-019,Jirighat TE,gtac_trustea_atepfo
 gs-as-cac-020,MONIIERKHAL TE,tea_board_registered_planters_2019
+gs-as-cac-020,MONIIERKHAL,tea_board_directory_assam
+gs-as-cac-020,Moniierkhal Tea Estate,gtac_trustea_atepfo
 gs-as-cac-021,HATTICHERRA TE,tea_board_registered_planters_2019
+gs-as-cac-021,HATTICHERRA,tea_board_directory_assam
+gs-as-cac-021,HATTICHERRA TEA ESTATE,ttwd_assam_list
 gs-as-cac-022,DWARBUND TE,tea_board_registered_planters_2019
+gs-as-cac-022,DWARBUND,tea_board_directory_assam
+gs-as-cac-022,DWARBUND TEA ESTATE,ttwd_assam_list
+gs-as-cac-022,Dwarbond TE,gtac_trustea_atepfo
 gs-as-cac-023,DILKHOOSH TE,tea_board_registered_planters_2019
+gs-as-cac-023,DILKHOOSH,tea_board_directory_assam
+gs-as-cac-023,DILKHOOSH TEA ESTATE,ttwd_assam_list
+gs-as-cac-023,Dilkhoos TE,gtac_trustea_atepfo
 gs-as-cac-024,DOOLOOGRAM TE,tea_board_registered_planters_2019
+gs-as-cac-024,DOOLOOGRAM,tea_board_directory_assam
+gs-as-cac-024,Doloogram TE,gtac_trustea_atepfo
 gs-as-cac-025,DOLOO TE,tea_board_registered_planters_2019
+gs-as-cac-025,DOLOO,tea_board_directory_assam
+gs-as-cac-025,DOLOO TEA ESTATE,ttwd_assam_list
+gs-as-cac-025,Dolloo TE,gtac_trustea_atepfo
 gs-as-cac-026,MADOORA TE,tea_board_registered_planters_2019
+gs-as-cac-026,MADOORA,tea_board_directory_assam
+gs-as-cac-026,MADOORA TEA ESTATE,ttwd_assam_list
+gs-as-cac-026,Madoora TE,gtac_trustea_atepfo
 gs-as-cac-027,MARTYCHERRA TE,tea_board_registered_planters_2019
+gs-as-cac-027,MARTYCHERRA,tea_board_directory_assam
+gs-as-cac-027,MARTYCHERRA TEA ESTATE,ttwd_assam_list
+gs-as-cac-027,Martycherra,gtac_trustea_atepfo
 gs-as-cac-028,LARSINGAH TE,tea_board_registered_planters_2019
+gs-as-cac-028,LARSINGAH,tea_board_directory_assam
+gs-as-cac-028,Larsingh TE,gtac_trustea_atepfo
 gs-as-cac-029,LABAC,tea_board_registered_planters_2019
+gs-as-cac-029,LABAC TEA ESTATE,ttwd_assam_list
+gs-as-cac-029,Labac,gtac_trustea_atepfo
 gs-as-cac-030,LAKHIPORE,tea_board_registered_planters_2019
+gs-as-cac-030,Lakhipore TE,gtac_trustea_atepfo
 gs-as-cac-031,KOOMBER TEA ESTATE,tea_board_registered_planters_2019
+gs-as-cac-031,KOOMBER,tea_board_directory_assam
+gs-as-cac-031,Koomber,gtac_trustea_atepfo
 gs-as-cac-032,KAILASHPUR TE,tea_board_registered_planters_2019
+gs-as-cac-032,KAILASHPUR,tea_board_directory_assam
+gs-as-cac-032,KAILASHPUR TEA ESTATE,ttwd_assam_list
 gs-as-cac-033,KALLINECHERRA,tea_board_registered_planters_2019
+gs-as-cac-033,KALLINE CHERRA TEA ESTATE,ttwd_assam_list
+gs-as-cac-033,Kallinecherra,gtac_trustea_atepfo
+gs-as-cac-033,Kalaincherra TE,gtac_trustea_atepfo
 gs-as-cac-034,KALLINE TE,tea_board_registered_planters_2019
+gs-as-cac-034,KALLINE,tea_board_directory_assam
+gs-as-cac-034,KALLINE TEA ESTATE,ttwd_assam_list
+gs-as-cac-034,Kalline,gtac_trustea_atepfo
 gs-as-cac-035,KHOREEL TEA ESTATE,tea_board_registered_planters_2019
+gs-as-cac-035,Khoreel T.E.,gtac_trustea_atepfo
 gs-as-cac-036,BICRAMPORE T.E.,tea_board_registered_planters_2019
+gs-as-cac-036,BICRAMPORE,tea_board_directory_assam
+gs-as-cac-036,BICRAMPORE TEA ESTATE,ttwd_assam_list
+gs-as-cac-036,Bicrampore TE,gtac_trustea_atepfo
 gs-as-cac-037,BINNAKANDY T.E,tea_board_registered_planters_2019
+gs-as-cac-037,BINNAKANDY,tea_board_directory_assam
+gs-as-cac-037,Binnakandhy TE,gtac_trustea_atepfo
 gs-as-cac-038,BOROKAI T.E,tea_board_registered_planters_2019
+gs-as-cac-038,BOROKAI,tea_board_directory_assam
+gs-as-cac-038,BOROKAI TEA ESTATE,ttwd_assam_list
 gs-as-cac-039,BOROJALINGAH T.E.,tea_board_registered_planters_2019
+gs-as-cac-039,BOROJALINGAH,tea_board_directory_assam
+gs-as-cac-039,Borojalingah,gtac_trustea_atepfo
 gs-as-cac-040,BURTOLL T.E,tea_board_registered_planters_2019
+gs-as-cac-040,BURTOLL,tea_board_directory_assam
+gs-as-cac-040,BURTOLL TEA ESTATE,ttwd_assam_list
+gs-as-cac-040,Burtoll,gtac_trustea_atepfo
 gs-as-cac-041,CHANDIGHAT T.E.,tea_board_registered_planters_2019
+gs-as-cac-041,CHANDIGHAT,tea_board_directory_assam
+gs-as-cac-041,CHANDIGHAT TEA ESTATE,ttwd_assam_list
+gs-as-cac-041,Chandighat,gtac_trustea_atepfo
+gs-as-cac-041,GHATIA TE,gtac_trustea_atepfo
 gs-as-cac-042,COOMBERGRAM,tea_board_registered_planters_2019
+gs-as-cac-042,COOMBERGRAM TEA ESTATE,ttwd_assam_list
+gs-as-cac-042,Coombergram,gtac_trustea_atepfo
 gs-as-cac-043,CRAIGPARK T.E.,tea_board_registered_planters_2019
+gs-as-cac-043,CRAIGPARK,tea_board_directory_assam
+gs-as-cac-043,CRAIGPARK TEA ESTATE,ttwd_assam_list
+gs-as-cac-043,Craigpark Tea Estate,gtac_trustea_atepfo
 gs-as-cac-044,DEGUBBER T.E,tea_board_registered_planters_2019
+gs-as-cac-044,DEGUBBER,tea_board_directory_assam
+gs-as-cac-044,Deguber TE,gtac_trustea_atepfo
 gs-as-cac-045,DERBY T.E,tea_board_registered_planters_2019
+gs-as-cac-045,DERBY,tea_board_directory_assam
+gs-as-cac-045,DERBY TEA ESTATE,ttwd_assam_list
+gs-as-cac-045,Derby,gtac_trustea_atepfo
 gs-as-cac-046,DEWAN TE,tea_board_registered_planters_2019
+gs-as-cac-046,DEWAN,tea_board_directory_assam
+gs-as-cac-046,DEWAN TEA ESTATE,ttwd_assam_list
+gs-as-cac-046,Dewan,gtac_trustea_atepfo
 gs-as-cac-047,BENODNAGAR T.E,tea_board_registered_planters_2019
+gs-as-cac-047,BENODO NAGAR,tea_board_directory_assam
+gs-as-cac-047,Benodnagar TE,gtac_trustea_atepfo
 gs-as-cac-048,BHUBANDHAR TEA ESTATE,tea_board_registered_planters_2019
+gs-as-cac-048,BHUBANDHAR,tea_board_directory_assam
+gs-as-cac-048,Bhubandher TE,gtac_trustea_atepfo
 gs-as-cac-049,BHUVANVALLEY,tea_board_registered_planters_2019
+gs-as-cac-049,BHUVAN,tea_board_directory_assam
+gs-as-cac-049,BHUVAN VALLEY TEA ESTATE,ttwd_assam_list
+gs-as-cac-049,Bhubanvalley TE,gtac_trustea_atepfo
 gs-as-cac-050,BAJRANGPUR,tea_board_registered_planters_2019
 gs-as-cac-051,BALACHERRA TE,tea_board_registered_planters_2019
+gs-as-cac-051,BALACHERRA,tea_board_directory_assam
+gs-as-cac-051,Ballacherra TE,gtac_trustea_atepfo
+gs-as-cac-051,KALACHERRA T.E.,gtac_trustea_atepfo
 gs-as-cac-052,ALYNEE & NARAINDHAR,tea_board_registered_planters_2019
+gs-as-cac-052,Alynee & Narayandar,gtac_trustea_atepfo
 gs-as-cac-053,AMRANAGAR TEA ESTATE,tea_board_registered_planters_2019
+gs-as-cac-053,AMRANAGAR,tea_board_directory_assam
+gs-as-cac-053,Amaranagar TE,gtac_trustea_atepfo
 gs-as-cac-054,ARCUTTIPORE TE,tea_board_registered_planters_2019
+gs-as-cac-054,ARCUTTIPORE,tea_board_directory_assam
+gs-as-cac-054,ARCUTTIPORE TEA ESTATE,ttwd_assam_list
+gs-as-cac-054,Arcuttipore,gtac_trustea_atepfo
 gs-as-cha-001,AIDEOBARI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-cha-001,AIDEOBARI,tea_board_directory_assam
+gs-as-cha-001,Aideobarie Tea Estate Pvt. Ltd.,gtac_trustea_atepfo
 gs-as-cha-002,AIDEOPUKHURI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-cha-002,Aideopukhuri TE,gtac_trustea_atepfo
 gs-as-cha-003,BEHUBOR TE,tea_board_registered_planters_2019
+gs-as-cha-003,BEHUBOR,tea_board_directory_assam
+gs-as-cha-003,BEHUBOR (S) TEA ESTATE,ttwd_assam_list
+gs-as-cha-003,Behubor,gtac_trustea_atepfo
 gs-as-cha-004,BEZBARUAH TEA ESTATE,tea_board_registered_planters_2019
+gs-as-cha-004,BEZBARUAH,tea_board_directory_assam
+gs-as-cha-004,Bezboruah TE,gtac_trustea_atepfo
 gs-as-cha-005,BHUYANKHAT,tea_board_registered_planters_2019
+gs-as-cha-005,BHUYANKHAT TEA ESTATE,ttwd_assam_list
+gs-as-cha-005,Bhuyankhat,gtac_trustea_atepfo
+gs-as-cha-005,Bhuyakhat TE,gtac_trustea_atepfo
 gs-as-cha-006,BARASALI TE,tea_board_registered_planters_2019
+gs-as-cha-006,BARASALI,tea_board_directory_assam
+gs-as-cha-006,Borasali TE,gtac_trustea_atepfo
 gs-as-cha-007,BARUAKHAT,tea_board_registered_planters_2019
 gs-as-cha-008,DEEPLING TEA ESTATE,tea_board_registered_planters_2019
+gs-as-cha-008,DEEPLING,tea_board_directory_assam
+gs-as-cha-008,Deepling TE,gtac_trustea_atepfo
 gs-as-cha-009,BORPATRA TEA GARDEN,tea_board_registered_planters_2019
+gs-as-cha-009,BORPATRA,tea_board_directory_assam
+gs-as-cha-009,BORPATRA TEA ESTATE,ttwd_assam_list
+gs-as-cha-009,Borpatra,gtac_trustea_atepfo
 gs-as-cha-010,BORTIMON TE,tea_board_registered_planters_2019
+gs-as-cha-010,BORTIMON,tea_board_directory_assam
+gs-as-cha-010,Bortimon,gtac_trustea_atepfo
+gs-as-cha-010,Bortiman TE,gtac_trustea_atepfo
 gs-as-cha-011,BORHAT TEA ESTATE,tea_board_registered_planters_2019
+gs-as-cha-011,Borhat,gtac_trustea_atepfo
 gs-as-cha-012,CHERIDEO PURBUT T.E,tea_board_registered_planters_2019
+gs-as-cha-012,CHERIDEO PURBUT,tea_board_directory_assam
+gs-as-cha-012,CHERIDEOPURBUT TEA ESTATE,ttwd_assam_list
+gs-as-cha-012,Cherideopurbat TE,gtac_trustea_atepfo
 gs-as-cha-013,BEMOLAPUR,tea_board_registered_planters_2019
+gs-as-cha-013,Bemolapur TE,gtac_trustea_atepfo
 gs-as-cha-014,NAHORHABI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-cha-014,NAHARHABI,tea_board_directory_assam
+gs-as-cha-014,Naharhabi,gtac_trustea_atepfo
 gs-as-cha-015,KHAGORIJAN TE,tea_board_registered_planters_2019
+gs-as-cha-015,KHAGORIJAN,tea_board_directory_assam
+gs-as-cha-015,KHAGORIJAN TEA ESTATE,ttwd_assam_list
+gs-as-cha-015,Khagorijan,gtac_trustea_atepfo
 gs-as-cha-016,KHONA TE,tea_board_registered_planters_2019
+gs-as-cha-016,KHONA,tea_board_directory_assam
+gs-as-cha-016,KHONA TEA ESTATE,ttwd_assam_list
+gs-as-cha-016,Khona,gtac_trustea_atepfo
 gs-as-cha-017,MAJIDPUR TEA GARDEN,tea_board_registered_planters_2019
+gs-as-cha-017,MAJIDPUR B,tea_board_directory_assam
+gs-as-cha-017,MAJIDPUR B TEA GARDEN,tea_board_registered_planters_2019
+gs-as-cha-017,MAJIDPUR 'B' TEA ESTATE,ttwd_assam_list
 gs-as-cha-018,KOLAKATA TEA GARDEN,tea_board_registered_planters_2019
+gs-as-cha-018,KOLAKATA,tea_board_directory_assam
+gs-as-cha-018,KOLAKATA TEA ESTATE,ttwd_assam_list
+gs-as-cha-018,Kalakata TE,gtac_trustea_atepfo
 gs-as-cha-019,LAKILY TEA ESTATE,tea_board_registered_planters_2019
+gs-as-cha-019,LAKILY,tea_board_directory_assam
 gs-as-cha-020,LAKSHMIJAN,tea_board_registered_planters_2019
+gs-as-cha-020,Lakhmijan TE,gtac_trustea_atepfo
 gs-as-cha-021,LUKWAH TE,tea_board_registered_planters_2019
-gs-as-cha-022,MAJIDPUR B TEA GARDEN,tea_board_registered_planters_2019
-gs-as-cha-023,DUBBA,tea_board_registered_planters_2019
-gs-as-cha-024,GHORAJAN,tea_board_registered_planters_2019
-gs-as-cha-024,Ghograjan Tea Estate,pilot_research_202609
-gs-as-cha-025,GUWATING,tea_board_registered_planters_2019
-gs-as-cha-026,"HAJUA-KHOOMTAIE G54, G52 (RC-631)",tea_board_registered_planters_2019
-gs-as-cha-027,HINGRIJAN TEA ESTATE,tea_board_registered_planters_2019
-gs-as-cha-028,HINGRAJAN,tea_board_registered_planters_2019
-gs-as-cha-029,JABOKA TE Q10,tea_board_registered_planters_2019
-gs-as-cha-030,MAJIDPUR (A) PART II TEA ESTATE,tea_board_registered_planters_2019
-gs-as-cha-031,MUTTRAPORE TE Q,tea_board_registered_planters_2019
-gs-as-cha-032,MUKTABARI TEA ESTATE,tea_board_registered_planters_2019
-gs-as-cha-033,NAGAHAT TE,tea_board_registered_planters_2019
-gs-as-cha-034,NAMDANG,tea_board_registered_planters_2019
-gs-as-cha-035,NAPUK TE,tea_board_registered_planters_2019
-gs-as-cha-036,SHREELUXMI TEA ESTATE,tea_board_registered_planters_2019
-gs-as-cha-037,SHANTIPUR,tea_board_registered_planters_2019
-gs-as-cha-038,SARUMATHURA TE,tea_board_registered_planters_2019
-gs-as-cha-039,SALKATHONI,tea_board_registered_planters_2019
-gs-as-cha-040,RATANPUR TE,tea_board_registered_planters_2019
-gs-as-cha-041,RANGCHALLI,tea_board_registered_planters_2019
-gs-as-cha-042,RAIDANG,tea_board_registered_planters_2019
-gs-as-cha-043,RONGBARI,tea_board_registered_planters_2019
-gs-as-cha-044,OUGURIJAN,tea_board_registered_planters_2019
-gs-as-cha-045,SUFFRY TEA ESTATE Q,tea_board_registered_planters_2019
-gs-as-cha-046,SUNDARPUR TEA ESTATE,tea_board_registered_planters_2019
-gs-as-cha-047,SUNTOK TEA ESTATE,tea_board_registered_planters_2019
-gs-as-cha-048,TAIRAI,tea_board_registered_planters_2019
-gs-as-cha-049,SOONITPUR TEA ESTATE,tea_board_registered_planters_2019
-gs-as-cha-050,SONARIE,tea_board_registered_planters_2019
-gs-as-cha-051,TINGALIBAM T.E,tea_board_registered_planters_2019
-gs-as-cha-052,TIMON TE,tea_board_registered_planters_2019
+gs-as-cha-021,LUKWAH,tea_board_directory_assam
+gs-as-cha-021,LUKWAH TEA ESTATE,ttwd_assam_list
+gs-as-cha-021,Lukwah,gtac_trustea_atepfo
+gs-as-cha-022,DUBBA,tea_board_registered_planters_2019
+gs-as-cha-022,DUBBA TEA ESTATE,ttwd_assam_list
+gs-as-cha-022,Dubba,gtac_trustea_atepfo
+gs-as-cha-023,GHORAJAN,tea_board_registered_planters_2019
+gs-as-cha-023,GHORAJAN TEA ESTATE,ttwd_assam_list
+gs-as-cha-023,Ghorajan TE,gtac_trustea_atepfo
+gs-as-cha-024,GUWATING,tea_board_registered_planters_2019
+gs-as-cha-025,"HAJUA-KHOOMTAIE G54, G52 (RC-631)",tea_board_registered_planters_2019
+gs-as-cha-025,HAJUA-KOOMTAIE,tea_board_directory_assam
+gs-as-cha-025,Khoomtaie T.E.,gtac_trustea_atepfo
+gs-as-cha-026,HINGRIJAN TEA ESTATE,tea_board_registered_planters_2019
+gs-as-cha-026,HINGRIJAN,tea_board_directory_assam
+gs-as-cha-026,Hingrijan TE,gtac_trustea_atepfo
+gs-as-cha-027,HINGRAJAN,tea_board_registered_planters_2019
+gs-as-cha-027,Hingrajan TE,gtac_trustea_atepfo
+gs-as-cha-027,Hingarajan Tea Estate,gtac_trustea_atepfo
+gs-as-cha-028,JABOKA TE Q10,tea_board_registered_planters_2019
+gs-as-cha-029,MAJIDPUR (A) PART II TEA ESTATE,tea_board_registered_planters_2019
+gs-as-cha-029,MAJIDPUR(A) PART-II,tea_board_directory_assam
+gs-as-cha-029,Majidpur (A) Part — II TE,gtac_trustea_atepfo
+gs-as-cha-029,MAJIDPUR(B) Part-I T.E.,gtac_trustea_atepfo
+gs-as-cha-030,MUTTRAPORE TE Q,tea_board_registered_planters_2019
+gs-as-cha-030,MUTTRAPORE,tea_board_directory_assam
+gs-as-cha-030,MUTTRAPORE TEA ESTATE,ttwd_assam_list
+gs-as-cha-030,Muttrapore,gtac_trustea_atepfo
+gs-as-cha-031,MUKTABARI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-cha-031,MUKTABARI,tea_board_directory_assam
+gs-as-cha-031,Muktabari Tea Estate,gtac_trustea_atepfo
+gs-as-cha-032,NAGAHAT TE,tea_board_registered_planters_2019
+gs-as-cha-032,NAGAHAT,tea_board_directory_assam
+gs-as-cha-032,NAGAHAT TEA ESTATE,ttwd_assam_list
+gs-as-cha-032,NAGAHAT TEA ESTATE PVT. LTD.,gtac_trustea_atepfo
+gs-as-cha-033,NAMDANG,tea_board_registered_planters_2019
+gs-as-cha-033,NAMDANG TEA ESTATE,ttwd_assam_list
+gs-as-cha-033,Namdang TE,gtac_trustea_atepfo
+gs-as-cha-034,NAPUK TE,tea_board_registered_planters_2019
+gs-as-cha-034,NAPUK,tea_board_directory_assam
+gs-as-cha-034,NAPUK TEA ESTATE,ttwd_assam_list
+gs-as-cha-034,Napuk,gtac_trustea_atepfo
+gs-as-cha-035,SHREELUXMI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-cha-035,SHREELAKHMI,tea_board_directory_assam
+gs-as-cha-036,SHANTIPUR,tea_board_registered_planters_2019
+gs-as-cha-036,Santipur TE,gtac_trustea_atepfo
+gs-as-cha-037,SARUMATHURA TE,tea_board_registered_planters_2019
+gs-as-cha-037,SARUMATHURA,tea_board_directory_assam
+gs-as-cha-037,SARUMATHURA TEA ESTATE,ttwd_assam_list
+gs-as-cha-038,SALKATHONI,tea_board_registered_planters_2019
+gs-as-cha-038,SALKATHONI TEA ESTATE,ttwd_assam_list
+gs-as-cha-038,Salkathoni,gtac_trustea_atepfo
+gs-as-cha-039,RATANPUR TE,tea_board_registered_planters_2019
+gs-as-cha-039,RATANPUR,tea_board_directory_assam
+gs-as-cha-039,RATANPUR TEA ESTATE,ttwd_assam_list
+gs-as-cha-040,RANGCHALLI,tea_board_registered_planters_2019
+gs-as-cha-040,RAIDANG,tea_board_registered_planters_2019
+gs-as-cha-040,RAIDANG TEA ESTATE,ttwd_assam_list
+gs-as-cha-041,RONGBARI,tea_board_registered_planters_2019
+gs-as-cha-042,OUGURIJAN,tea_board_registered_planters_2019
+gs-as-cha-042,OUGURIJAN TEA ESTATE,ttwd_assam_list
+gs-as-cha-042,Ougurrijan TE,gtac_trustea_atepfo
+gs-as-cha-043,SUFFRY TEA ESTATE Q,tea_board_registered_planters_2019
+gs-as-cha-043,SUFFRY,tea_board_directory_assam
+gs-as-cha-043,Suffry,gtac_trustea_atepfo
+gs-as-cha-043,Suffry TE,gtac_trustea_atepfo
+gs-as-cha-044,SUNDARPUR TEA ESTATE,tea_board_registered_planters_2019
+gs-as-cha-044,SUNDARPUR,tea_board_directory_assam
+gs-as-cha-044,Sundarpur,gtac_trustea_atepfo
+gs-as-cha-044,Sundarpur (Gol),gtac_trustea_atepfo
+gs-as-cha-044,Sundorpur TE,gtac_trustea_atepfo
+gs-as-cha-045,SUNTOK TEA ESTATE,tea_board_registered_planters_2019
+gs-as-cha-045,SUNTOK,tea_board_directory_assam
+gs-as-cha-045,Suntok Tea Estate,gtac_trustea_atepfo
+gs-as-cha-046,TAIRAI,tea_board_registered_planters_2019
+gs-as-cha-046,TAIRAI TEA ESTATE,ttwd_assam_list
+gs-as-cha-046,Tairai TE,gtac_trustea_atepfo
+gs-as-cha-047,SOONITPUR TEA ESTATE,tea_board_registered_planters_2019
+gs-as-cha-047,SOONITPUR,tea_board_directory_assam
+gs-as-cha-048,SONARIE,tea_board_registered_planters_2019
+gs-as-cha-048,Sonarie,gtac_trustea_atepfo
+gs-as-cha-048,Sonari TE,gtac_trustea_atepfo
+gs-as-cha-049,TINGALIBAM T.E,tea_board_registered_planters_2019
+gs-as-cha-049,TINGALIBAM TEA ESTATE,ttwd_assam_list
+gs-as-cha-049,TINGALIBAM TEA ESTATE,gtac_trustea_atepfo
+gs-as-cha-050,TIMON TE,tea_board_registered_planters_2019
+gs-as-cha-050,TIMON,tea_board_directory_assam
+gs-as-cha-050,TIMON TEA ESTATE,ttwd_assam_list
+gs-as-cha-050,Timon,gtac_trustea_atepfo
 gs-as-dar-001,TONGANI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dar-001,TONGANI,tea_board_directory_assam
+gs-as-dar-001,Tongani Tea Estate,gtac_trustea_atepfo
 gs-as-dar-002,CHIKONMATI,tea_board_registered_planters_2019
+gs-as-dar-002,CHIKONMATI TEA ESTATE,ttwd_assam_list
+gs-as-dar-002,CHIKONMATI TE,gtac_trustea_atepfo
 gs-as-dar-003,BARGARA,tea_board_registered_planters_2019
+gs-as-dar-003,BARGARA TEA ESTATE,ttwd_assam_list
+gs-as-dar-003,Bargara Tea Estate,gtac_trustea_atepfo
 gs-as-dhu-001,CHOIBARI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dhu-001,CHOIBARI,tea_board_directory_assam
+gs-as-dhu-001,Choibari,gtac_trustea_atepfo
 gs-as-dhu-002,CHAPAR,tea_board_registered_planters_2019
+gs-as-dhu-002,Chapar TE,gtac_trustea_atepfo
 gs-as-dhu-003,KRISHNAKALI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dhu-003,KRISHNA KALI TEA ESTATE,ttwd_assam_list
+gs-as-dhu-003,Krishnakali TE,gtac_trustea_atepfo
 gs-as-dib-001,"MOHMORA UNIT-II, DEKHARI TEA ESTATE, C/O MAYUR PLANTATION",tea_board_registered_planters_2019
 gs-as-dib-002,KORANGANI,tea_board_registered_planters_2019
+gs-as-dib-002,KORANGANI TEA ESTATE,ttwd_assam_list
+gs-as-dib-002,Korangani Tea Estate,gtac_trustea_atepfo
 gs-as-dib-003,LAHOALBARI,tea_board_registered_planters_2019
 gs-as-dib-004,LENGRAI,tea_board_registered_planters_2019
+gs-as-dib-004,LENGRAI TEA ESTATE,ttwd_assam_list
+gs-as-dib-004,Lengrai Tea Estate,gtac_trustea_atepfo
 gs-as-dib-005,LEPETKATTA,tea_board_registered_planters_2019
+gs-as-dib-005,Lepetkatta Tea Estate,gtac_trustea_atepfo
 gs-as-dib-006,MAHABIR,tea_board_registered_planters_2019
+gs-as-dib-006,MAHABIR TEA ESTATE,ttwd_assam_list
+gs-as-dib-006,Mahabir Tea Estate.,gtac_trustea_atepfo
 gs-as-dib-007,MAIJAN T E,tea_board_registered_planters_2019
+gs-as-dib-007,"MAIJAN,NAGAHOOLIE",tea_board_directory_assam
+gs-as-dib-007,MAIJAN TEA ESTATE,ttwd_assam_list
+gs-as-dib-007,Maijan Tea Estate,gtac_trustea_atepfo
 gs-as-dib-008,MANABARI,tea_board_registered_planters_2019
+gs-as-dib-008,Mannabari T.E.,gtac_trustea_atepfo
 gs-as-dib-009,MAUD TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-009,MAUD,tea_board_directory_assam
+gs-as-dib-009,Maud Tea Estate,gtac_trustea_atepfo
 gs-as-dib-010,MADHUTING TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-010,MADHUTING,tea_board_directory_assam
+gs-as-dib-010,Madhuting T.E.,gtac_trustea_atepfo
 gs-as-dib-011,MADHUBAN,tea_board_registered_planters_2019
+gs-as-dib-011,MADHUBAN TEA ESTATE,ttwd_assam_list
+gs-as-dib-011,Madhuban Tea Estate,gtac_trustea_atepfo
+gs-as-dib-011,Madhubon TE,gtac_trustea_atepfo
 gs-as-dib-012,MAHABIRBARI,tea_board_registered_planters_2019
+gs-as-dib-012,Mohabirbari TE,gtac_trustea_atepfo
 gs-as-dib-013,MANCOTTA,tea_board_registered_planters_2019
+gs-as-dib-013,MANCOTTA TEA ESTATE,ttwd_assam_list
+gs-as-dib-013,Mancotta TE,gtac_trustea_atepfo
 gs-as-dib-014,MADARKHAT,tea_board_registered_planters_2019
+gs-as-dib-014,MADARKHAT TEA ESTATE,ttwd_assam_list
+gs-as-dib-014,Madarkhat Tea Estate,gtac_trustea_atepfo
 gs-as-dib-015,KHOWANG,tea_board_registered_planters_2019
+gs-as-dib-015,KHOWANG TEA ESTATE,ttwd_assam_list
+gs-as-dib-015,Khowang Tea Estate,gtac_trustea_atepfo
 gs-as-dib-016,KHARJAN TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-016,KHARJAN,tea_board_directory_assam
+gs-as-dib-016,Kharjan Tea Estate,gtac_trustea_atepfo
 gs-as-dib-017,KHANIKAR,tea_board_registered_planters_2019
 gs-as-dib-018,KAMAKHYA CHA BAGICHA,tea_board_registered_planters_2019
 gs-as-dib-019,KENDUGURI,tea_board_registered_planters_2019
+gs-as-dib-019,KENDUGURI TEA ESTATE,ttwd_assam_list
+gs-as-dib-019,Kenduguri Tea Estate,gtac_trustea_atepfo
 gs-as-dib-020,TRIVENI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-020,Triveni T.E.,gtac_trustea_atepfo
 gs-as-dib-021,KAILASHPUR TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-021,KAILASHPUR,tea_board_directory_assam
+gs-as-dib-021,Kailashpur TE,gtac_trustea_atepfo
 gs-as-dib-022,KALIAPANI,tea_board_registered_planters_2019
 gs-as-dib-022,Kaliapani Tea Estate,pilot_research_202609
+gs-as-dib-022,Kaliapani Tea Estate,gtac_trustea_atepfo
 gs-as-dib-023,PRAKASH PRATISTHAN TEA ESTATE,tea_board_registered_planters_2019
 gs-as-dib-024,HELENBARI TEA ESTATE,tea_board_registered_planters_2019
 gs-as-dib-025,KATHALGURI,tea_board_registered_planters_2019
+gs-as-dib-025,KATHALGURI TEA ESTATE,ttwd_assam_list
+gs-as-dib-025,Kathalguri T.E.,gtac_trustea_atepfo
 gs-as-dib-026,KANJIBARI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-026,KANJIBARI,tea_board_directory_assam
 gs-as-dib-027,CHOWDUNG TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-027,CHOWDUNG,tea_board_directory_assam
+gs-as-dib-027,Chowdang TE,gtac_trustea_atepfo
 gs-as-dib-028,CHUBWA TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-028,CHUBWA,tea_board_directory_assam
+gs-as-dib-028,Chubwa Tea Estate,gtac_trustea_atepfo
 gs-as-dib-029,DESAM TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-030,ESSEL BIO RESEARCH PLANTATION (DEKHARI),tea_board_registered_planters_2019
-gs-as-dib-031,BIJLI BARI TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-032,BORBOROOAH TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-033,BIPINBAG TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-034,BHAGATRAM TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-035,BALIMARA TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-036,BAUGHPARA,tea_board_registered_planters_2019
-gs-as-dib-037,BALIJAN(H) TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-038,BASMATIA TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-039,BARBARI TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-040,BASANTIBARI TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-041,BALIJAN NORTH TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-042,MAYAJAN TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-043,BHAJONI TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-044,BHAMUN TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-045,BHARTIA TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-046,AGARWAL,tea_board_registered_planters_2019
-gs-as-dib-047,AHMEDY TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-048,ALIMUR PLANT PVT LTD,tea_board_registered_planters_2019
-gs-as-dib-049,ACHABAM A,tea_board_registered_planters_2019
-gs-as-dib-050,MEGHA,tea_board_registered_planters_2019
-gs-as-dib-051,ARUNSHREE TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-052,ASITPUR TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-053,APARNA TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-054,AMULYABARI TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-054,Amulyabari Tea Estate,pilot_research_202609
-gs-as-dib-055,AMULGURI,tea_board_registered_planters_2019
-gs-as-dib-055,Amulguri Tea Estate,pilot_research_202609
-gs-as-dib-056,SHALMARI,tea_board_registered_planters_2019
-gs-as-dib-056,Shalmari Tea Estate,pilot_research_202609
-gs-as-dib-057,SHYAMMURTI,tea_board_registered_planters_2019
-gs-as-dib-058,TODI,tea_board_registered_planters_2019
-gs-as-dib-059,SEALKOTEE TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-060,SESSA K,tea_board_registered_planters_2019
-gs-as-dib-061,SEPON TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-062,SATKARTAR,tea_board_registered_planters_2019
-gs-as-dib-063,SAINAGAR,tea_board_registered_planters_2019
-gs-as-dib-064,SATYANARAYAN TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-064,Satyanarayan Tea Estate,pilot_research_202609
-gs-as-dib-065,SATISPUR,tea_board_registered_planters_2019
-gs-as-dib-065,Satispur Tea Estate,pilot_research_202609
-gs-as-dib-066,SAROJINI TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-066,Sarojini Tea Estate,pilot_research_202609
-gs-as-dib-067,SINGLIJAN K,tea_board_registered_planters_2019
-gs-as-dib-068,ZALONI,tea_board_registered_planters_2019
-gs-as-dib-069,HATIGARH TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-070,UMATARA,tea_board_registered_planters_2019
-gs-as-dib-071,SHREE GANGA TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-072,UDALGURI TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-072,Udalguri Tea Estate,pilot_research_202609
+gs-as-dib-029,DESAM,tea_board_directory_assam
+gs-as-dib-029,Desam Tea Estate,gtac_trustea_atepfo
+gs-as-dib-030,BIJLI BARI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-030,BIJLI BARI,tea_board_directory_assam
+gs-as-dib-030,BIJLIBARI TEA ESTATE,ttwd_assam_list
+gs-as-dib-030,Bijlibari Tea Estate,gtac_trustea_atepfo
+gs-as-dib-031,BORBOROOAH TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-031,BORBOROOAH,tea_board_directory_assam
+gs-as-dib-031,Borborooah Tea Estate,gtac_trustea_atepfo
+gs-as-dib-032,BIPINBAG TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-032,BIPINBAG,tea_board_directory_assam
+gs-as-dib-032,Bipinbag T.E.,gtac_trustea_atepfo
+gs-as-dib-032,Bipinbagh TE,gtac_trustea_atepfo
+gs-as-dib-033,BHAGATRAM TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-033,BHAGATRAM,tea_board_directory_assam
+gs-as-dib-034,BALIMARA TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-034,BALIMARA,tea_board_directory_assam
+gs-as-dib-034,Balimora T.E.,gtac_trustea_atepfo
+gs-as-dib-035,BAUGHPARA,tea_board_registered_planters_2019
+gs-as-dib-035,BAUGHPARA TEA ESTATE,ttwd_assam_list
+gs-as-dib-035,Baughpara TE,gtac_trustea_atepfo
+gs-as-dib-036,BALIJAN(H) TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-036,BALIJAN(H),tea_board_directory_assam
+gs-as-dib-036,BALIJAN TEA ESTATE (H),ttwd_assam_list
+gs-as-dib-036,Balijan Tea Estate,gtac_trustea_atepfo
+gs-as-dib-037,BASMATIA TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-037,BASMATIA,tea_board_directory_assam
+gs-as-dib-037,Basmatia Tea Estate,gtac_trustea_atepfo
+gs-as-dib-037,Basmotia TE,gtac_trustea_atepfo
+gs-as-dib-038,BARBARI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-038,BARBARI,tea_board_directory_assam
+gs-as-dib-038,Barbari TE,gtac_trustea_atepfo
+gs-as-dib-039,BASANTIBARI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-039,BASANTIBARI,tea_board_directory_assam
+gs-as-dib-039,Basantibari TE,gtac_trustea_atepfo
+gs-as-dib-040,BALIJAN NORTH TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-040,BALIJAN NORTH,tea_board_directory_assam
+gs-as-dib-040,Balijan North Tea Estate,gtac_trustea_atepfo
+gs-as-dib-041,MAYAJAN TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-041,Mayajan TE,gtac_trustea_atepfo
+gs-as-dib-042,BHAJONI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-042,BHAJONI,tea_board_directory_assam
+gs-as-dib-043,BHAMUN TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-043,BHAMUN,tea_board_directory_assam
+gs-as-dib-043,Bhamun TE,gtac_trustea_atepfo
+gs-as-dib-044,BHARTIA TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-044,BHARTIA,tea_board_directory_assam
+gs-as-dib-044,Bharatia TE,gtac_trustea_atepfo
+gs-as-dib-045,AGARWAL,tea_board_registered_planters_2019
+gs-as-dib-045,AGARWAL TEA ESTATE,ttwd_assam_list
+gs-as-dib-046,AHMEDY TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-046,AHMEDY,tea_board_directory_assam
+gs-as-dib-046,Ahmedy TE,gtac_trustea_atepfo
+gs-as-dib-047,ALIMUR PLANT PVT LTD,tea_board_registered_planters_2019
+gs-as-dib-047,ALIMUR,tea_board_directory_assam
+gs-as-dib-048,ACHABAM A,tea_board_registered_planters_2019
+gs-as-dib-048,ACHABAM TEA ESTATE,ttwd_assam_list
+gs-as-dib-048,Achabam Tea Estate,gtac_trustea_atepfo
+gs-as-dib-049,MEGHA,tea_board_registered_planters_2019
+gs-as-dib-050,ARUNSHREE TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-050,ARUNSHREE,tea_board_directory_assam
+gs-as-dib-050,Arunshree TE,gtac_trustea_atepfo
+gs-as-dib-051,ASITPUR TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-051,ASITPUR,tea_board_directory_assam
+gs-as-dib-051,Asitpur T.E.,gtac_trustea_atepfo
+gs-as-dib-051,Ashitpur TE,gtac_trustea_atepfo
+gs-as-dib-052,APARNA TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-052,APARNA,tea_board_directory_assam
+gs-as-dib-052,Aparna TE,gtac_trustea_atepfo
+gs-as-dib-053,AMULYABARI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-053,AMULYABARI,tea_board_directory_assam
+gs-as-dib-053,Amulyabari Tea Estate,pilot_research_202609
+gs-as-dib-053,Amulyabari Tea Estate,gtac_trustea_atepfo
+gs-as-dib-054,AMULGURI,tea_board_registered_planters_2019
+gs-as-dib-054,AMULGURI TEA ESTATE,ttwd_assam_list
+gs-as-dib-054,Amulguri Tea Estate,pilot_research_202609
+gs-as-dib-054,Amulguri Tea Estate,gtac_trustea_atepfo
+gs-as-dib-055,SHALMARI,tea_board_registered_planters_2019
+gs-as-dib-055,SHALMARI TEA ESTATE,ttwd_assam_list
+gs-as-dib-055,Shalmari Tea Estate,pilot_research_202609
+gs-as-dib-055,Shalmari Tea Estate,gtac_trustea_atepfo
+gs-as-dib-056,SHYAMMURTI,tea_board_registered_planters_2019
+gs-as-dib-056,Syammurti TE,gtac_trustea_atepfo
+gs-as-dib-057,TODI,tea_board_registered_planters_2019
+gs-as-dib-057,TODI TEA ESTATE,ttwd_assam_list
+gs-as-dib-057,Todi TE,gtac_trustea_atepfo
+gs-as-dib-058,SEALKOTEE TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-058,SEALKOTEE,tea_board_directory_assam
+gs-as-dib-059,SESSA K,tea_board_registered_planters_2019
+gs-as-dib-059,SESSA TEA ESTATE,ttwd_assam_list
+gs-as-dib-059,Sessa Tea Estate,gtac_trustea_atepfo
+gs-as-dib-060,SEPON TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-060,SEPON,tea_board_directory_assam
+gs-as-dib-060,Sepon Tea Estate,gtac_trustea_atepfo
+gs-as-dib-061,SATKARTAR,tea_board_registered_planters_2019
+gs-as-dib-061,Satkarter TE,gtac_trustea_atepfo
+gs-as-dib-062,SAINAGAR,tea_board_registered_planters_2019
+gs-as-dib-062,SAINAGAR TEA ESTATE,ttwd_assam_list
+gs-as-dib-062,Sainagar Tea Estate,gtac_trustea_atepfo
+gs-as-dib-063,SATYANARAYAN TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-063,SATYANARAYAN,tea_board_directory_assam
+gs-as-dib-063,Satyanarayan Tea Estate,pilot_research_202609
+gs-as-dib-063,Satyanarayan Tea Estate,gtac_trustea_atepfo
+gs-as-dib-063,Satyanarayana T.E.,gtac_trustea_atepfo
+gs-as-dib-064,SATISPUR,tea_board_registered_planters_2019
+gs-as-dib-064,Satispur Tea Estate,pilot_research_202609
+gs-as-dib-064,Satispur Tea Estate,gtac_trustea_atepfo
+gs-as-dib-065,SAROJINI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-065,SAROJNI,tea_board_directory_assam
+gs-as-dib-065,Sarojini Tea Estate,pilot_research_202609
+gs-as-dib-065,Sarojini Tea Estate,gtac_trustea_atepfo
+gs-as-dib-066,SINGLIJAN K,tea_board_registered_planters_2019
+gs-as-dib-066,SINGLIJAN TEA ESTATE,ttwd_assam_list
+gs-as-dib-066,SINGLIJAN TE,gtac_trustea_atepfo
+gs-as-dib-067,ZALONI,tea_board_registered_planters_2019
+gs-as-dib-067,ZALONI TEA ESTATE,ttwd_assam_list
+gs-as-dib-067,Zaloni Tea Estate,gtac_trustea_atepfo
+gs-as-dib-068,HATIGARH TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-068,HATIGOR,tea_board_directory_assam
+gs-as-dib-068,Hatigarh T.E.,gtac_trustea_atepfo
+gs-as-dib-068,Hatigorh TE,gtac_trustea_atepfo
+gs-as-dib-069,UMATARA,tea_board_registered_planters_2019
+gs-as-dib-069,UMATARA TEA ESTATE,ttwd_assam_list
+gs-as-dib-069,Umatara Tea Estate,gtac_trustea_atepfo
+gs-as-dib-070,SHREE GANGA TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-071,UDALGURI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-071,UDALGURI,tea_board_directory_assam
+gs-as-dib-071,Udalguri Tea Estate,pilot_research_202609
+gs-as-dib-071,Udalguri Tea Estate,gtac_trustea_atepfo
+gs-as-dib-072,PARBATIPUR,tea_board_registered_planters_2019
+gs-as-dib-072,PARBATIPUR TEA ESTATE (P),ttwd_assam_list
+gs-as-dib-072,PARBATIPUR TEA ESTATE,gtac_trustea_atepfo
+gs-as-dib-072,Parbotipur TE,gtac_trustea_atepfo
 gs-as-dib-073,PARBATIPUR,tea_board_registered_planters_2019
-gs-as-dib-074,PARBATIPUR,tea_board_registered_planters_2019
-gs-as-dib-075,PHUKENBARI,tea_board_registered_planters_2019
-gs-as-dib-075,Phukanbari Tea Estate,pilot_research_202609
-gs-as-dib-076,PIPRATOLY TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-076,Pipratoli Tea Estate,pilot_research_202609
-gs-as-dib-077,RUNGLITING,tea_board_registered_planters_2019
-gs-as-dib-078,PURSOTTAM,tea_board_registered_planters_2019
-gs-as-dib-079,RADHESHYAM TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-080,RAJAH ALLI,tea_board_registered_planters_2019
-gs-as-dib-081,RAMJI MOHAN,tea_board_registered_planters_2019
-gs-as-dib-082,RAJGARH,tea_board_registered_planters_2019
-gs-as-dib-083,NAHORKUTIA A,tea_board_registered_planters_2019
-gs-as-dib-084,NAMROOP,tea_board_registered_planters_2019
-gs-as-dib-085,NANDANBAN TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-086,NAHORTOLI T.E,tea_board_registered_planters_2019
-gs-as-dib-087,MUKUL,tea_board_registered_planters_2019
-gs-as-dib-088,MULCHANDBAG,tea_board_registered_planters_2019
-gs-as-dib-089,NILMONI,tea_board_registered_planters_2019
-gs-as-dib-090,MANOJKUNJ TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-091,NUDWA T.E,tea_board_registered_planters_2019
-gs-as-dib-092,NEW PARBOTIPUR,tea_board_registered_planters_2019
-gs-as-dib-093,NEW SADASIVA,tea_board_registered_planters_2019
-gs-as-dib-094,HIMALAYA TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-095,HUKANPUKRI TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-096,IDA TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-097,MORAN,tea_board_registered_planters_2019
-gs-as-dib-098,MOTHOLA,tea_board_registered_planters_2019
-gs-as-dib-098,Mothola Tea Estate,pilot_research_202609
-gs-as-dib-099,MOHUNBAREE,tea_board_registered_planters_2019
-gs-as-dib-100,JOONKTOLLEE TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-101,JALANNAGAR,tea_board_registered_planters_2019
-gs-as-dib-102,JALANNAGAR SOUTH,tea_board_registered_planters_2019
-gs-as-dib-103,HATIJAN TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-104,HATKHOLA TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-105,HALMARI TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-105,Shalmari Tea Estate,pilot_research_202609
-gs-as-dib-106,HAZELBANK TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-107,HARISHPUR TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-108,GONESHBARI TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-108,Goneshbari Tea Estate,pilot_research_202609
-gs-as-dib-109,GREENWOOD TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-110,GITANAGAR TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-111,GHOORONIA TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-111,Ghooronia Tea Estate,pilot_research_202609
-gs-as-dib-112,GHOGRAJAN TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-112,Ghograjan Tea Estate,pilot_research_202609
-gs-as-dib-113,ETHELWOLD TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-114,DOOLIA TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-115,OUPHULIA,tea_board_registered_planters_2019
-gs-as-dib-116,DULIABAM TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-117,DURGAPUR TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-117,Durgapur Tea Estate,pilot_research_202609
-gs-as-dib-118,DILLI TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-119,DIROIBAM TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-120,DIRAI TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-121,DINJOYE AND MAHABIRBARI TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-122,DIRIAL TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-123,TINKHONG TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-124,TELOIJAN,tea_board_registered_planters_2019
-gs-as-dib-125,THANAI TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-126,LONGBOI,tea_board_registered_planters_2019
-gs-as-dib-126,Longboi Tea Estate,pilot_research_202609
-gs-as-dib-127,SOURABH A/F,tea_board_registered_planters_2019
-gs-as-dib-128,TAMULBARI TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-129,TARINIPUR TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-130,SURAJ TEA ESTATE,tea_board_registered_planters_2019
-gs-as-dib-131,SURABHI PLANTATIONS,tea_board_registered_planters_2019
-gs-as-dib-132,SURESHNAGAR TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-073,PARBATIPUR TEA ESTATE (P),ttwd_assam_list
+gs-as-dib-074,PHUKENBARI,tea_board_registered_planters_2019
+gs-as-dib-074,PHUKENBARI TEA ESTATE,ttwd_assam_list
+gs-as-dib-074,Phukanbari Tea Estate,pilot_research_202609
+gs-as-dib-074,Phukanbari Tea Estate,gtac_trustea_atepfo
+gs-as-dib-074,Phukonbari TE,gtac_trustea_atepfo
+gs-as-dib-075,PIPRATOLY TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-075,PIPRATOLY,tea_board_directory_assam
+gs-as-dib-075,Pipratoli Tea Estate,pilot_research_202609
+gs-as-dib-075,Pipratoli Tea Estate,gtac_trustea_atepfo
+gs-as-dib-076,RUNGLITING,tea_board_registered_planters_2019
+gs-as-dib-076,RUNGLITING TEA ESTATE,ttwd_assam_list
+gs-as-dib-076,Rungliting Tea Estate,gtac_trustea_atepfo
+gs-as-dib-077,PURSOTTAM,tea_board_registered_planters_2019
+gs-as-dib-077,Purshottam TE,gtac_trustea_atepfo
+gs-as-dib-078,RADHESHYAM TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-078,RADHESHYAM,tea_board_directory_assam
+gs-as-dib-079,RAJAH ALLI,tea_board_registered_planters_2019
+gs-as-dib-079,Rajah Alli Tea Estate,gtac_trustea_atepfo
+gs-as-dib-079,Raja Ali TE,gtac_trustea_atepfo
+gs-as-dib-080,RAMJI MOHAN,tea_board_registered_planters_2019
+gs-as-dib-080,RAMJIMOHAN TEA ESTATE,ttwd_assam_list
+gs-as-dib-080,Ramjimohan TE,gtac_trustea_atepfo
+gs-as-dib-081,RAJGARH,tea_board_registered_planters_2019
+gs-as-dib-081,RAJGARH TEA ESTATE,ttwd_assam_list
+gs-as-dib-081,Rajgarh Tea Estate,gtac_trustea_atepfo
+gs-as-dib-082,NAHORKUTIA A,tea_board_registered_planters_2019
+gs-as-dib-082,NAHORKUTIA,tea_board_directory_assam
+gs-as-dib-082,Nahorkutia Tea Estate,gtac_trustea_atepfo
+gs-as-dib-083,NAMROOP,tea_board_registered_planters_2019
+gs-as-dib-083,Namroop Tea Estate,gtac_trustea_atepfo
+gs-as-dib-084,NANDANBAN TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-084,NANDANBAN,tea_board_directory_assam
+gs-as-dib-084,Nandanban TE,gtac_trustea_atepfo
+gs-as-dib-085,NAHORTOLI T.E,tea_board_registered_planters_2019
+gs-as-dib-085,NAHORTOLI,tea_board_directory_assam
+gs-as-dib-085,NAHORTOLI TEA ESTATE,ttwd_assam_list
+gs-as-dib-085,Nahortoli Tea Estate,gtac_trustea_atepfo
+gs-as-dib-086,MUKUL,tea_board_registered_planters_2019
+gs-as-dib-086,MUKUL TEA ESTATE,ttwd_assam_list
+gs-as-dib-086,Mukul TE,gtac_trustea_atepfo
+gs-as-dib-087,MULCHANDBAG,tea_board_registered_planters_2019
+gs-as-dib-087,MULCHANDBAG TEA ESTATE,ttwd_assam_list
+gs-as-dib-087,MULCHANDBAG TEA ESTATE,gtac_trustea_atepfo
+gs-as-dib-087,Mulchandbagh TE,gtac_trustea_atepfo
+gs-as-dib-088,NILMONI,tea_board_registered_planters_2019
+gs-as-dib-088,NILMONI TEA ESTATE,ttwd_assam_list
+gs-as-dib-088,NILMONI TE,gtac_trustea_atepfo
+gs-as-dib-089,MANOJKUNJ TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-089,Manoj Kunja T.E.,gtac_trustea_atepfo
+gs-as-dib-090,NUDWA T.E,tea_board_registered_planters_2019
+gs-as-dib-090,NUDWA,tea_board_directory_assam
+gs-as-dib-090,NUDWA TEA ESTATE,ttwd_assam_list
+gs-as-dib-090,Nudwa Tea Estate,gtac_trustea_atepfo
+gs-as-dib-091,NEW PARBOTIPUR,tea_board_registered_planters_2019
+gs-as-dib-092,NEW SADASIVA,tea_board_registered_planters_2019
+gs-as-dib-092,NEW SADASIVA TEA ESTATE,ttwd_assam_list
+gs-as-dib-092,New Sadasiva TE,gtac_trustea_atepfo
+gs-as-dib-093,HIMALAYA TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-093,HIMALAYA,tea_board_directory_assam
+gs-as-dib-094,HUKANPUKRI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-094,HUKANPUKRI,tea_board_directory_assam
+gs-as-dib-094,Hukanpukhri TE,gtac_trustea_atepfo
+gs-as-dib-095,IDA TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-095,IDA,tea_board_directory_assam
+gs-as-dib-095,Ida TE,gtac_trustea_atepfo
+gs-as-dib-096,MORAN,tea_board_registered_planters_2019
+gs-as-dib-096,MORAN TEA ESTATE,ttwd_assam_list
+gs-as-dib-096,Moran Tea Estate,gtac_trustea_atepfo
+gs-as-dib-097,MOTHOLA,tea_board_registered_planters_2019
+gs-as-dib-097,MOTHOLA (NEW) TEA ESTATE,ttwd_assam_list
+gs-as-dib-097,Mothola Tea Estate,pilot_research_202609
+gs-as-dib-097,Mothola Tea Estate,gtac_trustea_atepfo
+gs-as-dib-098,MOHUNBAREE,tea_board_registered_planters_2019
+gs-as-dib-098,MOHUNBAREE TEA FACTORY,gtac_trustea_atepfo
+gs-as-dib-099,JOONKTOLLEE TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-100,JALANNAGAR,tea_board_registered_planters_2019
+gs-as-dib-100,JALAN NAGAR TEA ESTATE,ttwd_assam_list
+gs-as-dib-101,JALANNAGAR SOUTH,tea_board_registered_planters_2019
+gs-as-dib-101,Jalannagar (South) T.E.,gtac_trustea_atepfo
+gs-as-dib-101,Jalan Nagar South TE,gtac_trustea_atepfo
+gs-as-dib-102,HATIJAN TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-102,HATIJAN,tea_board_directory_assam
+gs-as-dib-102,Hatijan Tea Estate,gtac_trustea_atepfo
+gs-as-dib-103,HATKHOLA TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-103,HATKHOLA,tea_board_directory_assam
+gs-as-dib-103,Hatkhola TE,gtac_trustea_atepfo
+gs-as-dib-104,HALMARI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-104,HALMARI,tea_board_directory_assam
+gs-as-dib-104,Halmari Tea Estate,gtac_trustea_atepfo
+gs-as-dib-105,HAZELBANK TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-105,HAZELBANK,tea_board_directory_assam
+gs-as-dib-105,Hazelbank Tea Estate,gtac_trustea_atepfo
+gs-as-dib-106,HARISHPUR TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-106,HARISHPUR,tea_board_directory_assam
+gs-as-dib-106,Harishpur T.E.,gtac_trustea_atepfo
+gs-as-dib-107,GONESHBARI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-107,GONESHBARI,tea_board_directory_assam
+gs-as-dib-107,Goneshbari Tea Estate,pilot_research_202609
+gs-as-dib-107,Goneshbari Tea Estate,gtac_trustea_atepfo
+gs-as-dib-108,GREENWOOD TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-108,GREENWOOD,tea_board_directory_assam
+gs-as-dib-108,Greenwood Tea Estate,gtac_trustea_atepfo
+gs-as-dib-109,GITANAGAR TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-109,GITANAGAR,tea_board_directory_assam
+gs-as-dib-109,Gitanagar TE,gtac_trustea_atepfo
+gs-as-dib-110,GHOORONIA TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-110,GHOORONIA,tea_board_directory_assam
+gs-as-dib-110,Ghooronia Tea Estate,pilot_research_202609
+gs-as-dib-110,Ghooronia Tea Estate,gtac_trustea_atepfo
+gs-as-dib-111,GHOGRAJAN TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-111,GHORAJAN,tea_board_directory_assam
+gs-as-dib-111,Ghograjan Tea Estate,pilot_research_202609
+gs-as-dib-111,Ghograjan Tea Estate,gtac_trustea_atepfo
+gs-as-dib-112,ETHELWOLD TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-112,ETHELWOLD T.E.,tea_board_directory_assam
+gs-as-dib-112,Ethelwold Tea Estate,gtac_trustea_atepfo
+gs-as-dib-112,Ethelwood T.E.,gtac_trustea_atepfo
+gs-as-dib-112,Ethelworld TE,gtac_trustea_atepfo
+gs-as-dib-113,DOOLIA TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-113,DOOLIA,tea_board_directory_assam
+gs-as-dib-113,DOOLIA(H) TEA ESTATE,ttwd_assam_list
+gs-as-dib-114,OUPHULIA,tea_board_registered_planters_2019
+gs-as-dib-114,OUPHULIA TEA ESTATE,ttwd_assam_list
+gs-as-dib-114,Ouphulia Tea Estate,gtac_trustea_atepfo
+gs-as-dib-114,Outhulia TE,gtac_trustea_atepfo
+gs-as-dib-115,DULIABAM TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-115,DULIABAM,tea_board_directory_assam
+gs-as-dib-115,Duliabam Tea Estate,gtac_trustea_atepfo
+gs-as-dib-116,DURGAPUR TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-116,DURGAPUR,tea_board_directory_assam
+gs-as-dib-116,Durgapur Tea Estate,pilot_research_202609
+gs-as-dib-116,Durgapur Tea Estate,gtac_trustea_atepfo
+gs-as-dib-117,DILLI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-117,DILLI,tea_board_directory_assam
+gs-as-dib-117,Dilli Tea Estate,gtac_trustea_atepfo
+gs-as-dib-118,DIROIBAM TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-118,DIROIBAM,tea_board_directory_assam
+gs-as-dib-118,Diroibam Tea Estate,gtac_trustea_atepfo
+gs-as-dib-119,DIRAI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-119,DIRAI,tea_board_directory_assam
+gs-as-dib-119,Dirai Tea Estate,gtac_trustea_atepfo
+gs-as-dib-119,Dirpai T.E.,gtac_trustea_atepfo
+gs-as-dib-120,DINJOYE AND MAHABIRBARI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-121,DIRIAL TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-121,DIRIAL,tea_board_directory_assam
+gs-as-dib-121,Dirial Tea Estate,gtac_trustea_atepfo
+gs-as-dib-122,TINKHONG TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-122,TINKONG,tea_board_directory_assam
+gs-as-dib-122,Tinkong Tea Estate,gtac_trustea_atepfo
+gs-as-dib-122,Tingkhong TE,gtac_trustea_atepfo
+gs-as-dib-123,TELOIJAN,tea_board_registered_planters_2019
+gs-as-dib-123,TELOIJAN TEA ESTATE,ttwd_assam_list
+gs-as-dib-123,Teloijan Tea Estate,gtac_trustea_atepfo
+gs-as-dib-123,TELIOJAN TE,gtac_trustea_atepfo
+gs-as-dib-124,THANAI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-124,THANAI,tea_board_directory_assam
+gs-as-dib-124,Thanai Tea Estate,gtac_trustea_atepfo
+gs-as-dib-125,LONGBOI,tea_board_registered_planters_2019
+gs-as-dib-125,LONGBOI TEA ESTATE,ttwd_assam_list
+gs-as-dib-125,Longboi Tea Estate,pilot_research_202609
+gs-as-dib-125,Longboi Tea Estate,gtac_trustea_atepfo
+gs-as-dib-126,SOURABH A/F,tea_board_registered_planters_2019
+gs-as-dib-126,SOURABH,tea_board_directory_assam
+gs-as-dib-127,TAMULBARI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-127,TAMULBARI,tea_board_directory_assam
+gs-as-dib-127,Tamulbari Tea Estate,gtac_trustea_atepfo
+gs-as-dib-128,TARINIPUR TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-128,TARINIPUR,tea_board_directory_assam
+gs-as-dib-128,Tarinipur TE,gtac_trustea_atepfo
+gs-as-dib-129,SURAJ TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-129,SURAJ,tea_board_directory_assam
+gs-as-dib-130,SURABHI PLANTATIONS,tea_board_registered_planters_2019
+gs-as-dib-131,SURESHNAGAR TEA ESTATE,tea_board_registered_planters_2019
+gs-as-dib-131,SURESHNAGAR,tea_board_directory_assam
+gs-as-dib-131,SURESH NAGAR TEA ESTATE,ttwd_assam_list
+gs-as-dib-131,Suresh Nagar TE,gtac_trustea_atepfo
 gs-as-dim-001,GUNJUNG TEA ESTATE,tea_board_registered_planters_2019
 gs-as-dim-002,KOPILI TE,tea_board_registered_planters_2019
+gs-as-dim-002,KOPILI,tea_board_directory_assam
+gs-as-dim-002,KOPILI TEA ESTATE,ttwd_assam_list
 gs-as-goa-001,MAIJONGA TEA ESTATE,tea_board_registered_planters_2019
+gs-as-goa-001,MAIJONGA,tea_board_directory_assam
+gs-as-goa-001,Maijonga TE,gtac_trustea_atepfo
 gs-as-goa-002,SIMLITOLA,tea_board_registered_planters_2019
+gs-as-goa-002,SIMLITOLA TEA ESTATE,ttwd_assam_list
+gs-as-goa-002,Simlitola Tea Estate,gtac_trustea_atepfo
 gs-as-gol-001,SHYAMRAIPORE,tea_board_registered_planters_2019
+gs-as-gol-001,SHYAMRAIPORE TEA ESTATE,ttwd_assam_list
+gs-as-gol-001,Shyamraipore,gtac_trustea_atepfo
+gs-as-gol-001,SHYAMARAIPORE TEA ESTATE,gtac_trustea_atepfo
+gs-as-gol-001,Shyamraipure TE,gtac_trustea_atepfo
 gs-as-gol-002,WOKA T.E,tea_board_registered_planters_2019
+gs-as-gol-002,WOKA,tea_board_directory_assam
+gs-as-gol-002,WOKA TEA ESTATE,ttwd_assam_list
+gs-as-gol-002,Woka Tea Estate,gtac_trustea_atepfo
 gs-as-gol-003,UDAYAN TE,tea_board_registered_planters_2019
+gs-as-gol-003,UDAYAN,tea_board_directory_assam
+gs-as-gol-003,UDAYAN TEA ESTATE,ttwd_assam_list
+gs-as-gol-003,Udayan TE,gtac_trustea_atepfo
 gs-as-gol-004,RUNGAJAUN TE,tea_board_registered_planters_2019
+gs-as-gol-004,RUNGAJAUN,tea_board_directory_assam
+gs-as-gol-004,Rungajaun Tea Estate,gtac_trustea_atepfo
+gs-as-gol-004,Rungajan TE,gtac_trustea_atepfo
 gs-as-gol-005,SENGAJAN,tea_board_registered_planters_2019
+gs-as-gol-005,SENGAJAN TEA ESTATE,ttwd_assam_list
+gs-as-gol-005,Sengajan,gtac_trustea_atepfo
 gs-as-gol-006,RENGMA,tea_board_registered_planters_2019
+gs-as-gol-006,RANGMA,tea_board_directory_assam
+gs-as-gol-006,RENGMA TEA ESTATE,ttwd_assam_list
+gs-as-gol-006,Rengma Tea Estate,gtac_trustea_atepfo
 gs-as-gol-007,RADHABARI,tea_board_registered_planters_2019
+gs-as-gol-007,RADHABARI TEA ESTATE,ttwd_assam_list
+gs-as-gol-007,Radhabari,gtac_trustea_atepfo
 gs-as-gol-008,PROBHAKAR T.E. NEG-546,tea_board_registered_planters_2019
 gs-as-gol-009,RUNGAMATTY,tea_board_registered_planters_2019
+gs-as-gol-009,RUNGAMATTY TEA ESTATE,ttwd_assam_list
+gs-as-gol-009,Rungamatty TE,gtac_trustea_atepfo
 gs-as-gol-010,PABHOJAN TE,tea_board_registered_planters_2019
+gs-as-gol-010,PABHOJAN,tea_board_directory_assam
+gs-as-gol-010,PABHOJAN TEA ESTATE,ttwd_assam_list
+gs-as-gol-010,Pabhajan TE,gtac_trustea_atepfo
 gs-as-gol-011,OATING TEA ESTATE,tea_board_registered_planters_2019
+gs-as-gol-011,OATING,tea_board_directory_assam
+gs-as-gol-011,Oating Tea Estate,gtac_trustea_atepfo
 gs-as-gol-012,GOVINDAPUR TEA ESTATE,tea_board_registered_planters_2019
+gs-as-gol-012,GOVINDAPUR,tea_board_directory_assam
+gs-as-gol-012,Govindapur TE,gtac_trustea_atepfo
 gs-as-gol-013,GOLAGHAT TE,tea_board_registered_planters_2019
+gs-as-gol-013,GOLAGHAT,tea_board_directory_assam
+gs-as-gol-013,GOLAGHAT TEA ESTATE,ttwd_assam_list
+gs-as-gol-013,Golaghat T.E,gtac_trustea_atepfo
+gs-as-gol-013,Sonaguri Tea Factory,gtac_trustea_atepfo
 gs-as-gol-014,HATHIKULI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-gol-014,HATHIKULI,tea_board_directory_assam
+gs-as-gol-014,Hathikuli,gtac_trustea_atepfo
+gs-as-gol-014,Hatikhuli TE,gtac_trustea_atepfo
 gs-as-gol-015,HALMIRA ESTATE TEA PVT. LTD,tea_board_registered_planters_2019
+gs-as-gol-015,HALMIRA,tea_board_directory_assam
 gs-as-gol-016,HALMIRAMOOK TE,tea_board_registered_planters_2019
+gs-as-gol-016,HALMIRAMOOK,tea_board_directory_assam
+gs-as-gol-016,Halmiramook,gtac_trustea_atepfo
 gs-as-gol-017,DIFFLOO TEA ESTATE,tea_board_registered_planters_2019
+gs-as-gol-017,DIFFLOO,tea_board_directory_assam
+gs-as-gol-017,Diffloo,gtac_trustea_atepfo
+gs-as-gol-017,Difloo TE,gtac_trustea_atepfo
 gs-as-gol-018,DIGHLIHULA TE,tea_board_registered_planters_2019
+gs-as-gol-018,Dighlihola Tea Estate,gtac_trustea_atepfo
 gs-as-gol-019,DUKENHENGRA TEA ESATAE,tea_board_registered_planters_2019
+gs-as-gol-019,DUKENHENGRA,tea_board_directory_assam
 gs-as-gol-020,DOLAGURI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-gol-020,DOLAGURI,tea_board_directory_assam
+gs-as-gol-020,Dolaguri,gtac_trustea_atepfo
 gs-as-gol-021,FURKATING TEA ESTATE,tea_board_registered_planters_2019
+gs-as-gol-021,FURKATING,tea_board_directory_assam
 gs-as-gol-022,JAMGURI TEA ESTATEI,tea_board_registered_planters_2019
+gs-as-gol-022,JAMGURI,tea_board_directory_assam
 gs-as-gol-023,MOHEEMA,tea_board_registered_planters_2019
+gs-as-gol-023,MOHEEMA TEA ESTATE,ttwd_assam_list
+gs-as-gol-023,MOHEEMA TEA ESTATE,gtac_trustea_atepfo
 gs-as-gol-024,NEETINNAGAR T.E,tea_board_registered_planters_2019
+gs-as-gol-024,NEETINNAGAR,tea_board_directory_assam
+gs-as-gol-024,NEETINNAGAR TEA ESTATE,ttwd_assam_list
 gs-as-gol-025,NEGHERITING,tea_board_registered_planters_2019
+gs-as-gol-025,NEGHRITING,tea_board_directory_assam
+gs-as-gol-025,NEGHERITING TEA ESTATE,ttwd_assam_list
+gs-as-gol-025,Negheriting TE,gtac_trustea_atepfo
 gs-as-gol-026,NILGIRI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-gol-026,NILGIRI,tea_board_directory_assam
+gs-as-gol-026,Nilgiri TE,gtac_trustea_atepfo
 gs-as-gol-027,MURPHULANI TE,tea_board_registered_planters_2019
+gs-as-gol-027,MURPHULANI,tea_board_directory_assam
+gs-as-gol-027,MURPHULANI TEA ESTATE,ttwd_assam_list
+gs-as-gol-027,Murphulani,gtac_trustea_atepfo
 gs-as-gol-028,NANDAPUR,tea_board_registered_planters_2019
+gs-as-gol-028,NANDAPUR TEA ESTATE,ttwd_assam_list
+gs-as-gol-028,Nandapur TE,gtac_trustea_atepfo
 gs-as-gol-029,NAHORBARI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-gol-029,NAHORBARI,tea_board_directory_assam
+gs-as-gol-029,Naharbari TE,gtac_trustea_atepfo
 gs-as-gol-030,NAHORJAN TE,tea_board_registered_planters_2019
+gs-as-gol-030,NAHORJAN,tea_board_directory_assam
+gs-as-gol-030,Nahorjan,gtac_trustea_atepfo
+gs-as-gol-030,Naharjan TE,gtac_trustea_atepfo
 gs-as-gol-031,MANI,tea_board_registered_planters_2019
+gs-as-gol-031,MANI TEA ESTATE,ttwd_assam_list
 gs-as-gol-032,MARANGI,tea_board_registered_planters_2019
+gs-as-gol-032,MARANGI TEA ESTATE,ttwd_assam_list
+gs-as-gol-032,Marangi,gtac_trustea_atepfo
 gs-as-gol-033,MAHALAXMI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-gol-033,MAHALAXMI,tea_board_directory_assam
 gs-as-gol-034,KRISHNA TE,tea_board_registered_planters_2019
+gs-as-gol-034,KRISHNA,tea_board_directory_assam
+gs-as-gol-034,KRISHNA TEA ESTATE,ttwd_assam_list
 gs-as-gol-035,LATTAKOOJAN TE,tea_board_registered_planters_2019
+gs-as-gol-035,LATTAKOOJAN,tea_board_directory_assam
+gs-as-gol-035,LATTAKOOJAN TEA ESTATE,ttwd_assam_list
+gs-as-gol-035,Lattakoojan,gtac_trustea_atepfo
 gs-as-gol-036,KATHONI,tea_board_registered_planters_2019
+gs-as-gol-036,KATHONI TEA ESTATE,ttwd_assam_list
+gs-as-gol-036,Kathoni TE,gtac_trustea_atepfo
 gs-as-gol-037,KOOPAHUATING TEA ESTATE,tea_board_registered_planters_2019
+gs-as-gol-037,KOOPAHUATING III,tea_board_directory_assam
+gs-as-gol-037,Koopahuating D-II TE,gtac_trustea_atepfo
+gs-as-gol-037,Koopahuating GBT TE,gtac_trustea_atepfo
 gs-as-gol-038,ANANDAPUR,tea_board_registered_planters_2019
+gs-as-gol-038,ANANDAPUR TEA ESTATE,ttwd_assam_list
+gs-as-gol-038,Anandäpur TE,gtac_trustea_atepfo
 gs-as-gol-039,ATHABARI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-gol-039,ATHABARI,tea_board_directory_assam
+gs-as-gol-039,Athabari TE,gtac_trustea_atepfo
 gs-as-gol-040,MESSAMARA,tea_board_registered_planters_2019
+gs-as-gol-040,MESSAMARA TEA ESTATE,ttwd_assam_list
+gs-as-gol-040,Messamara T.E.(Under A.T.C),gtac_trustea_atepfo
 gs-as-gol-041,METHONI TE,tea_board_registered_planters_2019
+gs-as-gol-041,METHONI,tea_board_directory_assam
+gs-as-gol-041,METHONI TEA ESTATE,ttwd_assam_list
+gs-as-gol-041,Methoni,gtac_trustea_atepfo
 gs-as-gol-042,ABHOYJAN TEA ESTATE,tea_board_registered_planters_2019
+gs-as-gol-042,ABHOYJAN,tea_board_directory_assam
+gs-as-gol-042,Abhoyjan,gtac_trustea_atepfo
+gs-as-gol-042,Abhayjan TE,gtac_trustea_atepfo
 gs-as-gol-043,BEHORA TEA ESTATE,tea_board_registered_planters_2019
+gs-as-gol-043,BEHORA,tea_board_directory_assam
+gs-as-gol-043,Behora,gtac_trustea_atepfo
 gs-as-gol-044,BALIJAN TEA ESTATE,tea_board_registered_planters_2019
+gs-as-gol-044,BALIJAN,tea_board_directory_assam
+gs-as-gol-044,Balijan Tea Estate,gtac_trustea_atepfo
 gs-as-gol-045,BANWARIPUR T.E,tea_board_registered_planters_2019
+gs-as-gol-045,BANWARIPUR,tea_board_directory_assam
+gs-as-gol-045,BANWARIPUR TEA ESTATE,ttwd_assam_list
+gs-as-gol-045,Banwaripur,gtac_trustea_atepfo
 gs-as-gol-046,BHAGWAN T.E.,tea_board_registered_planters_2019
+gs-as-gol-046,BHAGWAN,tea_board_directory_assam
+gs-as-gol-046,BHAGWAN TEA ESTATE,ttwd_assam_list
+gs-as-gol-046,Bhagawan TE,gtac_trustea_atepfo
 gs-as-gol-047,BHOGADABARI TE,tea_board_registered_planters_2019
+gs-as-gol-047,BHOGADABARI,tea_board_directory_assam
+gs-as-gol-047,BHOGADABARI TEA ESTATE,ttwd_assam_list
+gs-as-gol-047,Bhogodabari TE,gtac_trustea_atepfo
 gs-as-gol-048,BORTING TE,tea_board_registered_planters_2019
+gs-as-gol-048,BORTING,tea_board_directory_assam
+gs-as-gol-048,BORTING TEA ESTATE,ttwd_assam_list
+gs-as-gol-048,Borting TE,gtac_trustea_atepfo
 gs-as-gol-049,BOGIDHOLA TEA ESTATE (LOCKOUT SINCE,tea_board_registered_planters_2019
+gs-as-gol-049,BOGIDHOLA TEA & TRADING CO(P) LTD,tea_board_directory_assam
 gs-as-gol-050,BORJAN TEA ESTATE,tea_board_registered_planters_2019
+gs-as-gol-050,BORJAN,tea_board_directory_assam
+gs-as-gol-050,Borjan,gtac_trustea_atepfo
+gs-as-gol-050,Borjan TE,gtac_trustea_atepfo
 gs-as-gol-051,BOGIJAN TEA ESTATE,tea_board_registered_planters_2019
+gs-as-gol-051,BOGIJAN,tea_board_directory_assam
+gs-as-gol-051,Bogijan TE,gtac_trustea_atepfo
 gs-as-gol-052,BUKHIAL TEA ESTATE,tea_board_registered_planters_2019
+gs-as-gol-052,BUKHIAL,tea_board_directory_assam
+gs-as-gol-052,Bukhial,gtac_trustea_atepfo
 gs-as-gol-053,DALOWJAN TE,tea_board_registered_planters_2019
+gs-as-gol-053,DALOWJAN,tea_board_directory_assam
+gs-as-gol-053,DALOWJAN TEA ESTATE,ttwd_assam_list
+gs-as-gol-053,Dalowjan,gtac_trustea_atepfo
+gs-as-gol-053,Dolowjan TE,gtac_trustea_atepfo
 gs-as-gol-054,SOCKIETING TE,tea_board_registered_planters_2019
+gs-as-gol-054,SOCKIETING,tea_board_directory_assam
+gs-as-gol-054,Sockieting,gtac_trustea_atepfo
+gs-as-gol-054,Sockiting TE,gtac_trustea_atepfo
 gs-as-gol-055,BIJULEE TEA ESTATE NEG-699,tea_board_registered_planters_2019
 gs-as-gol-056,TILOTTAMA,tea_board_registered_planters_2019
 gs-as-gol-057,RAJABARI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-gol-057,Rajabari Tea Estate.,gtac_trustea_atepfo
 gs-as-hai-001,SOUTH CACHAR TE,tea_board_registered_planters_2019
+gs-as-hai-001,SOUTH CACHAR,tea_board_directory_assam
+gs-as-hai-001,SOUTH CACHAR TEA ESTATE,ttwd_assam_list
+gs-as-hai-001,South Cachar TE,gtac_trustea_atepfo
 gs-as-hai-002,SULTANICHERA,tea_board_registered_planters_2019
+gs-as-hai-002,Sultanicherra TE,gtac_trustea_atepfo
 gs-as-hai-003,CHANDYPORE T.E,tea_board_registered_planters_2019
+gs-as-hai-003,CHANDYPORE,tea_board_directory_assam
+gs-as-hai-003,CHANDYPORE TEA ESTATE,ttwd_assam_list
+gs-as-hai-003,Chandypore Tea Estate,gtac_trustea_atepfo
+gs-as-hai-003,Chandipore TE,gtac_trustea_atepfo
 gs-as-hai-004,DEVENDRA TE,tea_board_registered_planters_2019
-gs-as-hai-004,Devendra Tea Estate,pilot_research_202609
+gs-as-hai-004,DEVENDRA,tea_board_directory_assam
 gs-as-hai-005,CUTLACHERRA T.E.,tea_board_registered_planters_2019
+gs-as-hai-005,CUTLACHERRA,tea_board_directory_assam
+gs-as-hai-005,CUTLACHERRA TEA ESTATE,ttwd_assam_list
 gs-as-hai-006,BURNIE BRAES T.E,tea_board_registered_planters_2019
+gs-as-hai-006,BURNIE BRAES,tea_board_directory_assam
+gs-as-hai-006,Burnie Braes Tea Estate,gtac_trustea_atepfo
+gs-as-hai-006,Burnie Bracs TE,gtac_trustea_atepfo
 gs-as-hai-007,BUNDOOKMARA T.E,tea_board_registered_planters_2019
+gs-as-hai-007,BUNDOOKMARA,tea_board_directory_assam
+gs-as-hai-007,BUNDOOKMARA TEA ESTATE,ttwd_assam_list
+gs-as-hai-007,Bundookmara Tea Estate,gtac_trustea_atepfo
 gs-as-hai-008,AENAKHALL T.E.,tea_board_registered_planters_2019
+gs-as-hai-008,AENAKHALL,tea_board_directory_assam
+gs-as-hai-008,AENAKHALL TE,gtac_trustea_atepfo
+gs-as-hai-008,Aenakhal TE,gtac_trustea_atepfo
 gs-as-hai-009,LALLAMOOKH TEA ESTATE,tea_board_registered_planters_2019
+gs-as-hai-009,LALLAMOOKH,tea_board_directory_assam
+gs-as-hai-009,Lallamook TE,gtac_trustea_atepfo
 gs-as-hai-010,LALLACHERRA,tea_board_registered_planters_2019
+gs-as-hai-010,Lallacherra,gtac_trustea_atepfo
 gs-as-hai-011,KUNCHUNPORE TE,tea_board_registered_planters_2019
+gs-as-hai-011,KUNCHUNPORE,tea_board_directory_assam
+gs-as-hai-011,Kunchunpore,gtac_trustea_atepfo
+gs-as-hai-011,Kunchanpore TE,gtac_trustea_atepfo
 gs-as-hai-012,KOYAH TEA ESTATE,tea_board_registered_planters_2019
+gs-as-hai-012,KOYAH,tea_board_directory_assam
+gs-as-hai-012,Koyah,gtac_trustea_atepfo
 gs-as-hai-013,MANIPUR TE,tea_board_registered_planters_2019
+gs-as-hai-013,MANIPUR,tea_board_directory_assam
+gs-as-hai-013,MANIPUR TEA ESTATE,ttwd_assam_list
+gs-as-hai-013,MANIPUR TEA ESTATE,gtac_trustea_atepfo
 gs-as-hai-014,NARSINGPORE TE,tea_board_registered_planters_2019
+gs-as-hai-014,NARSINGPORE,tea_board_directory_assam
+gs-as-hai-014,NARSINGPORE TEA ESTATE,ttwd_assam_list
+gs-as-hai-014,Narsingpore,gtac_trustea_atepfo
 gs-as-hai-015,DHOLAI TEA GARDEN,tea_board_registered_planters_2019
+gs-as-hai-015,DHOLAI TEA ESTATE,ttwd_assam_list
+gs-as-hai-015,Dholai Tea Garden,gtac_trustea_atepfo
 gs-as-hai-016,ROOPACHERA TE,tea_board_registered_planters_2019
+gs-as-hai-016,ROOPACHERA,tea_board_directory_assam
+gs-as-hai-016,Roopacherra Tea Estate,gtac_trustea_atepfo
 gs-as-hai-017,UMESH TE,tea_board_registered_planters_2019
+gs-as-hai-017,UMESH,tea_board_directory_assam
+gs-as-hai-017,UMESH T.E.,gtac_trustea_atepfo
 gs-as-hai-018,VERNERPUR TE,tea_board_registered_planters_2019
+gs-as-hai-018,VERNERPUR,tea_board_directory_assam
+gs-as-hai-018,VERNERPUR TEA ESTATE,ttwd_assam_list
 gs-as-jor-001,UMABARI T.E,tea_board_registered_planters_2019
+gs-as-jor-001,UMABARI,tea_board_directory_assam
+gs-as-jor-001,UMABARI TEA ESTATE,ttwd_assam_list
+gs-as-jor-001,Umabari,gtac_trustea_atepfo
 gs-as-jor-002,TYROON T.E,tea_board_registered_planters_2019
+gs-as-jor-002,TYROON,tea_board_directory_assam
+gs-as-jor-002,TYROON TEA ESTATE,ttwd_assam_list
+gs-as-jor-002,Tyroon,gtac_trustea_atepfo
 gs-as-jor-003,UDAYJYOTI(RANGDOI T.P),tea_board_registered_planters_2019
+gs-as-jor-003,UDAYJYOTI TEA ESTATE,ttwd_assam_list
 gs-as-jor-004,SINGORIJAN TE,tea_board_registered_planters_2019
+gs-as-jor-004,SINGORIJAN,tea_board_directory_assam
+gs-as-jor-004,SINGORIJAN TEA ESTATE,ttwd_assam_list
+gs-as-jor-004,Singarijan TE,gtac_trustea_atepfo
 gs-as-jor-005,SAMAGURI TE,tea_board_registered_planters_2019
+gs-as-jor-005,SAMAGURI,tea_board_directory_assam
+gs-as-jor-005,Samaguri TE,gtac_trustea_atepfo
 gs-as-jor-006,SANGSUA,tea_board_registered_planters_2019
+gs-as-jor-006,SANGSUA TEA ESTATE,ttwd_assam_list
+gs-as-jor-006,Sangsua TE,gtac_trustea_atepfo
 gs-as-jor-007,SELENG,tea_board_registered_planters_2019
+gs-as-jor-007,SELENG TEA ESTATE,ttwd_assam_list
+gs-as-jor-007,Seleng Tea Estate,gtac_trustea_atepfo
 gs-as-jor-008,TOCKLAI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-jor-008,TOCKLAI,tea_board_directory_assam
 gs-as-jor-009,NORTH BORSAIKOTA TEA ESTATE NO.,tea_board_registered_planters_2019
+gs-as-jor-009,NORTH BORSAIKOTA,tea_board_directory_assam
+gs-as-jor-009,North Borsaikota (No. 2 ) TE,gtac_trustea_atepfo
 gs-as-jor-010,PADAM,tea_board_registered_planters_2019
+gs-as-jor-010,PADAM TEA ESTATE,ttwd_assam_list
+gs-as-jor-010,Padam TE,gtac_trustea_atepfo
 gs-as-jor-011,SOUTH BORSAIKOTA TEA ESTATE,tea_board_registered_planters_2019
+gs-as-jor-011,South Borsaikata TE,gtac_trustea_atepfo
 gs-as-jor-012,RAJABARI TE,tea_board_registered_planters_2019
+gs-as-jor-012,RAJABARI,tea_board_directory_assam
+gs-as-jor-012,RAJABARI TEA ESTATE,ttwd_assam_list
 gs-as-jor-013,RANGAJAN,tea_board_registered_planters_2019
+gs-as-jor-013,RANGAJAN TEA ESTATE,ttwd_assam_list
+gs-as-jor-013,Rongajan TE,gtac_trustea_atepfo
 gs-as-jor-014,RAMKONG,tea_board_registered_planters_2019
 gs-as-jor-015,DURGABARI,tea_board_registered_planters_2019
+gs-as-jor-015,DURGABARI TEA ESTATE,ttwd_assam_list
+gs-as-jor-015,Durgabari Tea Estate (T-2),gtac_trustea_atepfo
 gs-as-jor-016,DUFLATING TE,tea_board_registered_planters_2019
+gs-as-jor-016,DUFLATING,tea_board_directory_assam
+gs-as-jor-016,Duflating,gtac_trustea_atepfo
+gs-as-jor-016,Titabar Tea Factory,gtac_trustea_atepfo
 gs-as-jor-017,GHORAJAN,tea_board_registered_planters_2019
-gs-as-jor-017,Ghograjan Tea Estate,pilot_research_202609
+gs-as-jor-017,Gorajan Tea Estate,gtac_trustea_atepfo
+gs-as-jor-017,Shyam Tea Factory,gtac_trustea_atepfo
 gs-as-jor-018,GABROOPURBAT TE,tea_board_registered_planters_2019
+gs-as-jor-018,GABROOPURBAT,tea_board_directory_assam
+gs-as-jor-018,Gabroopurbat Tea Estate,gtac_trustea_atepfo
 gs-as-jor-019,GATOONGA T E,tea_board_registered_planters_2019
+gs-as-jor-019,GATOONGA,tea_board_directory_assam
+gs-as-jor-019,Gatoonga,gtac_trustea_atepfo
 gs-as-jor-020,HAROCHARAI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-jor-020,HAROCHARAI,tea_board_directory_assam
+gs-as-jor-020,Harocharai,gtac_trustea_atepfo
+gs-as-jor-020,Haroocharai TE,gtac_trustea_atepfo
 gs-as-jor-021,HEELEAKAH TE,tea_board_registered_planters_2019
+gs-as-jor-021,HEELEAKAH,tea_board_directory_assam
+gs-as-jor-021,HEELEAKAH TEA ESTATE,ttwd_assam_list
+gs-as-jor-021,Heeleakah,gtac_trustea_atepfo
 gs-as-jor-022,HATIGARH TEA ESTATE,tea_board_registered_planters_2019
+gs-as-jor-022,HATIGARH,tea_board_directory_assam
+gs-as-jor-022,Hatigarh TE,gtac_trustea_atepfo
 gs-as-jor-023,GOHAINBAREE TE,tea_board_registered_planters_2019
+gs-as-jor-023,GOHAINBAREE,tea_board_directory_assam
 gs-as-jor-024,GOBINDAPORE & BIJLEEJAN,tea_board_registered_planters_2019
+gs-as-jor-024,Gobindapore & Bijleejan,gtac_trustea_atepfo
 gs-as-jor-025,GREEN VIEW,tea_board_registered_planters_2019
+gs-as-jor-025,GREENVIEW TEA ESTATE,ttwd_assam_list
 gs-as-jor-026,NAGANIJAN,tea_board_registered_planters_2019
+gs-as-jor-026,NAGANIJAN TEA ESTATE,ttwd_assam_list
+gs-as-jor-026,Naginijan TE,gtac_trustea_atepfo
 gs-as-jor-027,NARAYANPUR & BHOWANIPUR,tea_board_registered_planters_2019
 gs-as-jor-028,NEW SONWAL TEA ESTATE,tea_board_registered_planters_2019
+gs-as-jor-028,NEW SONOWAL,tea_board_directory_assam
+gs-as-jor-028,New Sonowal,gtac_trustea_atepfo
 gs-as-jor-029,NEW SAMAGURI,tea_board_registered_planters_2019
 gs-as-jor-030,MONOMOY TEA ESTATE,tea_board_registered_planters_2019
+gs-as-jor-030,MONOMOY,tea_board_directory_assam
+gs-as-jor-030,Monomoy TE,gtac_trustea_atepfo
 gs-as-jor-031,MOABUND DIVISION (BEHORA TEA ESTATE),tea_board_registered_planters_2019
+gs-as-jor-031,MOABUND,tea_board_directory_assam
 gs-as-jor-032,JAGDUAR T.E.,tea_board_registered_planters_2019
+gs-as-jor-032,JAGDUAR,tea_board_directory_assam
+gs-as-jor-032,JAGDUAR TEA ESTATE,ttwd_assam_list
+gs-as-jor-032,Jagduar Tea Estate,gtac_trustea_atepfo
 gs-as-jor-033,JADAVPUR,tea_board_registered_planters_2019
+gs-as-jor-033,Jadovpur TE,gtac_trustea_atepfo
 gs-as-jor-034,JOGIBHETA TEA ESTATE,tea_board_registered_planters_2019
+gs-as-jor-034,JOGIBHETA,tea_board_directory_assam
 gs-as-jor-035,HUNWAL TEA ESTATE N,tea_board_registered_planters_2019
+gs-as-jor-035,HUNWAL,tea_board_directory_assam
+gs-as-jor-035,Hunwal,gtac_trustea_atepfo
 gs-as-jor-036,HOLONGAJAN TEA ESTATE,tea_board_registered_planters_2019
+gs-as-jor-036,HOLONGAJAN,tea_board_directory_assam
 gs-as-jor-037,HOOLUNGOOREE TEA ESTATE,tea_board_registered_planters_2019
+gs-as-jor-037,HOOLUNGOOREE,tea_board_directory_assam
+gs-as-jor-037,Hoolunggoorie,gtac_trustea_atepfo
+gs-as-jor-037,HOOLUNGOOREE TE,gtac_trustea_atepfo
 gs-as-jor-038,MADHOOPUR,tea_board_registered_planters_2019
+gs-as-jor-038,Madhovpur TE,gtac_trustea_atepfo
 gs-as-jor-039,PURANIMATI TEA PLANTATIONS PVT.LTD.,tea_board_registered_planters_2019
-gs-as-jor-040,KONIKOR-DALLIM TEA ESTATE,tea_board_registered_planters_2019
-gs-as-jor-041,KUHUM,tea_board_registered_planters_2019
-gs-as-jor-042,KOTALGOORIE TE T3,tea_board_registered_planters_2019
-gs-as-jor-043,LAKHIBARI TE,tea_board_registered_planters_2019
-gs-as-jor-044,LETEKOOJAN,tea_board_registered_planters_2019
-gs-as-jor-045,LOHPOHIA TEA ESTATE,tea_board_registered_planters_2019
-gs-as-jor-046,KAKADONGA TEA STATE,tea_board_registered_planters_2019
-gs-as-jor-047,KAMALPUR,tea_board_registered_planters_2019
-gs-as-jor-048,KAMARBAND TEA ESTATE,tea_board_registered_planters_2019
-gs-as-jor-049,KAKAJAN,tea_board_registered_planters_2019
-gs-as-jor-050,KASOJAN,tea_board_registered_planters_2019
-gs-as-jor-051,MELENG TEA ESTATE,tea_board_registered_planters_2019
-gs-as-jor-052,MEZENGAH,tea_board_registered_planters_2019
-gs-as-jor-053,AKHOIDESSA TEA ESTATE,tea_board_registered_planters_2019
-gs-as-jor-054,BAGHSONG TEA ESTATE,tea_board_registered_planters_2019
-gs-as-jor-055,BAHANI TEA ESTATE,tea_board_registered_planters_2019
-gs-as-jor-056,BARUAHJAN TE,tea_board_registered_planters_2019
-gs-as-jor-057,BAMUNIBARI,tea_board_registered_planters_2019
-gs-as-jor-058,BORBHETA TEA ESTATE,tea_board_registered_planters_2019
-gs-as-jor-059,BORHOLLA TEA ESTATE,tea_board_registered_planters_2019
-gs-as-jor-060,BOISAHABI TE,tea_board_registered_planters_2019
-gs-as-jor-061,BOSABARI TEA ESTATE,tea_board_registered_planters_2019
-gs-as-jor-062,BOIDEHA TE,tea_board_registered_planters_2019
-gs-as-jor-063,BOKAHOLA,tea_board_registered_planters_2019
-gs-as-jor-064,BOLOMA TEA ESTATE,tea_board_registered_planters_2019
-gs-as-jor-065,DHULLIE,tea_board_registered_planters_2019
-gs-as-jor-066,CHENIJAN,tea_board_registered_planters_2019
-gs-as-jor-067,CHAPAJAN,tea_board_registered_planters_2019
-gs-as-jor-068,CHETIABARI,tea_board_registered_planters_2019
-gs-as-jor-069,DAHINGEAPAR,tea_board_registered_planters_2019
-gs-as-jor-070,DAMAYANTI TEA ESTATE,tea_board_registered_planters_2019
-gs-as-jor-071,CINNAMARA TEA ESTATE,tea_board_registered_planters_2019
-gs-as-jor-072,SWARNAPUR,tea_board_registered_planters_2019
-gs-as-jor-073,SYEDBARI,tea_board_registered_planters_2019
-gs-as-jor-074,SYCOTTA TEA ESTATE,tea_board_registered_planters_2019
-gs-as-jor-075,SOLALBARI,tea_board_registered_planters_2019
-gs-as-jor-076,SOCKLATINGA,tea_board_registered_planters_2019
-gs-as-jor-077,SORAIPANI,tea_board_registered_planters_2019
-gs-as-jor-078,SOTAI,tea_board_registered_planters_2019
-gs-as-jor-079,TIRUAL T.E,tea_board_registered_planters_2019
-gs-as-jor-080,TIPOMIA,tea_board_registered_planters_2019
-gs-as-jor-081,TENGALBARIE,tea_board_registered_planters_2019
-gs-as-jor-082,TEOK TEA ESTATE,tea_board_registered_planters_2019
+gs-as-jor-039,PURONIMATI,tea_board_directory_assam
+gs-as-jor-040,KUHUM,tea_board_registered_planters_2019
+gs-as-jor-040,KUHUM TEA ESTATE,ttwd_assam_list
+gs-as-jor-040,Kuhum TE,gtac_trustea_atepfo
+gs-as-jor-041,KOTALGOORIE TE T3,tea_board_registered_planters_2019
+gs-as-jor-041,KOTALGOORIE,tea_board_directory_assam
+gs-as-jor-041,Kotalgoorie,gtac_trustea_atepfo
+gs-as-jor-042,LAKHIBARI TE,tea_board_registered_planters_2019
+gs-as-jor-042,LAKHIBARI,tea_board_directory_assam
+gs-as-jor-042,LAKHIBARI TEA ESTATE,ttwd_assam_list
+gs-as-jor-042,Lakhibari TE,gtac_trustea_atepfo
+gs-as-jor-043,LETEKOOJAN,tea_board_registered_planters_2019
+gs-as-jor-043,Letekoojan TE,gtac_trustea_atepfo
+gs-as-jor-044,LOHPOHIA TEA ESTATE,tea_board_registered_planters_2019
+gs-as-jor-044,LOHPOHIA,tea_board_directory_assam
+gs-as-jor-044,Lohpohia,gtac_trustea_atepfo
+gs-as-jor-045,KAKADONGA TEA STATE,tea_board_registered_planters_2019
+gs-as-jor-045,KAKADONGA,tea_board_directory_assam
+gs-as-jor-046,KAMALPUR,tea_board_registered_planters_2019
+gs-as-jor-046,Kamalpur TE,gtac_trustea_atepfo
+gs-as-jor-047,KAMARBAND TEA ESTATE,tea_board_registered_planters_2019
+gs-as-jor-047,KAMARBAND,tea_board_directory_assam
+gs-as-jor-047,KAMARBUND TEA ESTATE,gtac_trustea_atepfo
+gs-as-jor-048,KAKAJAN,tea_board_registered_planters_2019
+gs-as-jor-048,KAKAJAN TEA ESTATE,ttwd_assam_list
+gs-as-jor-048,Kakajan,gtac_trustea_atepfo
+gs-as-jor-049,KASOJAN,tea_board_registered_planters_2019
+gs-as-jor-049,KASOJAN TEA ESTATE,ttwd_assam_list
+gs-as-jor-049,Kasojan TE,gtac_trustea_atepfo
+gs-as-jor-050,MELENG TEA ESTATE,tea_board_registered_planters_2019
+gs-as-jor-050,MELENG,tea_board_directory_assam
+gs-as-jor-050,Meleng,gtac_trustea_atepfo
+gs-as-jor-051,MEZENGAH,tea_board_registered_planters_2019
+gs-as-jor-051,MEZENGAH TEA ESTATE,ttwd_assam_list
+gs-as-jor-052,AKHOIDESSA TEA ESTATE,tea_board_registered_planters_2019
+gs-as-jor-052,AKHOIDESA,tea_board_directory_assam
+gs-as-jor-053,BAGHSONG TEA ESTATE,tea_board_registered_planters_2019
+gs-as-jor-053,BAGHSONG,tea_board_directory_assam
+gs-as-jor-053,Baghsung TE,gtac_trustea_atepfo
+gs-as-jor-054,BAHANI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-jor-054,BAHANI,tea_board_directory_assam
+gs-as-jor-054,Bahani,gtac_trustea_atepfo
+gs-as-jor-055,BARUAHJAN TE,tea_board_registered_planters_2019
+gs-as-jor-055,BARUAHJAN,tea_board_directory_assam
+gs-as-jor-055,Baruajan TE,gtac_trustea_atepfo
+gs-as-jor-056,BAMUNIBARI,tea_board_registered_planters_2019
+gs-as-jor-056,BAMUNIBARI TEA ESTATE,ttwd_assam_list
+gs-as-jor-056,Bamunibari TE,gtac_trustea_atepfo
+gs-as-jor-057,BORBHETA TEA ESTATE,tea_board_registered_planters_2019
+gs-as-jor-057,BORBHETA FIELD EXPERIMENTAL,tea_board_directory_assam
+gs-as-jor-057,Borbheta (Toklai) TE,gtac_trustea_atepfo
+gs-as-jor-058,BORHOLLA TEA ESTATE,tea_board_registered_planters_2019
+gs-as-jor-058,BORHOLLA,tea_board_directory_assam
+gs-as-jor-058,Borholla,gtac_trustea_atepfo
+gs-as-jor-059,BOISAHABI TE,tea_board_registered_planters_2019
+gs-as-jor-059,BOISAHABI,tea_board_directory_assam
+gs-as-jor-059,BOISAHABI TEA ESTATE,ttwd_assam_list
+gs-as-jor-059,Boisahabi Tea Estate,gtac_trustea_atepfo
+gs-as-jor-060,BOSABARI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-jor-060,BOSABARI,tea_board_directory_assam
+gs-as-jor-060,Bosabari TE,gtac_trustea_atepfo
+gs-as-jor-061,BOIDEHA TE,tea_board_registered_planters_2019
+gs-as-jor-061,BOIDEHA,tea_board_directory_assam
+gs-as-jor-061,Boideha TE,gtac_trustea_atepfo
+gs-as-jor-062,BOKAHOLA,tea_board_registered_planters_2019
+gs-as-jor-062,BOKAHOLA TEA ESTATE,ttwd_assam_list
+gs-as-jor-062,Bokahola,gtac_trustea_atepfo
+gs-as-jor-063,BOLOMA TEA ESTATE,tea_board_registered_planters_2019
+gs-as-jor-063,BOLOMA,tea_board_directory_assam
+gs-as-jor-063,Boloma TE,gtac_trustea_atepfo
+gs-as-jor-064,DHULLIE,tea_board_registered_planters_2019
+gs-as-jor-065,CHENIJAN,tea_board_registered_planters_2019
+gs-as-jor-065,CHENIJAN TEA ESTATE,ttwd_assam_list
+gs-as-jor-065,Chenijan TE,gtac_trustea_atepfo
+gs-as-jor-066,CHAPAJAN,tea_board_registered_planters_2019
+gs-as-jor-066,Chapajan TE,gtac_trustea_atepfo
+gs-as-jor-067,CHETIABARI,tea_board_registered_planters_2019
+gs-as-jor-067,CHETIABARI TEA ESTATE,ttwd_assam_list
+gs-as-jor-067,Chetiabari TE,gtac_trustea_atepfo
+gs-as-jor-068,DAHINGEAPAR,tea_board_registered_planters_2019
+gs-as-jor-068,DAHINGEAPAR TEA ESTATE,ttwd_assam_list
+gs-as-jor-069,DAMAYANTI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-jor-069,DAMAYANTI,tea_board_directory_assam
+gs-as-jor-069,Damoyanti TE,gtac_trustea_atepfo
+gs-as-jor-070,CINNAMARA TEA ESTATE,tea_board_registered_planters_2019
+gs-as-jor-070,CINNAMARA,tea_board_directory_assam
+gs-as-jor-070,Cinnamara,gtac_trustea_atepfo
+gs-as-jor-070,Chinamara TE,gtac_trustea_atepfo
+gs-as-jor-071,SWARNAPUR,tea_board_registered_planters_2019
+gs-as-jor-071,SWARNAPUR TEA ESTATE,ttwd_assam_list
+gs-as-jor-071,Swarnapur TE,gtac_trustea_atepfo
+gs-as-jor-072,SYEDBARI,tea_board_registered_planters_2019
+gs-as-jor-072,Syedbari E,gtac_trustea_atepfo
+gs-as-jor-073,SYCOTTA TEA ESTATE,tea_board_registered_planters_2019
+gs-as-jor-073,SYCOTTA,tea_board_directory_assam
+gs-as-jor-073,Sycotta,gtac_trustea_atepfo
+gs-as-jor-074,SOLALBARI,tea_board_registered_planters_2019
+gs-as-jor-074,SOLALBARI TEA ESTATE,ttwd_assam_list
+gs-as-jor-074,Solalbari TE,gtac_trustea_atepfo
+gs-as-jor-075,SOCKLATINGA,tea_board_registered_planters_2019
+gs-as-jor-075,Socklatinga,gtac_trustea_atepfo
+gs-as-jor-076,SORAIPANI,tea_board_registered_planters_2019
+gs-as-jor-076,Soraipani TE,gtac_trustea_atepfo
+gs-as-jor-077,SOTAI,tea_board_registered_planters_2019
+gs-as-jor-077,SOTAI TEA ESTATE,ttwd_assam_list
+gs-as-jor-077,Sotai,gtac_trustea_atepfo
+gs-as-jor-078,TIRUAL T.E,tea_board_registered_planters_2019
+gs-as-jor-078,TIRUAL,tea_board_directory_assam
+gs-as-jor-078,TIRUAL TEA ESTATE,ttwd_assam_list
+gs-as-jor-079,TIPOMIA,tea_board_registered_planters_2019
+gs-as-jor-079,TIPOMIA TEA ESTATE,ttwd_assam_list
+gs-as-jor-079,Tipomia TE,gtac_trustea_atepfo
+gs-as-jor-080,TENGALBARIE,tea_board_registered_planters_2019
+gs-as-jor-081,TEOK TEA ESTATE,tea_board_registered_planters_2019
+gs-as-jor-081,TEOK,tea_board_directory_assam
+gs-as-jor-081,Teok,gtac_trustea_atepfo
+gs-as-jor-081,Teok TE,gtac_trustea_atepfo
+gs-as-jor-081,KONIKOR-DALLIM TEA ESTATE,tea_board_registered_planters_2019
 gs-as-kam-001,SONAPUR TEA ESTATE,tea_board_registered_planters_2019
+gs-as-kam-001,SONAPUR,tea_board_directory_assam
+gs-as-kam-001,Sonapur,gtac_trustea_atepfo
 gs-as-kam-002,BARDUAR TEA ESTATE,tea_board_registered_planters_2019
 gs-as-kam-003,RANI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-kam-003,Rani TE,gtac_trustea_atepfo
 gs-as-kar-001,BHAGAWATI TEA ESTATE,tea_board_registered_planters_2019
 gs-as-kar-002,LAHORIJAN & NIRMAL KUMAR,tea_board_registered_planters_2019
 gs-as-kar-003,MAA SURJEE NEG-1117,tea_board_registered_planters_2019
 gs-as-kar-004,DEOPANI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-kar-004,Deopani TE,gtac_trustea_atepfo
 gs-as-kar-005,BHAWANI TEA ESTATE NEG-492,tea_board_registered_planters_2019
 gs-as-kar-006,BOKAJAN TEA ESTATE,tea_board_registered_planters_2019
+gs-as-kar-006,BOKAJAN,tea_board_directory_assam
+gs-as-kar-006,Bokajan TE,gtac_trustea_atepfo
 gs-as-kar-007,BANASPATY TEA ESTATE,tea_board_registered_planters_2019
+gs-as-kar-007,BANASPATY,tea_board_directory_assam
+gs-as-kar-007,Banaspaty TE,gtac_trustea_atepfo
 gs-as-kar-008,BARPATHAR TEA ESTATE,tea_board_registered_planters_2019
+gs-as-kar-008,BARPATHAR,tea_board_directory_assam
 gs-as-kar-009,AMBA TEA ESTATE NEG-398,tea_board_registered_planters_2019
 gs-as-kar-010,NIRJA TEA ESTATE NEG-1118,tea_board_registered_planters_2019
 gs-as-kar-011,DHANSERI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-kar-011,DHANSERI,tea_board_directory_assam
+gs-as-kar-011,Dhanshri TE,gtac_trustea_atepfo
 gs-as-kar-012,RAMANUGGER,tea_board_registered_planters_2019
 gs-as-kar-013,RANGSALI,tea_board_registered_planters_2019
 gs-as-kar-014,SAKAMBARI NEG-,tea_board_registered_planters_2019
 gs-as-kar-015,SOBHANESWARI,tea_board_registered_planters_2019
 gs-as-krg-001,SREE BEHULLA TE,tea_board_registered_planters_2019
+gs-as-krg-001,SREE BEHULLA,tea_board_directory_assam
 gs-as-krg-002,SEPHANJURI BHEEL TE,tea_board_registered_planters_2019
+gs-as-krg-002,SEPHANJURI BHEEL,tea_board_directory_assam
+gs-as-krg-002,Sephanjuri Bheel,gtac_trustea_atepfo
+gs-as-krg-002,SEPHINJURI BHEEL TE,gtac_trustea_atepfo
 gs-as-krg-003,SINGLACHERRA,tea_board_registered_planters_2019
+gs-as-krg-003,SINGLACHERRA TEA ESTATE,ttwd_assam_list
+gs-as-krg-003,Singlacherra TE,gtac_trustea_atepfo
 gs-as-krg-004,SHONAICHERRA TE,tea_board_registered_planters_2019
+gs-as-krg-004,SHONAICHERRA,tea_board_directory_assam
+gs-as-krg-004,Sonaicherra TE,gtac_trustea_atepfo
 gs-as-krg-005,RABBANIA TE,tea_board_registered_planters_2019
+gs-as-krg-005,RABBANIA,tea_board_directory_assam
+gs-as-krg-005,RABBANIA TEA ESTATE,ttwd_assam_list
+gs-as-krg-005,Rubbania TE,gtac_trustea_atepfo
 gs-as-krg-006,RAJARAMPORE,tea_board_registered_planters_2019
+gs-as-krg-006,RAJARAMPORE TEA ESTATE,ttwd_assam_list
+gs-as-krg-006,Rajarampore T.E.,gtac_trustea_atepfo
 gs-as-krg-007,PROMODENAGAR TE,tea_board_registered_planters_2019
+gs-as-krg-007,PROMODENAGAR,tea_board_directory_assam
+gs-as-krg-007,Promodenagar TE,gtac_trustea_atepfo
 gs-as-krg-008,PATHINI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-krg-008,PATHINI,tea_board_directory_assam
+gs-as-krg-008,Pathini,gtac_trustea_atepfo
 gs-as-krg-009,DURGANAGAR TE,tea_board_registered_planters_2019
+gs-as-krg-009,DURGANAGAR,tea_board_directory_assam
+gs-as-krg-009,DURGANAGAR TEA ESTATE,ttwd_assam_list
+gs-as-krg-009,Durganagar TE,gtac_trustea_atepfo
 gs-as-krg-010,DULLABCHERRA TE,tea_board_registered_planters_2019
+gs-as-krg-010,DULLABCHERRA,tea_board_directory_assam
+gs-as-krg-010,Dullabcherra,gtac_trustea_atepfo
 gs-as-krg-011,GOOMBIRA,tea_board_registered_planters_2019
+gs-as-krg-011,Goombira,gtac_trustea_atepfo
+gs-as-krg-011,Goombhira TE,gtac_trustea_atepfo
 gs-as-krg-012,HATTIKHIRA TE,tea_board_registered_planters_2019
+gs-as-krg-012,HATTIKHIRA,tea_board_directory_assam
+gs-as-krg-012,HATTIKHIRA TEA ESTATE,ttwd_assam_list
+gs-as-krg-012,Hattikhira,gtac_trustea_atepfo
 gs-as-krg-013,ISABHEEL TEA ESTATE,tea_board_registered_planters_2019
+gs-as-krg-013,ISABHEEL,tea_board_directory_assam
+gs-as-krg-013,Isabheel TE,gtac_trustea_atepfo
 gs-as-krg-014,JALALNAGAR,tea_board_registered_planters_2019
+gs-as-krg-014,JALAL NAGAR TEA ESTATE,ttwd_assam_list
 gs-as-krg-015,AYLABARI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-krg-015,AYLABARI,tea_board_directory_assam
+gs-as-krg-015,Aylabari TE,gtac_trustea_atepfo
 gs-as-krg-016,BAITAKHAL TE,tea_board_registered_planters_2019
+gs-as-krg-016,BAITAKHAL,tea_board_directory_assam
 gs-as-krg-017,BHUBRIGHAT,tea_board_registered_planters_2019
+gs-as-krg-017,BHUBRIGHAT TEA ESTATE,ttwd_assam_list
 gs-as-krg-018,BIDYANAGAR T.E.,tea_board_registered_planters_2019
+gs-as-krg-018,BIDYANAGAR,tea_board_directory_assam
+gs-as-krg-018,BIDYANAGAR TEA ESTATE,ttwd_assam_list
+gs-as-krg-018,Bidyanagar TE,gtac_trustea_atepfo
 gs-as-krg-019,CHARGOLA VELLY T.E.,tea_board_registered_planters_2019
+gs-as-krg-019,CHARGOLA VELLY,tea_board_directory_assam
 gs-as-krg-020,CHARGOLA T.E.,tea_board_registered_planters_2019
+gs-as-krg-020,CHARGOLA,tea_board_directory_assam
+gs-as-krg-020,CHARGOLA TEA ESTATE,ttwd_assam_list
 gs-as-krg-021,MADANPUR TE,tea_board_registered_planters_2019
+gs-as-krg-021,MADANPUR,tea_board_directory_assam
+gs-as-krg-021,MADANPUR TEA ESTATE,ttwd_assam_list
 gs-as-krg-022,MANIKNAGAR TE,tea_board_registered_planters_2019
+gs-as-krg-022,MANIKNAGAR,tea_board_directory_assam
+gs-as-krg-022,MANIKNAGAR TEA ESTATE,ttwd_assam_list
+gs-as-krg-022,Maniknagar TE,gtac_trustea_atepfo
 gs-as-krg-023,LONGAI TE,tea_board_registered_planters_2019
+gs-as-krg-023,LONGAI,tea_board_directory_assam
+gs-as-krg-023,LONGAI TEA ESTATE,ttwd_assam_list
+gs-as-krg-023,Longai,gtac_trustea_atepfo
 gs-as-krg-024,KALINAGAR T.E.,tea_board_registered_planters_2019
+gs-as-krg-024,KALINAGAR TEA ESTATE,ttwd_assam_list
+gs-as-krg-024,Kalinagar T.E.,gtac_trustea_atepfo
 gs-as-kok-001,KOKRAJHAR TE,tea_board_registered_planters_2019
+gs-as-kok-001,KOKRAJHAR,tea_board_directory_assam
+gs-as-kok-001,KOKRAJHAR TEA ESTATE,ttwd_assam_list
+gs-as-kok-001,KOKRAJHAR TEA ESTATE,gtac_trustea_atepfo
 gs-as-kok-002,DALOABARI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-kok-002,DALOABARI,tea_board_directory_assam
 gs-as-kok-003,BANGLABARI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-kok-003,BANGLABARI,tea_board_directory_assam
+gs-as-kok-003,Banglabari TE,gtac_trustea_atepfo
 gs-as-kok-004,MORNAI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-kok-004,MORNAI,tea_board_directory_assam
+gs-as-kok-004,Mornai Tea Estate,gtac_trustea_atepfo
 gs-as-lak-001,HARMUTTY TEA ESTATE,tea_board_registered_planters_2019
+gs-as-lak-001,HARMUTTY,tea_board_directory_assam
+gs-as-lak-001,Harmutty Tea Estate,gtac_trustea_atepfo
 gs-as-lak-002,DOOLAHAT TEA ESTATE,tea_board_registered_planters_2019
+gs-as-lak-002,DOOLAHAT,tea_board_directory_assam
+gs-as-lak-002,Doolahat Tea Estate,gtac_trustea_atepfo
 gs-as-lak-003,SILONIBARI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-lak-003,SILONIBARI,tea_board_directory_assam
+gs-as-lak-003,Silonibari Tea Estate,gtac_trustea_atepfo
 gs-as-lak-004,SEAJULI,tea_board_registered_planters_2019
+gs-as-lak-004,SEAJULI TEA ESTATE,ttwd_assam_list
+gs-as-lak-004,SEAJULI TEA ESTATE,gtac_trustea_atepfo
 gs-as-lak-005,ANANDA TEA ESTATE,tea_board_registered_planters_2019
+gs-as-lak-005,ANANDA,tea_board_directory_assam
+gs-as-lak-005,Ananda Tea Estate,gtac_trustea_atepfo
 gs-as-lak-006,CINNATOLLIAH TEA GARDEN,tea_board_registered_planters_2019
+gs-as-lak-006,CINNATOLLIAH,tea_board_directory_assam
+gs-as-lak-006,CINNATOLLIAH TEA ESTATE,ttwd_assam_list
+gs-as-lak-006,Cinnatolliah Tea Estate,gtac_trustea_atepfo
 gs-as-lak-007,DEJOO TEA ESTATE,tea_board_registered_planters_2019
+gs-as-lak-007,DEJOO,tea_board_directory_assam
+gs-as-lak-007,Dejoo Tea Estate,gtac_trustea_atepfo
 gs-as-lak-008,BORDEOBAM TEA ESTATE,tea_board_registered_planters_2019
+gs-as-lak-008,BORDEOBAM,tea_board_directory_assam
 gs-as-lak-009,KOILAMARI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-lak-009,KOILAMARI,tea_board_directory_assam
+gs-as-lak-009,Koilamari Tea Estate,gtac_trustea_atepfo
 gs-as-lak-010,MADHUPUR,tea_board_registered_planters_2019
+gs-as-lak-010,MADHUPUR TEA ESTATE,ttwd_assam_list
+gs-as-lak-010,Madhupur Tea Estate,gtac_trustea_atepfo
 gs-as-mor-001,GOPAL KRISHNA TEA ESTATE,tea_board_registered_planters_2019
+gs-as-mor-001,GOPAL KRISHNA,tea_board_directory_assam
+gs-as-mor-001,GOPALKRISHNA TEA ESTATE,ttwd_assam_list
 gs-as-nag-001,DHONTOLA,tea_board_registered_planters_2019
+gs-as-nag-001,DHONTOLA TEA ESTATE,ttwd_assam_list
+gs-as-nag-001,Dhontola TE,gtac_trustea_atepfo
 gs-as-nag-002,JIAJURI,tea_board_registered_planters_2019
+gs-as-nag-002,JIAJURI TEA ESTATE,ttwd_assam_list
+gs-as-nag-002,Jiajuri Tea Estate,gtac_trustea_atepfo
 gs-as-nag-003,SECONEE,tea_board_registered_planters_2019
+gs-as-nag-003,SECONEE TEA ESTATE,ttwd_assam_list
+gs-as-nag-003,Seconee TE,gtac_trustea_atepfo
 gs-as-nag-004,SAGMOOTEA TEA ESTATE,tea_board_registered_planters_2019
+gs-as-nag-004,SAGMOOTEA,tea_board_directory_assam
+gs-as-nag-004,Sagmootea Tea Estate,gtac_trustea_atepfo
 gs-as-nag-005,NONOI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-nag-005,NONOI,tea_board_directory_assam
+gs-as-nag-005,Nonoi Tea Estate,gtac_trustea_atepfo
 gs-as-nag-006,RANGOLOO TE,tea_board_registered_planters_2019
+gs-as-nag-006,RANGOLOO,tea_board_directory_assam
+gs-as-nag-006,RANGOLOO TEA ESTATE,ttwd_assam_list
+gs-as-nag-006,Rangaloo TE,gtac_trustea_atepfo
 gs-as-nag-007,MATIAPAHAR,tea_board_registered_planters_2019
+gs-as-nag-007,MATIAPAHAR TEA ESTATE,ttwd_assam_list
+gs-as-nag-007,Matiapahar Tea Estate,gtac_trustea_atepfo
 gs-as-nag-008,KONDOLI,tea_board_registered_planters_2019
+gs-as-nag-008,KONDOLI TEA ESTATE,ttwd_assam_list
+gs-as-nag-008,Kondoli Tea Estate,gtac_trustea_atepfo
 gs-as-nag-009,KOLIABUR TEA ESTATE,tea_board_registered_planters_2019
+gs-as-nag-009,Koliabur Tea Estate,gtac_trustea_atepfo
 gs-as-nag-010,LOONGSOONG TE,tea_board_registered_planters_2019
+gs-as-nag-010,LOONGSOONG,tea_board_directory_assam
+gs-as-nag-010,LOONG SOONG TEA ESTATE,ttwd_assam_list
+gs-as-nag-010,Loongsoong Tea Estate,gtac_trustea_atepfo
+gs-as-nag-010,Loongsoong TI,gtac_trustea_atepfo
 gs-as-nag-011,KELLYDEN TEA ESTATE,tea_board_registered_planters_2019
+gs-as-nag-011,KELLYDEN,tea_board_directory_assam
+gs-as-nag-011,Kellyden Tea Estate,gtac_trustea_atepfo
 gs-as-nag-012,KHANAJAN TEA ESTATE,tea_board_registered_planters_2019
+gs-as-nag-012,KHANAJAN,tea_board_directory_assam
+gs-as-nag-012,Khanajan Tea Estate,gtac_trustea_atepfo
 gs-as-nag-013,KHATOON TE,tea_board_registered_planters_2019
+gs-as-nag-013,KHATOON,tea_board_directory_assam
+gs-as-nag-013,KHATOON T.E.,gtac_trustea_atepfo
 gs-as-nag-014,BORPANI,tea_board_registered_planters_2019
+gs-as-nag-014,BORPANI TEA ESTATE,ttwd_assam_list
+gs-as-nag-014,Borpani Tea Estate,gtac_trustea_atepfo
 gs-as-nag-015,BURRAPAHAR,tea_board_registered_planters_2019
+gs-as-nag-015,BURRAPAHAR TEA ESTATE,ttwd_assam_list
+gs-as-nag-015,Burrapahar Tea Estate,gtac_trustea_atepfo
 gs-as-nag-016,DEJOO VALLEY T.E,tea_board_registered_planters_2019
+gs-as-nag-016,DEJOO VALLEY,tea_board_directory_assam
+gs-as-nag-016,DEJOOVALLEY TEA ESTATE,ttwd_assam_list
 gs-as-nag-017,CHAPANALA TEA ESTATE,tea_board_registered_planters_2019
+gs-as-nag-017,CHAPANALA,tea_board_directory_assam
+gs-as-nag-017,Chapanalla TE,gtac_trustea_atepfo
 gs-as-nag-018,AMSOI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-nag-018,AMSOI,tea_board_directory_assam
+gs-as-nag-018,Amsoi Tea Estate,gtac_trustea_atepfo
 gs-as-nag-019,AMLUCKIE TEA ESTATE,tea_board_registered_planters_2019
+gs-as-nag-019,AMLUCKIE,tea_board_directory_assam
+gs-as-nag-019,Amluckie Tea Estate,gtac_trustea_atepfo
+gs-as-nag-019,Amluckey TE,gtac_trustea_atepfo
 gs-as-nag-020,SUKANJURI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-nag-020,SUKANJURI,tea_board_directory_assam
+gs-as-nag-020,Sukanjuri TE,gtac_trustea_atepfo
 gs-as-lak-011,PATHALIPAM TEA ESTATE,tea_board_registered_planters_2019
+gs-as-lak-011,PATHALIPAM,tea_board_directory_assam
 gs-as-siv-001,NYEIJONG TE,tea_board_registered_planters_2019
+gs-as-siv-001,NYEIJONG,tea_board_directory_assam
+gs-as-siv-001,NYEIJONG TEA ESTATE,ttwd_assam_list
+gs-as-siv-001,Nyei jong TE,gtac_trustea_atepfo
 gs-as-siv-002,RAJA BARRIE TEA ESTATE,tea_board_registered_planters_2019
+gs-as-siv-002,RAJA BARRIE,tea_board_directory_assam
+gs-as-siv-002,RAJABARRIE TEA ESTATE,ttwd_assam_list
+gs-as-siv-002,Rajabarie TE,gtac_trustea_atepfo
 gs-as-siv-003,MOHOKUTIE TEA ESTATE,tea_board_registered_planters_2019
+gs-as-siv-003,MOHOKUTIE,tea_board_directory_assam
+gs-as-siv-003,Mohokutie,gtac_trustea_atepfo
+gs-as-siv-003,Mohokhutie TE,gtac_trustea_atepfo
 gs-as-siv-004,MODINAGAR TE,tea_board_registered_planters_2019
+gs-as-siv-004,MODINAGAR,tea_board_directory_assam
+gs-as-siv-004,MODINAGAR TEA ESTATE,ttwd_assam_list
+gs-as-siv-004,Medinagar TE,gtac_trustea_atepfo
 gs-as-siv-005,MORE TEA ESTATE,tea_board_registered_planters_2019
+gs-as-siv-005,MORE,tea_board_directory_assam
+gs-as-siv-005,More TE,gtac_trustea_atepfo
 gs-as-siv-006,DOOMURDULLUNG,tea_board_registered_planters_2019
+gs-as-siv-006,DOOMUR DULLUNG TEA ESTATE,ttwd_assam_list
+gs-as-siv-006,Doomur Dullung,gtac_trustea_atepfo
 gs-as-siv-007,GELAKEY,tea_board_registered_planters_2019
+gs-as-siv-007,GELAKEY TEA ESTATE,ttwd_assam_list
+gs-as-siv-007,Gelakey,gtac_trustea_atepfo
 gs-as-siv-008,GOSSAINBARI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-siv-008,GOSSAINBARI,tea_board_directory_assam
+gs-as-siv-008,Gossaibari TE,gtac_trustea_atepfo
+gs-as-siv-008,Gossainbarie Tea Estate,gtac_trustea_atepfo
 gs-as-siv-009,AMGOORIE F,tea_board_registered_planters_2019
+gs-as-siv-009,AMGOORIE,tea_board_directory_assam
+gs-as-siv-009,Amgoorie,gtac_trustea_atepfo
 gs-as-siv-010,ATTABARRIE TEA ESTATE,tea_board_registered_planters_2019
+gs-as-siv-010,ATTABARRIE,tea_board_directory_assam
+gs-as-siv-010,Attabarrie,gtac_trustea_atepfo
+gs-as-siv-010,Attabari TE,gtac_trustea_atepfo
 gs-as-siv-011,BEHUBOR TEA ESTATE,tea_board_registered_planters_2019
+gs-as-siv-011,BEHUBOR,tea_board_directory_assam
+gs-as-siv-011,BEHUBOR (S) TEA ESTATE,ttwd_assam_list
 gs-as-siv-012,DEOPANI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-siv-012,DEOPANI,tea_board_directory_assam
+gs-as-siv-012,Deopani TE,gtac_trustea_atepfo
 gs-as-siv-013,BORBAM TEA GARDEN F,tea_board_registered_planters_2019
+gs-as-siv-013,BORBAM,tea_board_directory_assam
+gs-as-siv-013,Borbam,gtac_trustea_atepfo
 gs-as-siv-014,SHREE JOYA CHA BAGAN PVT LTD.,tea_board_registered_planters_2019
+gs-as-siv-014,JOYA,tea_board_directory_assam
 gs-as-siv-015,BIHUBARI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-siv-015,BIHUBARI T.E.,gtac_trustea_atepfo
 gs-as-siv-016,MADOORIE,tea_board_registered_planters_2019
+gs-as-siv-016,MADOORIE TEA ESTATE,ttwd_assam_list
+gs-as-siv-016,Madoorie,gtac_trustea_atepfo
+gs-as-siv-016,Madoori TE,gtac_trustea_atepfo
 gs-as-siv-017,SREE SIBBARI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-siv-017,SREE SIBBARI,tea_board_directory_assam
+gs-as-siv-017,Sree Sibbari,gtac_trustea_atepfo
 gs-as-siv-018,THOWRA,tea_board_registered_planters_2019
+gs-as-siv-018,THOWRA TEA ESTATE,ttwd_assam_list
 gs-as-siv-019,TIOK TEA ESTATE,tea_board_registered_planters_2019
+gs-as-siv-019,TIOK,tea_board_directory_assam
 gs-as-siv-020,MASKARA TEA ESTATE,tea_board_registered_planters_2019
+gs-as-siv-020,MASKARA,tea_board_directory_assam
+gs-as-siv-020,Maskara,gtac_trustea_atepfo
 gs-as-siv-021,MACKEYPORE TEA ESTATE,tea_board_registered_planters_2019
+gs-as-siv-021,MACKEYPORE,tea_board_directory_assam
+gs-as-siv-021,Mackeypore,gtac_trustea_atepfo
 gs-as-siv-022,KRISHNABEHARI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-siv-022,KRISHNABEHARI,tea_board_directory_assam
+gs-as-siv-022,Krishnabehari,gtac_trustea_atepfo
 gs-as-siv-023,BORAHI TE,tea_board_registered_planters_2019
+gs-as-siv-023,BORAHI,tea_board_directory_assam
+gs-as-siv-023,BORAHI TEA ESTATE,ttwd_assam_list
+gs-as-siv-023,Borahi TE,gtac_trustea_atepfo
 gs-as-siv-024,BANAMALIE,tea_board_registered_planters_2019
+gs-as-siv-024,BANAMALIE TEA ESTATE,ttwd_assam_list
+gs-as-siv-024,Banamalie,gtac_trustea_atepfo
+gs-as-siv-024,Banamali TE,gtac_trustea_atepfo
 gs-as-siv-025,ATALPUKHRI,tea_board_registered_planters_2019
 gs-as-siv-026,HANUMANBAG TE,tea_board_registered_planters_2019
+gs-as-siv-026,HANUMANBAG,tea_board_directory_assam
+gs-as-siv-026,HANUMANBAG TEA ESTATE,ttwd_assam_list
+gs-as-siv-026,Hanumanbag,gtac_trustea_atepfo
 gs-as-siv-027,RAJMAI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-siv-027,RAJMAI,tea_board_directory_assam
+gs-as-siv-027,Rajmai,gtac_trustea_atepfo
 gs-as-son-001,RUPAJULI T.E.,tea_board_registered_planters_2019
+gs-as-son-001,RUPAJULI,tea_board_directory_assam
+gs-as-son-001,Rupajuli Tea Estate,gtac_trustea_atepfo
+gs-as-son-001,Rapajuli TE,gtac_trustea_atepfo
 gs-as-son-002,NOORBARI T.E,tea_board_registered_planters_2019
+gs-as-son-002,NOORBARI,tea_board_directory_assam
+gs-as-son-002,NOORBARI TEA ESTATE,ttwd_assam_list
+gs-as-son-002,Noorbari TE,gtac_trustea_atepfo
 gs-as-son-003,PANBARI,tea_board_registered_planters_2019
+gs-as-son-003,PANBARI TEA ESTATE,ttwd_assam_list
+gs-as-son-003,Panbari Tea Estate,gtac_trustea_atepfo
+gs-as-son-003,Panbarie TE,gtac_trustea_atepfo
 gs-as-son-004,PABHOI,tea_board_registered_planters_2019
+gs-as-son-004,PABHOI TEA ESTATE,ttwd_assam_list
+gs-as-son-004,Pabhoi Tea Estate,gtac_trustea_atepfo
 gs-as-son-005,PHULBARI D,tea_board_registered_planters_2019
+gs-as-son-005,PHULBARI TEA ESTATE,ttwd_assam_list
+gs-as-son-005,Phulbari Tea Estate,gtac_trustea_atepfo
 gs-as-son-006,SAPOI,tea_board_registered_planters_2019
+gs-as-son-006,SAPOI TEA ESTATE,ttwd_assam_list
+gs-as-son-006,Sapoi Tea Estate,gtac_trustea_atepfo
 gs-as-son-007,SESSA,tea_board_registered_planters_2019
+gs-as-son-007,SESSA TEA ESTATE,ttwd_assam_list
+gs-as-son-007,Sessa Tea Estate (I),gtac_trustea_atepfo
 gs-as-son-008,TOPIA,tea_board_registered_planters_2019
+gs-as-son-008,Topia TE,gtac_trustea_atepfo
 gs-as-son-009,SINGRI,tea_board_registered_planters_2019
+gs-as-son-009,SINGRI TEA ESTATE,ttwd_assam_list
+gs-as-son-009,Singri Tea Estate,gtac_trustea_atepfo
 gs-as-son-010,SHYAMGURI,tea_board_registered_planters_2019
+gs-as-son-010,SHYAMGURI TEA ESTATE,ttwd_assam_list
+gs-as-son-010,Shyamguri Tea Estate,gtac_trustea_atepfo
 gs-as-son-011,TULIP T.E,tea_board_registered_planters_2019
+gs-as-son-011,TULIP,tea_board_directory_assam
+gs-as-son-011,TULIP TEA ESTATE,ttwd_assam_list
 gs-as-son-012,HARCHURAH,tea_board_registered_planters_2019
+gs-as-son-012,HARCHURAH TEA ESTATE,ttwd_assam_list
+gs-as-son-012,Harchurah Tea Estate,gtac_trustea_atepfo
 gs-as-son-013,HIRAJULI,tea_board_registered_planters_2019
+gs-as-son-013,HIRAJULI TEA ESTATE,ttwd_assam_list
+gs-as-son-013,Hirajuli T.E.,gtac_trustea_atepfo
 gs-as-son-014,GHOIRALLIE T.E.,tea_board_registered_planters_2019
+gs-as-son-014,GHOIRALLIE,tea_board_directory_assam
 gs-as-son-015,DUFFLAGHUR T.E.,tea_board_registered_planters_2019
+gs-as-son-015,DUFFLAGHUR,tea_board_directory_assam
+gs-as-son-015,DUFFLAGHUR TEA ESTATE,ttwd_assam_list
+gs-as-son-015,Dufflaghur Tea Estate,gtac_trustea_atepfo
 gs-as-son-016,DURRUNG,tea_board_registered_planters_2019
+gs-as-son-016,DURRUNG TEA ESTATE,ttwd_assam_list
+gs-as-son-016,Durrung Tea Estate,gtac_trustea_atepfo
 gs-as-son-017,DHENDAI T.E,tea_board_registered_planters_2019
+gs-as-son-017,DHENDAI,tea_board_directory_assam
+gs-as-son-017,DHENDAI TEA ESTATE,ttwd_assam_list
+gs-as-son-017,Dhendai Tea Estate,gtac_trustea_atepfo
 gs-as-son-018,DHULAPADUNG T.E,tea_board_registered_planters_2019
+gs-as-son-018,DHULAPADUNG,tea_board_directory_assam
+gs-as-son-018,DHULAPADUNG TEA ESTATE,ttwd_assam_list
+gs-as-son-018,Dhulapadung Tea Estate,gtac_trustea_atepfo
 gs-as-son-019,HOOGRAJULI,tea_board_registered_planters_2019
+gs-as-son-019,HOOGRAJULI TEA ESTATE,ttwd_assam_list
+gs-as-son-019,Hoograjuli Tea Estate,gtac_trustea_atepfo
 gs-as-son-020,NILPUR,tea_board_registered_planters_2019
+gs-as-son-020,NILPUR TEA ESTATE,ttwd_assam_list
 gs-as-son-021,NAHORANI,tea_board_registered_planters_2019
+gs-as-son-021,NAHORANI TEA ESTATE,ttwd_assam_list
+gs-as-son-021,Nahorani Tea Estate,gtac_trustea_atepfo
+gs-as-son-021,Naharani TE,gtac_trustea_atepfo
 gs-as-son-022,NARAYANPUR,tea_board_registered_planters_2019
+gs-as-son-022,NARAYANPUR TEA ESTATE,ttwd_assam_list
+gs-as-son-022,Narayanpur Tea Estate,gtac_trustea_atepfo
 gs-as-son-023,MONMOHINIPUR,tea_board_registered_planters_2019
+gs-as-son-023,MONMOHINIPUR TEA ESTATE,ttwd_assam_list
+gs-as-son-023,Monmohinipur Tea Estate,gtac_trustea_atepfo
 gs-as-son-024,ADDABARIE N,tea_board_registered_planters_2019
+gs-as-son-024,Addabarie Tea Estate,gtac_trustea_atepfo
 gs-as-son-025,BARGANG T.E,tea_board_registered_planters_2019
+gs-as-son-025,BARGANG,tea_board_directory_assam
+gs-as-son-025,BARGANG TEA ESTATE,ttwd_assam_list
+gs-as-son-025,Bargang Tea Estate,gtac_trustea_atepfo
 gs-as-son-026,BAGHMARI TEA GARDEN,tea_board_registered_planters_2019
-gs-as-son-026,Baghbari Tea Estate,pilot_research_202609
+gs-as-son-026,BAGHMARI,tea_board_directory_assam
+gs-as-son-026,BAGHMARI TEA ESTATE,ttwd_assam_list
 gs-as-son-027,BAMGAON,tea_board_registered_planters_2019
+gs-as-son-027,BAMGAON TEA ESTATE,ttwd_assam_list
+gs-as-son-027,Bamgaon TE,gtac_trustea_atepfo
 gs-as-son-028,BELSERI T.E,tea_board_registered_planters_2019
+gs-as-son-028,BELSERI,tea_board_directory_assam
+gs-as-son-028,Belseri Tea Estate,gtac_trustea_atepfo
 gs-as-son-029,BHOLAGURI T.E,tea_board_registered_planters_2019
+gs-as-son-029,BHOLAGURI,tea_board_directory_assam
+gs-as-son-029,BHOLAGURI TEA ESTATE,ttwd_assam_list
 gs-as-son-030,BORJULI T.E,tea_board_registered_planters_2019
+gs-as-son-030,BORJULI,tea_board_directory_assam
+gs-as-son-030,BORJULI TEA ESTATE,ttwd_assam_list
+gs-as-son-030,Borjuli TE,gtac_trustea_atepfo
 gs-as-son-031,BORCHOLA T.E,tea_board_registered_planters_2019
+gs-as-son-031,BORCHOLA,tea_board_directory_assam
+gs-as-son-031,Borchola TE,gtac_trustea_atepfo
 gs-as-son-032,BOROI T.E.,tea_board_registered_planters_2019
+gs-as-son-032,BOROI,tea_board_directory_assam
+gs-as-son-032,Boroi Tea Estate,gtac_trustea_atepfo
 gs-as-son-033,BORMAH JAN,tea_board_registered_planters_2019
+gs-as-son-033,Bormahjan Tea Estate,gtac_trustea_atepfo
 gs-as-son-034,CHARDWAR,tea_board_registered_planters_2019
+gs-as-son-034,Chardwar TE,gtac_trustea_atepfo
 gs-as-son-035,DEKORAI T.E,tea_board_registered_planters_2019
+gs-as-son-035,DEKORAI,tea_board_directory_assam
+gs-as-son-035,DEKORAI TEA ESTATE,ttwd_assam_list
+gs-as-son-035,Dekorai Tea Estate,gtac_trustea_atepfo
 gs-as-son-036,KOLONY T.E,tea_board_registered_planters_2019
+gs-as-son-036,KOLONY,tea_board_directory_assam
+gs-as-son-036,KOLONY TEA ESTATE,ttwd_assam_list
 gs-as-son-037,MANOBAG,tea_board_registered_planters_2019
 gs-as-son-038,TINKHARIA T.E,tea_board_registered_planters_2019
+gs-as-son-038,TINKHARIA,tea_board_directory_assam
+gs-as-son-038,TINKHARIA TEA ESTATE,ttwd_assam_list
+gs-as-son-038,Tinkharia Tea Estate,gtac_trustea_atepfo
 gs-as-son-039,TEZPORE AND GOGRA T.E,tea_board_registered_planters_2019
+gs-as-son-039,TEZPORE AND GOGRA,tea_board_directory_assam
 gs-as-son-040,SOGRA,tea_board_registered_planters_2019
+gs-as-son-040,SOGRA TEA ESTATE,ttwd_assam_list
+gs-as-son-040,SOGRA T.E.,gtac_trustea_atepfo
 gs-as-son-041,SONABHEEL,tea_board_registered_planters_2019
+gs-as-son-041,SONABHEEL TEA ESTATE,ttwd_assam_list
+gs-as-son-041,SONABHEEL TEA ESTATE,gtac_trustea_atepfo
+gs-as-son-041,Sonabheel T.E. FY,gtac_trustea_atepfo
 gs-as-son-042,SONAJULI,tea_board_registered_planters_2019
+gs-as-son-042,SONAJULI TEA ESTATE,ttwd_assam_list
+gs-as-son-042,SONAJULI TEA ESTATE,gtac_trustea_atepfo
 gs-as-son-043,TARAJULIE T.E. N,tea_board_registered_planters_2019
+gs-as-son-043,TARAJULIE,tea_board_directory_assam
+gs-as-son-043,Tarajuli Tea Estate,gtac_trustea_atepfo
+gs-as-son-043,TARAJULIE TEA ESTATE,gtac_trustea_atepfo
 gs-as-tin-001,TARA TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-001,TARA,tea_board_directory_assam
+gs-as-tin-001,Tara Tea Estate,gtac_trustea_atepfo
 gs-as-tin-002,TALUP TEA ESTATE J,tea_board_registered_planters_2019
+gs-as-tin-002,TALUP,tea_board_directory_assam
 gs-as-tin-003,SOOKERATING,tea_board_registered_planters_2019
 gs-as-tin-003,Sookerating Tea Estate,pilot_research_202609
+gs-as-tin-003,Sookerating Tea Estate,gtac_trustea_atepfo
 gs-as-tin-004,SREE KRISHNA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-004,SREE KRISHNA TEA ESTATE,ttwd_assam_list
+gs-as-tin-004,Sree Krishna Tea Estate,gtac_trustea_atepfo
 gs-as-tin-005,TIPAM,tea_board_registered_planters_2019
+gs-as-tin-005,TIPAM TEA ESTATE,ttwd_assam_list
+gs-as-tin-005,Tipam Tea Estate,gtac_trustea_atepfo
 gs-as-tin-006,TINGAMIRA,tea_board_registered_planters_2019
+gs-as-tin-006,TINGAMIRA TEA ESTATE,ttwd_assam_list
+gs-as-tin-006,Tingamira TE,gtac_trustea_atepfo
 gs-as-tin-007,MARGHERITA T.E.,tea_board_registered_planters_2019
+gs-as-tin-007,MARGHERITA,tea_board_directory_assam
+gs-as-tin-007,MARGHERITA TEA ESTATE,ttwd_assam_list
+gs-as-tin-007,Margherita Tea Estate,gtac_trustea_atepfo
 gs-as-tin-008,MANOHARPUR TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-008,MANOHARPUR,tea_board_directory_assam
 gs-as-tin-009,MAHAKALI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-009,MAHAKALI,tea_board_directory_assam
+gs-as-tin-009,Mahakali Tea Estate,gtac_trustea_atepfo
 gs-as-tin-010,MALIRAMPUR,tea_board_registered_planters_2019
+gs-as-tin-010,MALIRAMPUR TEA ESTATE,ttwd_assam_list
+gs-as-tin-010,Malirampur TE,gtac_trustea_atepfo
 gs-as-tin-011,MANGALAM,tea_board_registered_planters_2019
+gs-as-tin-011,MANGALAM TEA ESTATE,ttwd_assam_list
+gs-as-tin-011,Manglam TE,gtac_trustea_atepfo
 gs-as-tin-012,KOOMSONG,tea_board_registered_planters_2019
+gs-as-tin-012,KOOMSONG TEA ESTATE,ttwd_assam_list
+gs-as-tin-012,Koomsong Tea Estate,gtac_trustea_atepfo
 gs-as-tin-013,KONAPATHAR,tea_board_registered_planters_2019
+gs-as-tin-013,KONAPATHAR TEA ESTATE,ttwd_assam_list
+gs-as-tin-013,Konapathar TE,gtac_trustea_atepfo
 gs-as-tin-014,LANKASHI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-014,LANKASHI,tea_board_directory_assam
 gs-as-tin-014,Lankashi Tea Estate,pilot_research_202609
+gs-as-tin-014,Lankashi Tea Estate,gtac_trustea_atepfo
+gs-as-tin-014,LANKASHI TEA & SEEDS ESTATES PVT. LTD,gtac_trustea_atepfo
 gs-as-tin-015,LIMBUGURI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-015,LIMBUGURI,tea_board_directory_assam
+gs-as-tin-015,Limbuguri Tea Estate,gtac_trustea_atepfo
 gs-as-tin-016,LEDO T.E,tea_board_registered_planters_2019
+gs-as-tin-016,LEDO,tea_board_directory_assam
+gs-as-tin-016,LEDO TEA ESTATE,ttwd_assam_list
+gs-as-tin-016,LEDO TEA ESTATE,gtac_trustea_atepfo
 gs-as-tin-017,KEYHUNG TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-017,KEYHUNG,tea_board_directory_assam
+gs-as-tin-017,Keyhung Tea Estate,gtac_trustea_atepfo
 gs-as-tin-018,KESAGURI,tea_board_registered_planters_2019
+gs-as-tin-018,KESAGURI TEA ESTATE,ttwd_assam_list
 gs-as-tin-018,Kesaguri Tea Estate,pilot_research_202609
+gs-as-tin-018,Kesaguri Tea Estate,gtac_trustea_atepfo
 gs-as-tin-019,KHETOJAN,tea_board_registered_planters_2019
+gs-as-tin-019,KHETOJAN TEA ESTATE,ttwd_assam_list
+gs-as-tin-019,Khetojan TE,gtac_trustea_atepfo
 gs-as-tin-020,KHOBONG TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-020,KHOBONG,tea_board_directory_assam
+gs-as-tin-020,Khobong Tea Estate,gtac_trustea_atepfo
 gs-as-tin-021,KHATANGPANI,tea_board_registered_planters_2019
+gs-as-tin-021,KHATANGPANI TEA ESTATE,ttwd_assam_list
 gs-as-tin-021,Khatangpani Tea Estate,pilot_research_202609
+gs-as-tin-021,Khatangpani Tea Estate,gtac_trustea_atepfo
 gs-as-tin-022,KISSNESS,tea_board_registered_planters_2019
+gs-as-tin-022,Kisness TE,gtac_trustea_atepfo
 gs-as-tin-023,DEOHALL TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-023,DEOHALL,tea_board_directory_assam
+gs-as-tin-023,Deohall Tea Estate,gtac_trustea_atepfo
 gs-as-tin-024,DEHING TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-024,DEHING,tea_board_directory_assam
+gs-as-tin-024,Dehing Tea Estate,gtac_trustea_atepfo
 gs-as-tin-025,DEAMOOLIE TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-025,DEAMOOLIE,tea_board_directory_assam
+gs-as-tin-025,Deamoolie Tea Estate,gtac_trustea_atepfo
 gs-as-tin-026,DHANUKA TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-026,DHANUKA,tea_board_directory_assam
 gs-as-tin-027,DHONJAN TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-027,DHONJAN,tea_board_directory_assam
 gs-as-tin-028,DHELAKHAT TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-028,DHELAKHAT,tea_board_directory_assam
 gs-as-tin-029,DHOEDAAM TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-029,DHOEDAAM,tea_board_directory_assam
+gs-as-tin-029,Dhoedaam Tea Estate,gtac_trustea_atepfo
 gs-as-tin-030,DHOLLA TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-030,DHOLLA,tea_board_directory_assam
 gs-as-tin-031,CATO TEA & SEED,tea_board_registered_planters_2019
 gs-as-tin-032,DAIMUKHIA TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-032,DAIMUKHIA,tea_board_directory_assam
 gs-as-tin-033,CHOTA TINGRAI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-033,CHOTA TINGRAI,tea_board_directory_assam
+gs-as-tin-033,Chota Tingrai Tea Estate,gtac_trustea_atepfo
 gs-as-tin-034,CHARALI TEA & TEA SEED ESTATE,tea_board_registered_planters_2019
 gs-as-tin-035,CHANDMARI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-035,CHANDMARI,tea_board_directory_assam
 gs-as-tin-035,Chandmari Tea Estate,pilot_research_202609
+gs-as-tin-035,Chandmari Tea Estate,gtac_trustea_atepfo
 gs-as-tin-036,CHOKHANI TEA & TEA SEED,tea_board_registered_planters_2019
+gs-as-tin-036,Chowkhani Tea & Tea Seed Esta,gtac_trustea_atepfo
 gs-as-tin-037,BRAHMAJAN TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-037,BRAHMAJAN,tea_board_directory_assam
+gs-as-tin-037,Brahmajan TE,gtac_trustea_atepfo
 gs-as-tin-038,BUDLABETA TEA ESTATE J,tea_board_registered_planters_2019
+gs-as-tin-038,BUDLABETA,tea_board_directory_assam
+gs-as-tin-038,Budlabeta Tea Estate,gtac_trustea_atepfo
 gs-as-tin-039,BORBHETA TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-039,BORBHETA,tea_board_directory_assam
+gs-as-tin-039,Borbheta TE,gtac_trustea_atepfo
 gs-as-tin-040,BORDUBI TEA ESTATE D,tea_board_registered_planters_2019
+gs-as-tin-040,BORDUBI,tea_board_directory_assam
+gs-as-tin-040,Bordubi Tea Estate,gtac_trustea_atepfo
 gs-as-tin-041,BOGAPANI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-041,BOGAPANI,tea_board_directory_assam
+gs-as-tin-041,Bogapani Tea Estate,gtac_trustea_atepfo
 gs-as-tin-042,BHERJAN TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-042,BHERJAN,tea_board_directory_assam
+gs-as-tin-042,Bherjan TE,gtac_trustea_atepfo
 gs-as-tin-043,BEESAKOPIE TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-043,BEESAKOPIE,tea_board_directory_assam
+gs-as-tin-043,Beesakopie Tea Estate,gtac_trustea_atepfo
 gs-as-tin-044,BAZALONI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-044,BAZALONI,tea_board_directory_assam
+gs-as-tin-044,Bazaloni Tea Estate,gtac_trustea_atepfo
 gs-as-tin-045,BAHADUR TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-045,BAHADUR,tea_board_directory_assam
 gs-as-tin-046,BAGHBARI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-046,BAGHBARI,tea_board_directory_assam
 gs-as-tin-046,Baghbari Tea Estate,pilot_research_202609
+gs-as-tin-046,Baghbari Tea Estate,gtac_trustea_atepfo
+gs-as-tin-046,Kasera Tea Co.(P)Ltd.,gtac_trustea_atepfo
 gs-as-tin-047,BAGHJAN TEA ESTATE G,tea_board_registered_planters_2019
+gs-as-tin-047,BAGHJAN,tea_board_directory_assam
+gs-as-tin-047,Baghjan Tea Estate,gtac_trustea_atepfo
 gs-as-tin-048,BAJRANGPUR,tea_board_registered_planters_2019
+gs-as-tin-048,BAJRANGPUR TEA ESTATE,ttwd_assam_list
+gs-as-tin-048,Bajrangpur,gtac_trustea_atepfo
 gs-as-tin-049,ALAKANANDA TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-049,ALAKANANDA,tea_board_directory_assam
+gs-as-tin-049,Alakananda TE,gtac_trustea_atepfo
 gs-as-tin-050,AMBIKA TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-050,AMBIKA,tea_board_directory_assam
+gs-as-tin-050,Ambika TE,gtac_trustea_atepfo
 gs-as-tin-051,ANANDABAG TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-051,ANANDABAG,tea_board_directory_assam
 gs-as-tin-051,Ananda Bag Tea Estate,pilot_research_202609
+gs-as-tin-051,Ananda Bag Tea Estate,gtac_trustea_atepfo
 gs-as-tin-052,ANANDAPOOR TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-052,ANANDAPOOR,tea_board_directory_assam
 gs-as-tin-053,NAMDANG,tea_board_registered_planters_2019
+gs-as-tin-053,NAMDANG TEA ESTATE,ttwd_assam_list
+gs-as-tin-053,Namdang Tea Estate,gtac_trustea_atepfo
 gs-as-tin-054,NILIMA,tea_board_registered_planters_2019
+gs-as-tin-054,NILIMA TEA ESTATE,ttwd_assam_list
+gs-as-tin-054,Nilima TE,gtac_trustea_atepfo
 gs-as-tin-055,HOLLONGHABI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-055,HOLLONGHABI,tea_board_directory_assam
+gs-as-tin-055,Hollonghabi Tea Estate,gtac_trustea_atepfo
 gs-as-tin-056,HOKONGURI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-056,HOKONGURI,tea_board_directory_assam
+gs-as-tin-056,Hokonguri Tea Estate,gtac_trustea_atepfo
 gs-as-tin-057,HILIKA TEA ESTATE J,tea_board_registered_planters_2019
+gs-as-tin-057,HILIKA,tea_board_directory_assam
+gs-as-tin-057,Hilika TE,gtac_trustea_atepfo
 gs-as-tin-058,ITAKHOOLI TEA ESTATE D,tea_board_registered_planters_2019
+gs-as-tin-058,ITAKHOOLI,tea_board_directory_assam
+gs-as-tin-058,Itakhooli Tea Estate,gtac_trustea_atepfo
 gs-as-tin-059,PADUMANI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-059,PADUMANI,tea_board_directory_assam
 gs-as-tin-059,Padumani Tea Estate,pilot_research_202609
+gs-as-tin-059,Padumani Tea Estate,gtac_trustea_atepfo
+gs-as-tin-059,Podumani TE,gtac_trustea_atepfo
 gs-as-tin-060,JALPUNIA TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-060,JALPUNIA,tea_board_directory_assam
+gs-as-tin-060,Jalpunia TE,gtac_trustea_atepfo
 gs-as-tin-061,DIROK TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-061,DIROK,tea_board_directory_assam
+gs-as-tin-061,Dirok Tea Estate,gtac_trustea_atepfo
 gs-as-tin-062,DIGULTURRUNG TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-062,DIGULTURRUNG,tea_board_directory_assam
+gs-as-tin-062,Digulturrung Tea Estate,gtac_trustea_atepfo
+gs-as-tin-062,Digulturrang TE,gtac_trustea_atepfo
 gs-as-tin-063,DINJAN TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-063,DINJAN,tea_board_directory_assam
+gs-as-tin-063,Dinjan Tea Estate,gtac_trustea_atepfo
 gs-as-tin-064,DUAMARA TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-064,DUWAMARA,tea_board_directory_assam
+gs-as-tin-064,Duamara Tea Estate,gtac_trustea_atepfo
+gs-as-tin-064,DuamaraTE,gtac_trustea_atepfo
 gs-as-tin-065,GANGABARI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-065,GANGABARI,tea_board_directory_assam
 gs-as-tin-065,Gangabari Tea Estate,pilot_research_202609
+gs-as-tin-065,Gangabari Tea Estate,gtac_trustea_atepfo
 gs-as-tin-066,HATIMARA TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-066,HATIMARA,tea_board_directory_assam
 gs-as-tin-067,HAPJAN TEA ESTATE J,tea_board_registered_planters_2019
+gs-as-tin-067,HAPJAN,tea_board_directory_assam
+gs-as-tin-067,Hapjan Tea Estate,gtac_trustea_atepfo
 gs-as-tin-068,HANUMAN TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-068,HANUMAN,tea_board_directory_assam
+gs-as-tin-068,Hanuman TE,gtac_trustea_atepfo
 gs-as-tin-069,GOHAIN TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-069,GOHAIN,tea_board_directory_assam
 gs-as-tin-070,GILLAPUKRI,tea_board_registered_planters_2019
 gs-as-tin-070,Gillapukhri Tea Estate,pilot_research_202609
+gs-as-tin-070,Gillapukhri Tea Estate,gtac_trustea_atepfo
 gs-as-tin-071,VISHNU TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-071,VISHNU,tea_board_directory_assam
 gs-as-tin-072,TONGANAGAON T.E,tea_board_registered_planters_2019
+gs-as-tin-072,TONGANAGAON,tea_board_directory_assam
+gs-as-tin-072,Tonganagaon TE,gtac_trustea_atepfo
 gs-as-tin-073,TIPPUK,tea_board_registered_planters_2019
+gs-as-tin-073,TIPPUK TEA ESTATE,ttwd_assam_list
+gs-as-tin-073,Tippuk Tea Estate,gtac_trustea_atepfo
 gs-as-tin-074,SEWPUR TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-074,SEWPUR,tea_board_directory_assam
+gs-as-tin-074,Sewpur TE,gtac_trustea_atepfo
 gs-as-tin-075,SEWALI,tea_board_registered_planters_2019
+gs-as-tin-075,SEWALI TEA ESTATE,ttwd_assam_list
+gs-as-tin-075,Sewali TE,gtac_trustea_atepfo
 gs-as-tin-076,SEGUNBARI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-076,SEGUNBARI,tea_board_directory_assam
 gs-as-tin-076,Segunbari Tea Estate,pilot_research_202609
+gs-as-tin-076,Segunbari Tea Estate,gtac_trustea_atepfo
+gs-as-tin-076,Borhula (S) Tea Industries,gtac_trustea_atepfo
 gs-as-tin-077,SAVITRI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-077,SAVITRI,tea_board_directory_assam
+gs-as-tin-077,Savitri TE,gtac_trustea_atepfo
 gs-as-tin-078,SANKAR TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-078,SANKAR,tea_board_directory_assam
 gs-as-tin-078,Sankar Tea Estate,pilot_research_202609
+gs-as-tin-078,Sankar Tea Estate,gtac_trustea_atepfo
 gs-as-tin-079,SAMDANG TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-079,SAMDANG,tea_board_directory_assam
+gs-as-tin-079,Samdang Tea Estate,gtac_trustea_atepfo
 gs-as-tin-080,SAPORTOLI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-080,SAPORTOLI,tea_board_directory_assam
+gs-as-tin-080,Saportoli TE,gtac_trustea_atepfo
 gs-as-tin-081,SADASIVA TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-081,SADASIVA,tea_board_directory_assam
 gs-as-tin-081,Sadasiva Tea Estate,pilot_research_202609
+gs-as-tin-081,Sadasiva Tea Estate,gtac_trustea_atepfo
+gs-as-tin-081,Sadashiva TE,gtac_trustea_atepfo
 gs-as-tin-082,FATHEPUR TEA COMPANY,tea_board_registered_planters_2019
 gs-as-tin-083,PHILLOBARI D,tea_board_registered_planters_2019
+gs-as-tin-083,Phillobari Tea Estate,gtac_trustea_atepfo
 gs-as-tin-084,PENGAREE J,tea_board_registered_planters_2019
+gs-as-tin-084,PENGAREE TEA ESTATE,ttwd_assam_list
+gs-as-tin-084,Pengaree Tea Estate,gtac_trustea_atepfo
 gs-as-tin-085,PATKAI,tea_board_registered_planters_2019
+gs-as-tin-085,PATKAI TEA ESTATE,ttwd_assam_list
 gs-as-tin-086,RAIDANG TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-086,RAIDANG,tea_board_directory_assam
+gs-as-tin-086,Raidang Tea Estate,gtac_trustea_atepfo
 gs-as-tin-087,PARSURAM (SOUTH) TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-087,PARSURAM (SOUTH),tea_board_directory_assam
+gs-as-tin-087,Parsuram (South) TE,gtac_trustea_atepfo
 gs-as-tin-088,PARSURAM (NORTH) TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-088,PARASURAM (NORTH),tea_board_directory_assam
 gs-as-tin-089,PADUMANI,tea_board_registered_planters_2019
-gs-as-tin-089,Padumani Tea Estate,pilot_research_202609
+gs-as-tin-089,PADUMANI TEA ESTATE,ttwd_assam_list
 gs-as-tin-090,RUPAI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-090,RUPAI,tea_board_directory_assam
 gs-as-tin-091,RUNGAGORA,tea_board_registered_planters_2019
+gs-as-tin-091,RUNGAGORA TEA ESTATE,ttwd_assam_list
+gs-as-tin-091,Rungagora Tea Estate (Assam),gtac_trustea_atepfo
+gs-as-tin-091,Rungagora,gtac_trustea_atepfo
+gs-as-tin-091,Rungagura T.E.,gtac_trustea_atepfo
 gs-as-tin-092,PRABHAT TEA ESTATE,tea_board_registered_planters_2019
+gs-as-tin-092,PRABHAT,tea_board_directory_assam
 gs-as-tin-092,Prabhat Tea Estate,pilot_research_202609
+gs-as-tin-092,Prabhat Tea Estate,gtac_trustea_atepfo
 gs-as-tin-093,POWAI A,tea_board_registered_planters_2019
+gs-as-tin-093,POWAI TEA ESTATE,ttwd_assam_list
+gs-as-tin-093,Powai Tea Estate,gtac_trustea_atepfo
 gs-as-uda-001,PANEERY T.E.,tea_board_registered_planters_2019
+gs-as-uda-001,PANEERY,tea_board_directory_assam
+gs-as-uda-001,PANEERY TEA ESTATE,ttwd_assam_list
+gs-as-uda-001,Paneery Tea Estate,gtac_trustea_atepfo
 gs-as-uda-002,ORANGAJULI,tea_board_registered_planters_2019
+gs-as-uda-002,ORANGAJULI TEA ESTATE,ttwd_assam_list
+gs-as-uda-002,Orangajuli Tea Estate,gtac_trustea_atepfo
 gs-as-uda-003,ORANG,tea_board_registered_planters_2019
+gs-as-uda-003,ORANG TEA ESTATE,ttwd_assam_list
+gs-as-uda-003,Orang Tea Estate,gtac_trustea_atepfo
 gs-as-uda-004,SINGRIMARI TEA ESTATE,tea_board_registered_planters_2019
+gs-as-uda-004,SINGRIMARI,tea_board_directory_assam
 gs-as-uda-005,HATTIGOR,tea_board_registered_planters_2019
+gs-as-uda-005,Hattigor Tea Estate,gtac_trustea_atepfo
 gs-as-uda-006,DIMAKUSI,tea_board_registered_planters_2019
+gs-as-uda-006,DIMAKUSI TEA ESTATE,ttwd_assam_list
+gs-as-uda-006,Dimakusi Tea Estate,gtac_trustea_atepfo
+gs-as-dib-132,ASHOOBAG,tea_board_directory_assam
+gs-as-dib-132,ASHOOBAG TEA ESTATE,ttwd_assam_list
+gs-as-uda-007,DHUNSERI,tea_board_directory_assam
+gs-as-uda-007,DHUNSERI TEA ESTATE,ttwd_assam_list
+gs-as-uda-007,Dhunseri Tea Estate,gtac_trustea_atepfo
+gs-as-gol-058,DOORIA,tea_board_directory_assam
+gs-as-gol-058,DOORIA TEA ESTATE,ttwd_assam_list
+gs-as-gol-058,Dooria,gtac_trustea_atepfo
+gs-as-siv-028,KHONGEA,tea_board_directory_assam
+gs-as-siv-028,KHONGEA TEA ESTATE,ttwd_assam_list
+gs-as-siv-028,Khongea T.E,gtac_trustea_atepfo
+gs-as-siv-029,LAKMIJAN,tea_board_directory_assam
+gs-as-siv-029,LAKMIJAN TEA ESTATE,ttwd_assam_list
+gs-as-dib-133,MUTTUCK,tea_board_directory_assam
+gs-as-dib-133,MUTTUCK TEA ESTATE,ttwd_assam_list
+gs-as-dib-133,Muttuck Tea Estate,gtac_trustea_atepfo
+gs-as-cac-055,SREEKONA,tea_board_directory_assam
+gs-as-tin-094,TENGPANI,tea_board_directory_assam
+gs-as-tin-094,Tengapani TE,gtac_trustea_atepfo
+gs-as-tin-094,Tengpani Tea Estate,gtac_trustea_atepfo
+gs-as-jor-082,TINGALIBAM,tea_board_directory_assam
+gs-as-uda-008,BAHIPOOKRI,tea_board_directory_assam
+gs-as-uda-008,BAHIPOOKRI TEA ESTATE,ttwd_assam_list
+gs-as-uda-008,Bahipookri Tea Estate,gtac_trustea_atepfo
+gs-as-uda-009,BETTYBARI,tea_board_directory_assam
+gs-as-uda-009,BETTYBARI TEA ESTATE,ttwd_assam_list
+gs-as-uda-009,Bettybari Tea Estate,gtac_trustea_atepfo
+gs-as-siv-030,JABOKA,tea_board_directory_assam
+gs-as-siv-030,JABOKA TEA ESTATE,ttwd_assam_list
+gs-as-siv-030,Jaboka,gtac_trustea_atepfo
+gs-as-dib-134,MANOHARI,tea_board_directory_assam
+gs-as-dib-134,Manohari Tea Estate,gtac_trustea_atepfo
+gs-as-dib-134,Monohari TE,gtac_trustea_atepfo
+gs-as-bak-003,DOOMNI,tea_board_directory_assam
+gs-as-bak-003,DOOMNI TEA ESTATE,ttwd_assam_list
+gs-as-bak-003,Doomni Tea Estate,gtac_trustea_atepfo
+gs-as-jor-083,KHARIKATIA,tea_board_directory_assam
+gs-as-jor-083,Kharikatia,gtac_trustea_atepfo
+gs-as-dib-135,TARAJAN,tea_board_directory_assam
+gs-as-dib-135,TARAJAN TEA ESTATE,ttwd_assam_list
+gs-as-dib-135,TARAJAN TEA ESTATE,gtac_trustea_atepfo
+gs-as-dib-136,TEEN ALI,tea_board_directory_assam
+gs-as-dib-136,TEEN ALI TEA ESTATE,ttwd_assam_list
+gs-as-dib-136,Teenali Tea Estate,gtac_trustea_atepfo
+gs-as-kar-016,AMBA,tea_board_directory_assam
+gs-as-son-044,ARUN,tea_board_directory_assam
+gs-as-son-044,ARUN TEA ESTATE,ttwd_assam_list
+gs-as-son-044,ARUN TEA ESTATE,gtac_trustea_atepfo
+gs-as-kar-017,AUGURI,tea_board_directory_assam
+gs-as-dib-137,BAGRODIA,tea_board_directory_assam
+gs-as-dib-137,Bagrodia Tea Estate,gtac_trustea_atepfo
+gs-as-uda-010,BATELI,tea_board_directory_assam
+gs-as-uda-010,BATELI TEA ESTATE,ttwd_assam_list
+gs-as-uda-010,Bateli Tea Estate,gtac_trustea_atepfo
+gs-as-tin-095,BETJAN,tea_board_directory_assam
+gs-as-tin-095,BETJAN TEA ESTATE,ttwd_assam_list
+gs-as-tin-095,Betjan Tea Estate,gtac_trustea_atepfo
+gs-as-uda-011,BHOOTEACHANG,tea_board_directory_assam
+gs-as-uda-011,BHOOTEACHANG TEA ESTATE,ttwd_assam_list
+gs-as-uda-011,Bhooteachang Tea Estate,gtac_trustea_atepfo
+gs-as-uda-012,BUDLAPARA,tea_board_directory_assam
+gs-as-uda-012,BUDLAPARA TEA ESTATE,ttwd_assam_list
+gs-as-uda-012,Budlapara Tea Estate,gtac_trustea_atepfo
+gs-as-cac-056,COSSIPORE,tea_board_directory_assam
+gs-as-cac-056,COSSIPORE TEA ESTATE,ttwd_assam_list
+gs-as-cac-056,Cossipore,gtac_trustea_atepfo
+gs-as-dib-138,DIKSAM,tea_board_directory_assam
+gs-as-dib-138,DIKSAM TEA ESTATE,ttwd_assam_list
+gs-as-dib-138,Diksam Tea Estate,gtac_trustea_atepfo
+gs-as-dib-139,HATTIALI,tea_board_directory_assam
+gs-as-dib-139,HATTIALI TEA ESTATE,ttwd_assam_list
+gs-as-dib-139,Hattiali TE,gtac_trustea_atepfo
+gs-as-dib-139,Hattialli Tea Estate,gtac_trustea_atepfo
+gs-as-dib-140,"JOONKTOLLEE, PRAKASH PRATISTHAN, SHREE GANGA",tea_board_directory_assam
+gs-as-dib-141,JUTLIBARI,tea_board_directory_assam
+gs-as-dib-141,JUTLIBARI TEA ESTATE,ttwd_assam_list
+gs-as-dib-141,Jutlibari Tea Estate,gtac_trustea_atepfo
+gs-as-siv-031,KUNWARIBARI,tea_board_directory_assam
+gs-as-siv-031,Kunwaribari TE,gtac_trustea_atepfo
+gs-as-jor-084,MAHANAGAR,tea_board_directory_assam
+gs-as-tin-096,PANITOLA,tea_board_directory_assam
+gs-as-tin-096,PANITOLA TEA ESTATE,ttwd_assam_list
+gs-as-tin-096,Panitola Tea Estate,gtac_trustea_atepfo
+gs-as-jor-085,RANGAIHABI,tea_board_directory_assam
+gs-as-siv-032,AIDAUPUKHURI,tea_board_directory_assam
+gs-as-siv-032,AIDAUPUKHURI TEA ESTATE,ttwd_assam_list
+gs-as-jor-086,BHANIPUR,tea_board_directory_assam
+gs-as-siv-033,BISHNUPUR,tea_board_directory_assam
+gs-as-siv-033,BISHNUPUR TEA ESTATE,ttwd_assam_list
+gs-as-siv-033,Bishnupur,gtac_trustea_atepfo
+gs-as-siv-033,VISHNUPUR TEA ESTATE,gtac_trustea_atepfo
+gs-as-tin-097,DAISAJAN,tea_board_directory_assam
+gs-as-tin-097,DAISAJAN TEA ESTATE,ttwd_assam_list
+gs-as-tin-097,Daisajan Tea Estate,gtac_trustea_atepfo
+gs-as-cac-057,DOYAPORE,tea_board_directory_assam
+gs-as-cac-057,DOYAPORE TEA ESTATE,ttwd_assam_list
+gs-as-cac-057,Doyapore,gtac_trustea_atepfo
+gs-as-jor-087,DUKLINGIA,tea_board_directory_assam
+gs-as-jor-087,DUKLINGIA TEA ESTATE,ttwd_assam_list
+gs-as-jor-087,Duklingia,gtac_trustea_atepfo
+gs-as-jor-087,DUKLUNGIA TEA ESTATE,gtac_trustea_atepfo
+gs-as-gol-059,GHILLIDARY,tea_board_directory_assam
+gs-as-gol-059,Ghillidary,gtac_trustea_atepfo
+gs-as-kar-018,LENGREE,tea_board_directory_assam
+gs-as-kar-018,LENGREE TEA ESTATE,ttwd_assam_list
+gs-as-kar-018,Lengree,gtac_trustea_atepfo
+gs-as-jor-088,MANJUSHREE,tea_board_directory_assam
+gs-as-jor-088,Manjushree,gtac_trustea_atepfo
+gs-as-gol-060,MOKRUNG,tea_board_directory_assam
+gs-as-gol-060,MOKRUNG TEA ESTATE,ttwd_assam_list
+gs-as-gol-060,Mokrung,gtac_trustea_atepfo
+gs-as-bak-004,NAGRIJULI,tea_board_directory_assam
+gs-as-bak-004,NAGRIJULI TEA ESTATE,ttwd_assam_list
+gs-as-bak-004,Nagrijuli,gtac_trustea_atepfo
+gs-as-nag-021,SALONAH,tea_board_directory_assam
+gs-as-nag-021,Salonah Tea Estate,gtac_trustea_atepfo
+gs-as-hai-019,SERISPORE,tea_board_directory_assam
+gs-as-hai-019,SERISPORE TEA ESTATE,ttwd_assam_list
+gs-as-hai-019,Serispore,gtac_trustea_atepfo
+gs-as-gol-061,SINGIMARI,tea_board_directory_assam
+gs-as-gol-061,SINGIMARI TEA ESTATE,ttwd_assam_list
+gs-as-gol-061,Singimari TE,gtac_trustea_atepfo
+gs-as-siv-034,TOWKOK,tea_board_directory_assam
+gs-as-siv-034,TOWKOK TEA ESTATE,ttwd_assam_list
+gs-as-siv-034,Towkok,gtac_trustea_atepfo
+gs-as-dib-142,BOKEL,tea_board_directory_assam
+gs-as-dib-142,BOKEL TEA ESTATE,ttwd_assam_list
+gs-as-dib-142,Bokel Tea Estate,gtac_trustea_atepfo
+gs-as-tin-098,CHARALI,tea_board_directory_assam
+gs-as-tin-098,CHARALI TEA ESTATE,ttwd_assam_list
+gs-as-tin-098,Charali TE,gtac_trustea_atepfo
+gs-as-dib-143,MOKALBARI,tea_board_directory_assam
+gs-as-dib-143,MOKALBARI TEA ESTATE,ttwd_assam_list
+gs-as-dib-143,Mokalbari Tea Estate,gtac_trustea_atepfo
+gs-as-kar-019,NIRJA,tea_board_directory_assam
+gs-as-gol-062,NUMALIGHUR,tea_board_directory_assam
+gs-as-gol-062,NUMALIGHAR,gtac_trustea_atepfo
+gs-as-gol-062,Numalighur,gtac_trustea_atepfo
+gs-as-gol-063,PROBHAKAR,tea_board_directory_assam
+gs-as-son-045,SHAKOMATO,tea_board_directory_assam
+gs-as-son-045,SHAKOMATO TEA ESTATE,ttwd_assam_list
+gs-as-son-045,Shakomato Tea Estate,gtac_trustea_atepfo
+gs-as-dib-144,AZIZBAGH,tea_board_directory_assam
+gs-as-dib-144,Azizbagh Tea Estate,gtac_trustea_atepfo
+gs-as-uda-013,BORENGAJULI,tea_board_directory_assam
+gs-as-uda-013,Borengajuli Tea Estate,gtac_trustea_atepfo
+gs-as-son-046,DECKIAJULI,tea_board_directory_assam
+gs-as-son-046,DECKIAJULI TEA ESTATE,ttwd_assam_list
+gs-as-son-046,Deckiajuli Tea Estate,gtac_trustea_atepfo
+gs-as-son-046,Dhekiajuli TE,gtac_trustea_atepfo
+gs-as-uda-014,KRISHNA SUSHAIBINI,tea_board_directory_assam
+gs-as-uda-014,KRISHNA SUSHAIBINI TEA ESTATE,ttwd_assam_list
+gs-as-uda-014,Krishna Sushaibini Tea Estate,gtac_trustea_atepfo
+gs-as-uda-014,Krishnasusaibini TE,gtac_trustea_atepfo
+gs-as-dib-145,MAHADEOBARI,tea_board_directory_assam
+gs-as-dib-145,MAHADEOBARI TEA ESTATE,ttwd_assam_list
+gs-as-dib-145,Mahadeobari Tea Estate,gtac_trustea_atepfo
+gs-as-dib-146,PANICHAKUA,tea_board_directory_assam
+gs-as-dib-147,ROMAI,tea_board_directory_assam
+gs-as-dib-147,ROMAI TEA ESTATE,ttwd_assam_list
+gs-as-dib-147,Romai Tea Estate,gtac_trustea_atepfo
+gs-as-dib-148,SANTI,tea_board_directory_assam
+gs-as-dib-148,SANTI TEA ESTATE,ttwd_assam_list
+gs-as-dib-148,Sati Tea Estate,gtac_trustea_atepfo
+gs-as-kam-004,AMSONG,tea_board_directory_assam
+gs-as-dib-149,ANANDABARI,tea_board_directory_assam
+gs-as-dib-149,ANANDABARI TEA ESTATE,ttwd_assam_list
+gs-as-dib-149,Anandabari Tea Erstate,gtac_trustea_atepfo
+gs-as-kar-020,BHAWANI,tea_board_directory_assam
+gs-as-gol-064,BOKAKHAT,tea_board_directory_assam
+gs-as-gol-064,BOKAKHAT TEA ESTATE,ttwd_assam_list
+gs-as-gol-064,Bokakhat,gtac_trustea_atepfo
+gs-as-siv-035,BORSILLAH,tea_board_directory_assam
+gs-as-siv-035,BORSILLAH TEA ESTATE,ttwd_assam_list
+gs-as-siv-035,Borsillah,gtac_trustea_atepfo
+gs-as-uda-015,CHANDANA,tea_board_directory_assam
+gs-as-uda-015,CHANDANA TEA ESTATE,ttwd_assam_list
+gs-as-uda-015,Chandana TE,gtac_trustea_atepfo
+gs-as-dib-150,DEKHARI,tea_board_directory_assam
+gs-as-dib-150,ESSEL BIO RESEARCH PLANTATION (DEKHARI),tea_board_registered_planters_2019
+gs-as-gol-065,DOYANG,tea_board_directory_assam
+gs-as-gol-065,DOYANG TEA ESTATE,ttwd_assam_list
+gs-as-gol-065,Doyang TE,gtac_trustea_atepfo
+gs-as-dib-151,DUARAH BARI,tea_board_directory_assam
+gs-as-dib-151,Duarabari TE,gtac_trustea_atepfo
+gs-as-siv-036,GALEKY,tea_board_directory_assam
+gs-as-siv-036,Galekey T.E.,gtac_trustea_atepfo
+gs-as-gol-066,HAUTLEY,tea_board_directory_assam
+gs-as-gol-066,HAUTLEY TEA ESTATE,ttwd_assam_list
+gs-as-gol-066,Hautley TE,gtac_trustea_atepfo
+gs-as-kar-021,MAA SURJEE,tea_board_directory_assam
+gs-as-tin-099,MIKLYJAN,tea_board_directory_assam
+gs-as-siv-037,NEW MAJIDPUR,tea_board_directory_assam
+gs-as-siv-037,NEW MAJIDPUR TEA ESTATE,ttwd_assam_list
+gs-as-siv-038,RAIDUNG,tea_board_directory_assam
+gs-as-jor-089,SEUJEEPAM,tea_board_directory_assam
+gs-as-jor-090,DEHA,tea_board_directory_assam
+gs-as-jor-090,DEHA TEA ESTATE,ttwd_assam_list
+gs-as-jor-090,Deha,gtac_trustea_atepfo
+gs-as-uda-016,AMBICA,tea_board_directory_assam
+gs-as-uda-016,Ambica Tea Estate,gtac_trustea_atepfo
+gs-as-nag-022,JAGADAMBA,tea_board_directory_assam
+gs-as-nag-022,Jagadamba Tea Estate,gtac_trustea_atepfo
+gs-as-nag-022,Jagadomba TE,gtac_trustea_atepfo
+gs-as-tin-100,NOKHROY,tea_board_directory_assam
+gs-as-tin-100,NOKHROY TEA ESTATE,ttwd_assam_list
+gs-as-tin-100,Nokhroy Tea Estate,gtac_trustea_atepfo
+gs-as-uda-017,NONAIPARA,tea_board_directory_assam
+gs-as-uda-017,NONAIPARA TEA ESTATE,ttwd_assam_list
+gs-as-uda-017,Nonaipara Tea Estate,gtac_trustea_atepfo
+gs-as-uda-017,Nonaipara TE,gtac_trustea_atepfo
+gs-as-dib-152,PRODIP TEA COMPANY,tea_board_directory_assam
+gs-as-siv-039,HULWATING,tea_board_directory_assam
+gs-as-siv-039,Huloating TE,gtac_trustea_atepfo
+gs-as-gol-067,KOPOHUAATING RANI,tea_board_directory_assam
+gs-as-uda-018,BHERGAON,tea_board_directory_assam
+gs-as-uda-018,BHERGAON TEA ESTATE,ttwd_assam_list
+gs-as-uda-018,Bhergaon Tea Estate,gtac_trustea_atepfo
+gs-as-siv-040,LIGRI POOKRIE,tea_board_directory_assam
+gs-as-siv-040,LIGRIPOOKRIE TEA ESTATE,ttwd_assam_list
+gs-as-siv-040,Ligiripookhri TE,gtac_trustea_atepfo
+gs-as-uda-019,ATTAREEKHAT,tea_board_directory_assam
+gs-as-uda-019,ATTAREEKHAT TEA ESTATE,ttwd_assam_list
+gs-as-uda-019,Attareekhat Tea Estate,gtac_trustea_atepfo
+gs-as-siv-041,BAMON POOKRIE,tea_board_directory_assam
+gs-as-siv-041,BAMONPOOKRIE TEA ESTATE,ttwd_assam_list
+gs-as-siv-041,Bamon Pookrie,gtac_trustea_atepfo
+gs-as-tin-101,FATHEPUR,tea_board_directory_assam
+gs-as-tin-101,Fathepur TE,gtac_trustea_atepfo
+gs-as-jor-091,GORALI,tea_board_directory_assam
+gs-as-jor-092,HIRAJAN,tea_board_directory_assam
+gs-as-jor-092,HIRAJAN TEA ESTATE,ttwd_assam_list
+gs-as-jor-092,Hirajan TE,gtac_trustea_atepfo
+gs-as-dar-004,KOPATI,tea_board_directory_assam
+gs-as-dar-004,KOPATI TEA ESTATE,ttwd_assam_list
+gs-as-dar-004,Kopati Tea Estate,gtac_trustea_atepfo
+gs-as-uda-020,LAMABARI,tea_board_directory_assam
+gs-as-uda-020,LAMABARI TEA ESTATE,ttwd_assam_list
+gs-as-uda-020,Lamabari Tea Estate,gtac_trustea_atepfo
+gs-as-dib-153,LANGHARJAN,tea_board_directory_assam
+gs-as-dib-153,LANGHARJAN TEA ESTATE,ttwd_assam_list
+gs-as-dib-153,Langharjan Tea Estate,gtac_trustea_atepfo
+gs-as-dib-153,Longharjan TE,gtac_trustea_atepfo
+gs-as-kar-022,NAMBURNADI,tea_board_directory_assam
+gs-as-kar-022,Namburnadi,gtac_trustea_atepfo
+gs-as-kar-022,Numburnadi TE,gtac_trustea_atepfo
+gs-as-dib-154,KAMAKHYABARI,tea_board_directory_assam
+gs-as-dib-154,KAMAKHYABARI TEA ESTATE,ttwd_assam_list
+gs-as-dib-154,Kamakhyabari TE,gtac_trustea_atepfo
+gs-as-dib-155,JAMIRAH,tea_board_directory_assam
+gs-as-dib-155,JAMIRAH TEA ESTATE,ttwd_assam_list
+gs-as-dib-155,Jamirah Tea Estate,gtac_trustea_atepfo
+gs-as-uda-021,MAZBAT,tea_board_directory_assam
+gs-as-uda-021,MAZBAT TEA ESTATE,ttwd_assam_list
+gs-as-uda-021,Mazbat Tea Estate,gtac_trustea_atepfo
+gs-as-dib-156,PRITHUNAGAR,tea_board_directory_assam
+gs-as-dib-156,PRITHUNAGAR TEA ESTATE,ttwd_assam_list
+gs-as-dib-156,Prithunagar TE,gtac_trustea_atepfo
+gs-as-jor-093,BIRINAJAN,tea_board_directory_assam
+gs-as-bon-001,BIRJHORA,tea_board_directory_assam
+gs-as-bon-001,BIRJHORA TEA ESTATE,ttwd_assam_list
+gs-as-bon-001,Birjhora,gtac_trustea_atepfo
+gs-as-cac-058,PATHEMARA,tea_board_directory_assam
+gs-as-cac-058,Pathemara,gtac_trustea_atepfo
+gs-as-siv-042,KANU,tea_board_directory_assam
+gs-as-siv-042,KANU TEA ESTATE,ttwd_assam_list
+gs-as-siv-042,KANU TEA ESTATE,gtac_trustea_atepfo
+gs-as-dib-157,BEHEATING,tea_board_directory_assam
+gs-as-dib-157,BEHEATING TEA ESTATE,ttwd_assam_list
+gs-as-dib-157,Beheating Tea Estate,gtac_trustea_atepfo
+gs-as-dib-158,BELBARI,tea_board_directory_assam
+gs-as-dib-158,BELBARI TEA ESTATE,ttwd_assam_list
+gs-as-dib-158,Belbari TE,gtac_trustea_atepfo
+gs-as-dib-159,DINJOYE,tea_board_directory_assam
+gs-as-dib-159,DINJOYE TEA ESTATE,ttwd_assam_list
+gs-as-dib-159,Dinjoy TE,gtac_trustea_atepfo
+gs-as-dib-159,Dinjoye T.E.,gtac_trustea_atepfo
+gs-as-dib-160,JAIPUR,tea_board_directory_assam
+gs-as-dib-160,Jaipur Tea Estate,gtac_trustea_atepfo
+gs-as-siv-043,TIMONHABI,tea_board_directory_assam
+gs-as-siv-043,Timonhabi TE,gtac_trustea_atepfo
+gs-as-gol-068,BORKATONEE,tea_board_directory_assam
+gs-as-gol-068,BORKATONEE TEA ESTATE,ttwd_assam_list
+gs-as-gol-068,BORKATONEE TEA ESTATE,gtac_trustea_atepfo
+gs-as-son-047,DHERAI,tea_board_directory_assam
+gs-as-son-047,DHERAI TEA ESTATE,ttwd_assam_list
+gs-as-son-047,Dherai TE,gtac_trustea_atepfo
+gs-as-gol-069,KOOMTAI,tea_board_directory_assam
+gs-as-gol-069,Koomtai,gtac_trustea_atepfo
+gs-as-dib-161,NAMSANG,tea_board_directory_assam
+gs-as-dib-161,NAMSANG TEA ESTATE,ttwd_assam_list
+gs-as-dib-161,Namsang Tea Estate,gtac_trustea_atepfo
+gs-as-gol-070,NAWKA,tea_board_directory_assam
+gs-as-gol-070,NAWKA TEA ESTATE,ttwd_assam_list
+gs-as-gol-071,BORSAPORI,tea_board_directory_assam
+gs-as-gol-071,BORSAPORI TEA ESTATE,ttwd_assam_list
+gs-as-gol-071,Borsapori,gtac_trustea_atepfo
+gs-as-uda-022,CORRAMORE,tea_board_directory_assam
+gs-as-uda-022,CORRAMORE TEA ESTATE,ttwd_assam_list
+gs-as-uda-022,Corramore Tea Estate,gtac_trustea_atepfo
+gs-as-gol-072,GORUNGA,tea_board_directory_assam
+gs-as-gol-072,GORUNGA TEA ESTATE,ttwd_assam_list
+gs-as-dib-162,RUKONG,tea_board_directory_assam
+gs-as-dib-162,RUKONG TEA ESTATE,ttwd_assam_list
+gs-as-dib-162,Rukong TE,gtac_trustea_atepfo
+gs-as-jor-094,DESSOIE,tea_board_directory_assam
+gs-as-dib-163,DIKOM,tea_board_directory_assam
+gs-as-dib-163,DIKOM TEA ESTATE,ttwd_assam_list
+gs-as-dib-163,Dikom Tea Estate,gtac_trustea_atepfo
+gs-as-dib-164,HAPJAN PURBAT,tea_board_directory_assam
+gs-as-dib-164,Hapjan Purbat Tea Estate,gtac_trustea_atepfo
+gs-as-dib-164,Hapjan Purbot TE,gtac_trustea_atepfo
+gs-as-tin-102,NALINI,tea_board_directory_assam
+gs-as-tin-102,NALINI TEA ESTATE,ttwd_assam_list
+gs-as-cha-051,DUPHULIA,tea_board_directory_assam
+gs-as-tin-103,MANKHOWA,tea_board_directory_assam
+gs-as-tin-103,MANKHOWA TEA ESTATE,ttwd_assam_list
+gs-as-tin-103,Mankhowa Tea Estate,gtac_trustea_atepfo
+gs-as-uda-023,MAJULI,tea_board_directory_assam
+gs-as-uda-023,MAJULI TEA ESTATE,ttwd_assam_list
+gs-as-uda-023,Majuli Tea Estate,gtac_trustea_atepfo
+gs-as-gol-073,RUNGAGORA,tea_board_directory_assam
+gs-as-gol-073,RUNGAGORA TEA ESTATE,ttwd_assam_list
+gs-as-kar-023,SAKAMBARI,tea_board_directory_assam
+gs-as-kar-023,SAKAMBARI T.E.,gtac_trustea_atepfo
+gs-as-gol-074,SUNDARPUR,tea_board_directory_assam
+gs-as-tin-104,Rumaigabhoru Tea Estate,pilot_research_202609
+gs-as-tin-105,Devendra Tea Estate,pilot_research_202609
+gs-as-dib-165,L. K. Tea Estate,pilot_research_202609
+gs-as-tin-106,Brindaban Tea Estate,pilot_research_202609
+gs-as-cac-059,Hatticherra Tea Factory,gtac_trustea_blf
+gs-as-cha-052,Shantipur Tea Industries,gtac_trustea_blf
+gs-as-cha-053,Vohra Tea Factory,gtac_trustea_blf
+gs-as-dib-166,Bhagatram Tea Industries,gtac_trustea_blf
+gs-as-dib-167,Balimara Tea Factory,gtac_trustea_blf
+gs-as-dib-168,BHAJONI TEA AND AGRO LLP,gtac_trustea_blf
+gs-as-dib-168,RADHESHYAM TEA INDUSTRY,gtac_trustea_blf
+gs-as-dib-168,HIMALAYA TEA COMPANY,gtac_trustea_blf
+gs-as-dib-168,NILPUR TEA FACTORY,gtac_trustea_blf
+gs-as-dib-168,A B TEA INDUSTRIES,gtac_trustea_blf
+gs-as-dib-168,ADI SHAKTI TEA PRODUCER COMPANY LTD.,gtac_trustea_blf
+gs-as-dib-168,AHINSHA BEVERAGES PRIVATE LIMITED,gtac_trustea_blf
+gs-as-dib-168,ALAKA TEA FACTORY,gtac_trustea_blf
+gs-as-dib-168,ALUBARI TEA FACTORY,gtac_trustea_blf
+gs-as-dib-168,ARONAI TEA FIRM,gtac_trustea_blf
+gs-as-dib-168,ASSAMICA TEA INDUSTRY,gtac_trustea_blf
+gs-as-dib-168,BAKUPUKHURI TEA MANUFACTURING UNIT,gtac_trustea_blf
+gs-as-dib-168,BALAJI BEVERAGE,gtac_trustea_blf
+gs-as-dib-168,BAMUNJULI CHAI UDYOG PRIVATE LIMITED,gtac_trustea_blf
+gs-as-dib-168,BAULIPUKHURI TEA FACTORY,gtac_trustea_blf
+gs-as-dib-168,BEDETI TEA PRODUCER COMPANY LIMITED,gtac_trustea_blf
+gs-as-dib-168,BHIMDANGA TEA PRIVATE LIMITED,gtac_trustea_blf
+gs-as-dib-168,BHOLATAR TEA COMPANY,gtac_trustea_blf
+gs-as-dib-168,BIBEK TEA COMPANY,gtac_trustea_blf
+gs-as-dib-168,BORLUIT TEA PVT LTD,gtac_trustea_blf
+gs-as-dib-168,BORNOI TEA FACTORY,gtac_trustea_blf
+gs-as-dib-168,BTR TEA INDUSTRIES,gtac_trustea_blf
+gs-as-dib-168,BUROI VALLEY FARMER PRODUCER COMPANY LIMITED,gtac_trustea_blf
+gs-as-dib-168,CAMELLIA TEA INDUSTRY,gtac_trustea_blf
+gs-as-dib-168,CHAOLOONG SUKAPHA TEA PRODUCER COMPANY LTD,gtac_trustea_blf
+gs-as-dib-168,DHAN AND RANI TEA INDUSTRY,gtac_trustea_blf
+gs-as-dib-168,DHARAMPATHAR TEA COMPANY,gtac_trustea_blf
+gs-as-dib-168,DILCHA TEA PRIVATE LIMITED,gtac_trustea_blf
+gs-as-dib-168,DONA MINI TEA,gtac_trustea_blf
+gs-as-dib-168,DOOMOR DOLLONG TEA INDUSTRY,gtac_trustea_blf
+gs-as-dib-168,ENVY TEA INDUSTRY,gtac_trustea_blf
+gs-as-dib-168,GARHKHAWOI TEA PLANTATIONS PVT LTD,gtac_trustea_blf
+gs-as-dib-168,GOLIAJAN TEA PRIVATE LIMITED,gtac_trustea_blf
+gs-as-dib-168,GROW WORTH AGRITECH ASIA PRIVATE LIMITED,gtac_trustea_blf
+gs-as-dib-168,HOTEJ TEA PRODUCER COMPANY LIMITED,gtac_trustea_blf
+gs-as-dib-168,INTHEM TEA CO,gtac_trustea_blf
+gs-as-dib-168,KADAMBARI TEA INDUSTRIES,gtac_trustea_blf
+gs-as-dib-168,KANAKLATA TEA INDUSTRY,gtac_trustea_blf
+gs-as-dib-168,KATHANIBARI TEA INDUSTRY,gtac_trustea_blf
+gs-as-dib-168,KOLABIL PRIVATE LIMITED,gtac_trustea_blf
+gs-as-dib-168,LAKHIMIPAM AND PARVATIPUR TEA COMPANY,gtac_trustea_blf
+gs-as-dib-168,M D & SONS TEA FACTORY,gtac_trustea_blf
+gs-as-dib-168,MAA TEA FACTORY (MARK MAA TEA),gtac_trustea_blf
+gs-as-dib-168,MADHABPUR TEA INDUSTRIES,gtac_trustea_blf
+gs-as-dib-168,MAGNUM COMMERCIALS,gtac_trustea_blf
+gs-as-dib-168,MAIBELIA TEA INDUSTRY,gtac_trustea_blf
+gs-as-dib-168,Mazou Tea Industry,gtac_trustea_blf
+gs-as-dib-168,MEGHNA TEA INDUSTRIES,gtac_trustea_blf
+gs-as-dib-168,NAMSESU TEA FACTORY,gtac_trustea_blf
+gs-as-dib-168,NARAYNM TEA COMPANY,gtac_trustea_blf
+gs-as-dib-168,NIJARI TEA INDUSTRY,gtac_trustea_blf
+gs-as-dib-168,NIRU TEA FACTORY,gtac_trustea_blf
+gs-as-dib-168,OIL VALLEY TEA INDUSTRY,gtac_trustea_blf
+gs-as-dib-168,PABHOI GREENS AGRO INDUSTRIES PVT LTD,gtac_trustea_blf
+gs-as-dib-168,PIPAL HOLI TEA FACTORY,gtac_trustea_blf
+gs-as-dib-168,PRODHAN TEA,gtac_trustea_blf
+gs-as-dib-168,PURABI TEA FACTORY,gtac_trustea_blf
+gs-as-dib-168,PURI PURE TEA PVT LTD,gtac_trustea_blf
+gs-as-dib-168,R D MANUFACTURERS AND SUPPLIERS,gtac_trustea_blf
+gs-as-dib-168,R D TEA INDUSTRIES,gtac_trustea_blf
+gs-as-dib-168,RAJ ASSOCIATES,gtac_trustea_blf
+gs-as-dib-168,Rhino Greens,gtac_trustea_blf
+gs-as-dib-168,RUCHI TEA INDUSTRY,gtac_trustea_blf
+gs-as-dib-168,SAGAR ORGANIC TEA,gtac_trustea_blf
+gs-as-dib-168,SALASAR TEA COMPANY,gtac_trustea_blf
+gs-as-dib-168,SANSHRI TEA COMPANY,gtac_trustea_blf
+gs-as-dib-168,SARASWATI TEA INDUSTRY,gtac_trustea_blf
+gs-as-dib-168,SHREE MARUTI TEA COMPANY,gtac_trustea_blf
+gs-as-dib-168,SHRI GANPATI INDUSTRIES,gtac_trustea_blf
+gs-as-dib-168,SIRAJULI TEA INDUSTRIES,gtac_trustea_blf
+gs-as-dib-168,SIROILILY TEA INDUSTRY PRIVATE LIMITED,gtac_trustea_blf
+gs-as-dib-168,SMALL B.D TEA PRODUCER COMPANY LTD,gtac_trustea_blf
+gs-as-dib-168,SRI GAURANGA BEVERAGES PRIVATE LIMITED,gtac_trustea_blf
+gs-as-dib-168,TAKSHAK TEA FACTORY,gtac_trustea_blf
+gs-as-dib-168,TIPKAI TEA INDUSTRY PRIVATE LIMITED,gtac_trustea_blf
+gs-as-dib-168,TIRUPATI TEA FACTORY,gtac_trustea_blf
+gs-as-dib-168,TRIDENT TEA COMPANY,gtac_trustea_blf
+gs-as-dib-168,UDAIPUR TEA INDUSTRIES,gtac_trustea_blf
+gs-as-dib-169,Agarwal (Assam) Tea Factory,gtac_trustea_blf
+gs-as-dib-170,Megha Tea Factory,gtac_trustea_blf
+gs-as-dib-170,Mezengah Tea Producer Company Limited,gtac_trustea_blf
+gs-as-dib-170,Agnigarh Bio Plantations,gtac_trustea_blf
+gs-as-dib-170,Ahed Tea Factory,gtac_trustea_blf
+gs-as-dib-170,Anjali Tea Co Operative Society Ltd,gtac_trustea_blf
+gs-as-dib-170,Axom Tea Industry,gtac_trustea_blf
+gs-as-dib-170,B. L. Tea Industries,gtac_trustea_blf
+gs-as-dib-170,Behali Tea Co. Pvt. Ltd.,gtac_trustea_blf
+gs-as-dib-170,Birhang Tea Industries,gtac_trustea_blf
+gs-as-dib-170,Bodoland Tea Company Pvt. Ltd,gtac_trustea_blf
+gs-as-dib-170,Borpambalichang Tea Producer Company Limited,gtac_trustea_blf
+gs-as-dib-170,Borsola Tea Co. Pvt. Ltd.,gtac_trustea_blf
+gs-as-dib-170,Fusion Industries,gtac_trustea_blf
+gs-as-dib-170,Gangmou Self Help Tea Growers & Tea Industry Co-Operative Society,gtac_trustea_blf
+gs-as-dib-170,Gautam Tea Plantation Pvt. Ltd,gtac_trustea_blf
+gs-as-dib-170,Gibbon Agro Tea Product Pvt Ltd,gtac_trustea_blf
+gs-as-dib-170,Helembari Tea Factory,gtac_trustea_blf
+gs-as-dib-170,Henguli Industries,gtac_trustea_blf
+gs-as-dib-170,Janani Tea Industry,gtac_trustea_blf
+gs-as-dib-170,JRC Tea Company,gtac_trustea_blf
+gs-as-dib-170,Kafeucha Tea Factory,gtac_trustea_blf
+gs-as-dib-170,Kanchan Tea Industry,gtac_trustea_blf
+gs-as-dib-170,Kaziranga Tea Company,gtac_trustea_blf
+gs-as-dib-170,Kaziranga Tea Industry,gtac_trustea_blf
+gs-as-dib-170,Kolong Tea Factory,gtac_trustea_blf
+gs-as-dib-170,Luhit Tea Co. Pvt. Ltd.,gtac_trustea_blf
+gs-as-dib-170,Melamati Industries,gtac_trustea_blf
+gs-as-dib-170,Monaka Tea Company,gtac_trustea_blf
+gs-as-dib-170,Mother Tea Factory Co-Operative Society Ltd.,gtac_trustea_blf
+gs-as-dib-170,Nath Tea Factory,gtac_trustea_blf
+gs-as-dib-170,Nirmala Tea Industry,gtac_trustea_blf
+gs-as-dib-170,P & G Tea Manufacturing Industries,gtac_trustea_blf
+gs-as-dib-170,P. M. TEA INDUSTRIES,gtac_trustea_blf
+gs-as-dib-170,Pulibor Tea Pvt. Ltd.,gtac_trustea_blf
+gs-as-dib-170,Raja Tea Industries,gtac_trustea_blf
+gs-as-dib-170,Rekeya Tea Industry,gtac_trustea_blf
+gs-as-dib-170,Rhino Assam Tea Processing Enterprises,gtac_trustea_blf
+gs-as-dib-170,Rhino Tea Factory,gtac_trustea_blf
+gs-as-dib-170,Saikia Tea Industries,gtac_trustea_blf
+gs-as-dib-170,Sanjeevani Tea Industries,gtac_trustea_blf
+gs-as-dib-170,Shristi Tea Industry,gtac_trustea_blf
+gs-as-dib-170,Woisele Tea Industries,gtac_trustea_blf
+gs-as-dib-171,Joonktollee Tea Factory,gtac_trustea_blf
+gs-as-tin-107,Suraj(Assam) Tea Factory,gtac_trustea_blf
+gs-as-gol-075,FURKATING TEA FACTORY & STG,gtac_trustea_blf
+gs-as-gol-076,Krishna Tea Factory,gtac_trustea_blf
+gs-as-gol-077,Koopahuating Tea Factory,gtac_trustea_blf
+gs-as-jor-095,GOHAINBAREE TEA FACTORY & STGS,gtac_trustea_blf
+gs-as-jor-096,NEW SONWAL TEA ESTATE &SHG,gtac_trustea_blf
+gs-as-jor-097,Jogibheta Tea Factory,gtac_trustea_blf
+gs-as-jor-098,Damayanti Tea Industries,gtac_trustea_blf
+gs-as-kar-024,RANGSALI TEA FACTORY,gtac_trustea_blf
+gs-as-nag-023,DEJOO VALLEY TEA FACTORY,gtac_trustea_blf
+gs-as-siv-044,TIOK TEA ESTATE & STG,gtac_trustea_blf
+gs-as-son-048,GHOIRALLIE TEA ESTATE FACTORY & STG,gtac_trustea_blf
+gs-as-lak-012,Bholaguri Tea Industries,gtac_trustea_blf
+gs-as-son-049,Kolony Tea,gtac_trustea_blf
+gs-as-tin-108,DHOLLA TEA ESTATE & FACTORY,gtac_trustea_blf
+gs-as-tin-109,BAHADUR TEA ESTATE-STG,gtac_trustea_blf
+gs-as-tin-110,TALUP TEA ESTATE FACTORY,gtac_trustea_blf
+gs-as-dib-172,BARUAH TEA FACTORY,gtac_trustea_blf
+gs-as-dib-173,BORSILLAH TEA ESTATE FACTORY II,gtac_trustea_blf
+gs-as-dib-174,Chandpur Tea Planters & Industries,gtac_trustea_blf
+gs-as-tin-111,DHANSRI TEA INDUSTRIESDHANSRI TEA FACTORY & STGS,gtac_trustea_blf
+gs-as-tin-112,HATIBARI TEA FACTORY,gtac_trustea_blf
+gs-as-gol-078,Gorompani Tea Factory,gtac_trustea_blf
+gs-as-dib-175,LAKHESHWARI TEA INDUSTRIES LAKHESHWARI TEA FACTORY & STGS,gtac_trustea_blf
+gs-as-dib-175,LAKHESHWARI TEA FACTORY & STGS,gtac_trustea_blf
+gs-as-dib-176,MADHHUPUR TEA ESTATE FACTORY & STG,gtac_trustea_blf
+gs-as-dib-177,Murari Tea Industries,gtac_trustea_blf
+gs-as-dib-178,Rajajuli Tea Factory,gtac_trustea_blf
+gs-as-dib-179,RAMESHWARA TEA PROCESSING UNIT RAMESHWARA TEA FACTORY & STG,gtac_trustea_blf
+gs-as-dib-179,RAMESHWARA TEA FACTORY & STG,gtac_trustea_blf
+gs-as-dib-180,RAMJULI TEA COMPANYRAMJULI TEA FACTORY,gtac_trustea_blf
+gs-as-dib-181,ROYAL TEA COMPANYPARVATI TEA FACTORY & STG,gtac_trustea_blf
+gs-as-gol-079,SANJIV TEA INDUSTRIES PVT LTD SANJIV TEA INDUSTRIES PVT LTD,gtac_trustea_blf
+gs-as-gol-079,SANJIV TEA INDUSTRIES PVT LTD,gtac_trustea_blf
+gs-as-dib-182,MANAKAMNA TEA INDUSTRIES PRIVATE LIMITED,gtac_trustea_blf
+gs-as-dib-183,RANGLAL TEA & INDUSTRIES PRIVATE LIMITED,gtac_trustea_blf
+gs-as-dib-184,A & T ASSOCIATES,gtac_trustea_blf
+gs-as-dib-185,Abg Cha Udyog,gtac_trustea_blf
+gs-as-dib-186,Abutani Tea Company,gtac_trustea_blf
+gs-as-dib-187,Aditya Mini Tea Processing Unit,gtac_trustea_blf
+gs-as-dib-188,Aft Tea Factory,gtac_trustea_blf
+gs-as-dib-189,Aidaupukhuri Tea Factory,gtac_trustea_blf
+gs-as-dib-190,AMVED TEA PRIVATE LIMITED,gtac_trustea_blf
+gs-as-tin-113,Anjani Tea Factory,gtac_trustea_blf
+gs-as-dib-191,Ankur Tea Industries,gtac_trustea_blf
+gs-as-dib-192,ANOKHI TEA BARI,gtac_trustea_blf
+gs-as-dib-193,Anupam Tea Factory,gtac_trustea_blf
+gs-as-dib-194,Arin Tea Factory,gtac_trustea_blf
+gs-as-dib-195,Aronai Tea Factory,gtac_trustea_blf
+gs-as-dib-196,Arotee Agro Pvt Ltd,gtac_trustea_blf
+gs-as-dib-197,Arun & Dherai Te,gtac_trustea_blf
+gs-as-dib-198,Aryaan Tea Factory,gtac_trustea_blf
+gs-as-dib-199,Ashirvad Tea Industry,gtac_trustea_blf
+gs-as-tin-114,Assam Gold Tea Industry,gtac_trustea_blf
+gs-as-dib-200,Assam Gold Tea Private Limited,gtac_trustea_blf
+gs-as-dib-201,Assam Natural Tea Products,gtac_trustea_blf
+gs-as-dib-202,Assam Tea Industries,gtac_trustea_blf
+gs-as-dib-203,Atco Tea Factory,gtac_trustea_blf
+gs-as-tin-115,Auguri Tea Factory,gtac_trustea_blf
+gs-as-gol-080,Auro Tea Co.(P)Ltd.,gtac_trustea_blf
+gs-as-dib-204,B L Tea Factory,gtac_trustea_blf
+gs-as-dib-205,Baghamvar Tea Company,gtac_trustea_blf
+gs-as-dib-206,Bagrodia Clonal Tea Factory,gtac_trustea_blf
+gs-as-dib-207,Bagrodia East Tea Factory,gtac_trustea_blf
+gs-as-dib-208,Balaji Tea Factory,gtac_trustea_blf
+gs-as-dib-209,Balijan Tea Factory,gtac_trustea_blf
+gs-as-dib-210,Balijan Tea Factory (B.L.F.),gtac_trustea_blf
+gs-as-dib-211,BANZARA TEA INDUSTRIES,gtac_trustea_blf
+gs-as-dib-212,Barekuri Organic Farmers and Tea Producer Company Limited,gtac_trustea_blf
+gs-as-dib-213,BARMAN TEA COMPANY,gtac_trustea_blf
+gs-as-dib-214,BASUMATI KSHUDRA CHA UTPADAK SWANIRVAR WELFARE SOCIETY,gtac_trustea_blf
+gs-as-dib-215,Begoti Tea Producer Company Limited,gtac_trustea_blf
+gs-as-dib-216,BHABENDRA NARAH MTG & TEA INDUSTRY,gtac_trustea_blf
+gs-as-dib-217,Bhadra Tea Factory (17.11.2005),gtac_trustea_blf
+gs-as-dib-218,Bhagyalashmi Tea Factory,gtac_trustea_blf
+gs-as-dib-219,Bhairabi Tea Producer Company Limited,gtac_trustea_blf
+gs-as-dib-220,Bhavani Tea Industries,gtac_trustea_blf
+gs-as-dib-221,Bhawanipur Tea Factory,gtac_trustea_blf
+gs-as-dib-222,Bijaylakshmi Tea Industries,gtac_trustea_blf
+gs-as-dib-223,BIMALA CHHA UDYOG,gtac_trustea_blf
+gs-as-dib-224,Bishnupriya Tea Industries,gtac_trustea_blf
+gs-as-bis-016,Biswanath Tea Factory,gtac_trustea_blf
+gs-as-dib-225,BLTI FACTORY & STG,gtac_trustea_blf
+gs-as-dib-226,Bochapathar Tea Factory,gtac_trustea_blf
+gs-as-dib-227,Bogibeel Tea Industries Llp,gtac_trustea_blf
+gs-as-dib-228,Bohagi Tea Factory,gtac_trustea_blf
+gs-as-dib-229,Bohniman Tea Factory,gtac_trustea_blf
+gs-as-dib-230,Bora Tea Factory,gtac_trustea_blf
+gs-as-tin-116,Borbil Tea Factory,gtac_trustea_blf
+gs-as-kar-025,Borpathar Tea Co.Llp,gtac_trustea_blf
+gs-as-dib-231,Brahmaputra Tea Industries,gtac_trustea_blf
+gs-as-dib-232,Buridehing Tea Company,gtac_trustea_blf
+gs-as-tin-117,Century Tea Co.,gtac_trustea_blf
+gs-as-tin-118,Cha-Indica Tea Factory,gtac_trustea_blf
+gs-as-dib-233,Chandra Prabha Tea Factory,gtac_trustea_blf
+gs-as-dib-234,Chandra Tea Factory,gtac_trustea_blf
+gs-as-dib-235,Chandraawati Tea LLP,gtac_trustea_blf
+gs-as-dib-236,Chandramohan Tea Factory,gtac_trustea_blf
+gs-as-cha-054,Charaideo Orthodox & Green Tea,gtac_trustea_blf
+gs-as-tin-119,Chenimai Tea Factory,gtac_trustea_blf
+gs-as-dib-237,CHESSA TEA FACTORY PRIVATE LIMITED,gtac_trustea_blf
+gs-as-dib-238,CHUNGIBARIE TEA ESTATES P LTD-STG,gtac_trustea_blf
+gs-as-dib-239,Chungibarie Tea Factory,gtac_trustea_blf
+gs-as-tin-120,Classic Tea Company,gtac_trustea_blf
+gs-as-dib-240,CLASSIC TEA COMPANY P. LTD & STG,gtac_trustea_blf
+gs-as-dib-241,Contemporary Industries Ltd,gtac_trustea_blf
+gs-as-dib-242,Copper Infusion Agro LLP-Bagrodia East Tea Factory,gtac_trustea_blf
+gs-as-tin-121,Cornhill Tea Factory,gtac_trustea_blf
+gs-as-dib-243,DALANI TEA PRODUCER COMPANY LIMITED,gtac_trustea_blf
+gs-as-tin-122,Debendra Tea Factory,gtac_trustea_blf
+gs-as-jor-099,Deha Tea Factory,gtac_trustea_blf
+gs-as-dib-244,Dekhari Tea Factory,gtac_trustea_blf
+gs-as-dib-245,Demoja Tea Factory,gtac_trustea_blf
+gs-as-dib-246,DEOBAARI TEA INDUSTRY,gtac_trustea_blf
+gs-as-tin-123,Deodarshan Tea Factory,gtac_trustea_blf
+gs-as-dib-247,DHALAI TEA PROCESSING CO. OPT. FACTORY,gtac_trustea_blf
+gs-as-dib-248,DHANASHREE TEA INDUSTRIES,gtac_trustea_blf
+gs-as-dib-249,Dhanshiri Tea Factory,gtac_trustea_blf
+gs-as-dib-250,Dhanshree Tea Factory,gtac_trustea_blf
+gs-as-dib-251,Dhansiri Bhavani Tea Private Limited,gtac_trustea_blf
+gs-as-dib-252,Dhapi Tea Co.,gtac_trustea_blf
+gs-as-dhe-001,Dhemajibari Tea Private Limited,gtac_trustea_blf
+gs-as-dib-253,Dhoolie Tea Factory,gtac_trustea_blf
+gs-as-dib-254,Dhurjyoti Tea Fctory,gtac_trustea_blf
+gs-as-dib-255,Diamond Tea Industries,gtac_trustea_blf
+gs-as-dib-256,DIFFLOO TEA ESTATE & SMALL TEA GROWERS,gtac_trustea_blf
+gs-as-dib-257,Dihingia Tea Processing Unit,gtac_trustea_blf
+gs-as-dib-258,Divijuli Tea Factory,gtac_trustea_blf
+gs-as-tin-124,Dohutia Tea Factory,gtac_trustea_blf
+gs-as-tin-125,Dowamara Tea Factory,gtac_trustea_blf
+gs-as-dib-259,Durga Tea Company,gtac_trustea_blf
+gs-as-dib-260,Durga Tea Factory,gtac_trustea_blf
+gs-as-dib-261,Eugene Tea Producer Company Limited,gtac_trustea_blf
+gs-as-tin-126,Everassam Tea Factory,gtac_trustea_blf
+gs-as-dib-262,Farnaaz Tea Factory,gtac_trustea_blf
+gs-as-dib-263,FATHEPUR TEA FACTROY,gtac_trustea_blf
+gs-as-dib-264,Feroze Tea Factory,gtac_trustea_blf
+gs-as-dib-265,Friends Tea Industries,gtac_trustea_blf
+gs-as-dib-266,Gamiri Tea Producer Company Limited,gtac_trustea_blf
+gs-as-dib-267,Gangotri Tea Factory,gtac_trustea_blf
+gs-as-dib-268,Gauri Tea Factory,gtac_trustea_blf
+gs-as-dib-269,Gauripur Tea Industry,gtac_trustea_blf
+gs-as-tin-127,Gautambari Tea Factory,gtac_trustea_blf
+gs-as-dib-270,Gohaijan Tea Factory,gtac_trustea_blf
+gs-as-dib-271,GOIPANI TEA COMPANY,gtac_trustea_blf
+gs-as-gol-081,GOLAGHAT BIO TEA PROCESSING UNIT,gtac_trustea_blf
+gs-as-gol-082,Golaghat Tea Makers,gtac_trustea_blf
+gs-as-dib-272,Goshainbheti Tea Factory,gtac_trustea_blf
+gs-as-dib-273,Green Assam Tea Industires,gtac_trustea_blf
+gs-as-tin-128,GREEN ASSAM TEA INDUSTRIES,gtac_trustea_blf
+gs-as-dib-274,Green Asssam Co. Pvt. Ltd.,gtac_trustea_blf
+gs-as-tin-129,Green Gold Tea Industries,gtac_trustea_blf
+gs-as-dib-275,Green Heritage Tea Factory,gtac_trustea_blf
+gs-as-dib-276,Green Twigs Tea Company,gtac_trustea_blf
+gs-as-tin-130,Green Valley STG,gtac_trustea_blf
+gs-as-dib-277,Greenfield Crops Private Limited,gtac_trustea_blf
+gs-as-dib-278,GRIP TEA INDUSTRY,gtac_trustea_blf
+gs-as-dib-279,Gubinda Mohaprobhu Tea Factory,gtac_trustea_blf
+gs-as-dib-280,Gwrlwi Bilai Stg Society,gtac_trustea_blf
+gs-as-dib-281,Habung Tea & Industries Pvt Ltd,gtac_trustea_blf
+gs-as-dib-282,HAISWARIYA TEA PRIVATE LIMITED,gtac_trustea_blf
+gs-as-tin-131,Hamukjan Tea Factory,gtac_trustea_blf
+gs-as-cha-055,Handique Tea Factory,gtac_trustea_blf
+gs-as-dib-283,Hatigor Tea Factory,gtac_trustea_blf
+gs-as-dib-284,Horujan Tea Factory,gtac_trustea_blf
+gs-as-dib-285,Hukajan Tea Industry Llp,gtac_trustea_blf
+gs-as-dib-286,Hunjyoti Tea Factory,gtac_trustea_blf
+gs-as-dib-287,Huplongcherra Tea Factory,gtac_trustea_blf
+gs-as-dib-288,Indo Assam Tea Factory,gtac_trustea_blf
+gs-as-dib-289,ISHAR TEA COMPANY PVT LTD - SHG,gtac_trustea_blf
+gs-as-cha-056,Ishwar Tea Co.Pvt.Ltd.,gtac_trustea_blf
+gs-as-tin-132,Jagunbari Tea Factory,gtac_trustea_blf
+gs-as-dib-290,Jai Hanuman Tea Factory,gtac_trustea_blf
+gs-as-dib-291,Jai Shree Krishna Tea Company,gtac_trustea_blf
+gs-as-dib-292,JAIGURU AGRO PRODUCTS,gtac_trustea_blf
+gs-as-dib-293,Jallan Mani Tea Co. Pvt. Ltd.,gtac_trustea_blf
+gs-as-dib-294,Jallan Mani Tea Factory,gtac_trustea_blf
+gs-as-dib-295,Jamguri,gtac_trustea_blf
+gs-as-dib-296,Jangfai Tea Pvt Ltd,gtac_trustea_blf
+gs-as-dib-297,Japi Tea Factory,gtac_trustea_blf
+gs-as-dib-298,Jayanti Tea Factory,gtac_trustea_blf
+gs-as-dib-299,JG Tea Industry,gtac_trustea_blf
+gs-as-dib-300,Jodhpur Tea & Industries (P) Ltd,gtac_trustea_blf
+gs-as-dib-301,Jorbagh Tea Factory,gtac_trustea_blf
+gs-as-siv-045,JOYA TEA ESTATE,gtac_trustea_blf
+gs-as-dib-302,Jwnglary Agro & Tea Producer Company Limited,gtac_trustea_blf
+gs-as-dib-303,Jyotsna Tea Factory,gtac_trustea_blf
+gs-as-dib-304,Kadamba Tea Company,gtac_trustea_blf
+gs-as-dib-305,KAKAJAN TEA ESTATE & FACTORY with STG,gtac_trustea_blf
+gs-as-tin-133,Kako Tea Factory,gtac_trustea_blf
+gs-as-tin-134,Kakopathar Tea Factory,gtac_trustea_blf
+gs-as-dib-306,Kamala Tea Processing Udyog,gtac_trustea_blf
+gs-as-dib-307,Kamarbandha Tea Factory,gtac_trustea_blf
+gs-as-dib-308,KANGCHENJUNGA TEA FACTORY,gtac_trustea_blf
+gs-as-dib-309,Kankaria Tea Llp,gtac_trustea_blf
+gs-as-dib-310,Kaziranga Tea Manufacturers,gtac_trustea_blf
+gs-as-tin-135,Kesaria (Assam) Tea Factory,gtac_trustea_blf
+gs-as-dib-311,Keshan Tea Factory,gtac_trustea_blf
+gs-as-dib-312,Khangkio Tea Factory,gtac_trustea_blf
+gs-as-dib-313,Kharsang Tea Factory,gtac_trustea_blf
+gs-as-dib-314,Khawrang Valley Tea Producer Company Ltd,gtac_trustea_blf
+gs-as-dib-315,Khedelapara Tea Factory,gtac_trustea_blf
+gs-as-dib-316,Kherem Tea Company,gtac_trustea_blf
+gs-as-dib-317,Kingly Agrotech,gtac_trustea_blf
+gs-as-dib-318,Kishanlal Rukmanidevitea Private Limited,gtac_trustea_blf
+gs-as-dib-319,Konyak Tea Products,gtac_trustea_blf
+gs-as-dib-320,Koriapani Tea Industry,gtac_trustea_blf
+gs-as-dib-321,Krisshivsai Tea Producers,gtac_trustea_blf
+gs-as-dib-322,KUHIPAAT TEA INDUSTRY LLP,gtac_trustea_blf
+gs-as-dib-323,Kungfra Tea Factory,gtac_trustea_blf
+gs-as-dib-324,Lakheswari Tea Factory,gtac_trustea_blf
+gs-as-dib-325,Lakhimi Tea Factory,gtac_trustea_blf
+gs-as-dib-326,Lal Bagan Tea Llp,gtac_trustea_blf
+gs-as-dib-327,Laluk Tea Factory,gtac_trustea_blf
+gs-as-dib-328,Laojan Tea Factory,gtac_trustea_blf
+gs-as-dib-329,"LATTAKOOJAN TEA ESTATE,FACTORY AND MEGA FACTORY & STG",gtac_trustea_blf
+gs-as-dib-330,Laxmi Tea Industries,gtac_trustea_blf
+gs-as-dib-331,LAXMI TEA PROCESSORS COMPANY PVT LTD,gtac_trustea_blf
+gs-as-dib-332,Laxmibari Tea Factory,gtac_trustea_blf
+gs-as-dib-333,Lekhapani Tea Factory,gtac_trustea_blf
+gs-as-dib-334,Lenda Tea Factory,gtac_trustea_blf
+gs-as-tin-136,Longtong Tea Factory,gtac_trustea_blf
+gs-as-dib-335,M/S JAGADAMBA TEA & FOOD INDUSTRIES,gtac_trustea_blf
+gs-as-tin-137,M/S. Bishnu Tea Company Pvt Ltd,gtac_trustea_blf
+gs-as-dib-336,M/S. Dhansri Tea Industries,gtac_trustea_blf
+gs-as-dib-337,M/S. Hatidubi Tea Company,gtac_trustea_blf
+gs-as-dib-338,M/S. Lakshmi Tea Factory,gtac_trustea_blf
+gs-as-dib-339,M/S. Ramjuli Tea Company,gtac_trustea_blf
+gs-as-dib-340,M/S. Rongpur Tea Industries,gtac_trustea_blf
+gs-as-dib-341,Maa Kamakhya Tea Industry,gtac_trustea_blf
+gs-as-tin-138,Maa Tea Industry,gtac_trustea_blf
+gs-as-dib-342,Maha Laxmi Tea Co.,gtac_trustea_blf
+gs-as-dib-343,Mahakali Tea Company Pvt Ltd,gtac_trustea_blf
+gs-as-dib-344,Mahalaxmi Tea Industry,gtac_trustea_blf
+gs-as-tin-139,Malibru Tea Factory,gtac_trustea_blf
+gs-as-tin-140,Mandhania Tea Factory,gtac_trustea_blf
+gs-as-gol-083,Mangla Tea Factory,gtac_trustea_blf
+gs-as-dib-345,Manpasand Tea Factory,gtac_trustea_blf
+gs-as-dib-346,Manu Tea Factory,gtac_trustea_blf
+gs-as-dib-347,Maruti Tea Factory,gtac_trustea_blf
+gs-as-dib-348,Mayank Tea Company,gtac_trustea_blf
+gs-as-dib-349,Mayuri Tea Industry,gtac_trustea_blf
+gs-as-dib-350,MCM Tea Company,gtac_trustea_blf
+gs-as-jor-100,Mezenga Tea Industry,gtac_trustea_blf
+gs-as-cha-057,Modi Tea & Industries(P)Ltd.,gtac_trustea_blf
+gs-as-tin-141,Mohini Tea Factory,gtac_trustea_blf
+gs-as-dib-351,Moirong Tea Factory,gtac_trustea_blf
+gs-as-tin-142,Monkhooli Tea Factory(B.L.F.),gtac_trustea_blf
+gs-as-dib-352,Mritunjoy Tea Co.(P)Ltd.,gtac_trustea_blf
+gs-as-dib-353,Munin Phukan Agro Estate,gtac_trustea_blf
+gs-as-dib-354,N. R. Tea Factory,gtac_trustea_blf
+gs-as-dib-355,NABIBON TEA COMPANY,gtac_trustea_blf
+gs-as-dib-356,Nahorjuri Tea Factory,gtac_trustea_blf
+gs-as-dib-357,Nalapara Tea Company,gtac_trustea_blf
+gs-as-dib-358,Nalini Tea Factory,gtac_trustea_blf
+gs-as-dib-359,Naltoli Tea Private Limited,gtac_trustea_blf
+gs-as-dib-360,Namashya Tea Llp,gtac_trustea_blf
+gs-as-dib-361,NARAYANA TEA INDUSTRIES,gtac_trustea_blf
+gs-as-jor-101,Narayanpur,gtac_trustea_blf
+gs-as-dib-362,Narendrapur Cha Bagan,gtac_trustea_blf
+gs-as-dib-363,Nau-Pukhuri Tea Factory,gtac_trustea_blf
+gs-as-dib-364,Neelamber Tea Llp,gtac_trustea_blf
+gs-as-tin-143,Nefaa Tea Industries,gtac_trustea_blf
+gs-as-dib-365,New Hapjan Tea Factory,gtac_trustea_blf
+gs-as-tin-144,Nirmalbari Tea Company,gtac_trustea_blf
+gs-as-tin-145,Nivedita Tea Factory (B.L.F),gtac_trustea_blf
+gs-as-dib-366,North Bank Tea Factory,gtac_trustea_blf
+gs-as-dib-367,O.G.M. TEA COMPANY,gtac_trustea_blf
+gs-as-dib-368,PADMA TEA FACTORY,gtac_trustea_blf
+gs-as-dib-369,Padumoni Tea Factory,gtac_trustea_blf
+gs-as-dib-370,Pakowal Tea Company,gtac_trustea_blf
+gs-as-dib-371,PARAMESHWARI TEA COMPANY & STG,gtac_trustea_blf
+gs-as-dib-372,Parameswari Tea Company,gtac_trustea_blf
+gs-as-tin-146,Parvati Tea Factory,gtac_trustea_blf
+gs-as-dib-373,Parvati Tea Factory (A Unit Of Royal Tea Company),gtac_trustea_blf
+gs-as-tin-147,Patkai Tea Factory,gtac_trustea_blf
+gs-as-dib-374,Patkai Tea Industry,gtac_trustea_blf
+gs-as-tin-148,Patwari Tea Factory,gtac_trustea_blf
+gs-as-dib-375,Pengareegarh Tea Factory,gtac_trustea_blf
+gs-as-tin-149,PENGREEGARH TEA COMPANY,gtac_trustea_blf
+gs-as-dib-376,Phung Tea LLP,gtac_trustea_blf
+gs-as-jor-102,Prabhuni Tea Factory ( From 2006 ),gtac_trustea_blf
+gs-as-dib-377,PREMIER TEA INDUSTRIES AND STG,gtac_trustea_blf
+gs-as-tin-150,Primax Tea Factory,gtac_trustea_blf
+gs-as-dib-378,Prishnibha Tea Industries Private Limited,gtac_trustea_blf
+gs-as-dib-379,Pubjyoti Tea Private Limited,gtac_trustea_blf
+gs-as-dib-380,Purbanchal Tea Industries Private Limited,gtac_trustea_blf
+gs-as-dib-381,R.K. Tea Factory,gtac_trustea_blf
+gs-as-dib-382,Radha Tea Factory,gtac_trustea_blf
+gs-as-dib-383,Rajakhat Tea Industries Llp,gtac_trustea_blf
+gs-as-dib-384,Rajshree Tea Factory,gtac_trustea_blf
+gs-as-dib-385,Rama Tea Factory,gtac_trustea_blf
+gs-as-dib-386,Ramawatarjee Tea Factory,gtac_trustea_blf
+gs-as-dib-387,Rameswara Tea Factory,gtac_trustea_blf
+gs-as-cha-058,Rangchali Tea Factory,gtac_trustea_blf
+gs-as-dib-388,Rangdoi Tea Factory,gtac_trustea_blf
+gs-as-dib-389,Rangoli Tea Factory,gtac_trustea_blf
+gs-as-dib-390,Ratanpur Tea Company,gtac_trustea_blf
+gs-as-dib-391,Ratowa Tea Producer Company Limited,gtac_trustea_blf
+gs-as-dib-392,Real Assam Tea Industries,gtac_trustea_blf
+gs-as-dib-393,REGINA TEA COMPANY P. LTD,gtac_trustea_blf
+gs-as-tin-151,Regina Tea Factory,gtac_trustea_blf
+gs-as-dib-394,Rekeya Tea Factory,gtac_trustea_blf
+gs-as-tin-152,Reliance Tea Factory,gtac_trustea_blf
+gs-as-dib-395,Rhino Industries,gtac_trustea_blf
+gs-as-dib-396,Royal Tea Company,gtac_trustea_blf
+gs-as-dib-397,Royal Tea Factory,gtac_trustea_blf
+gs-as-dib-398,RUNGAGORA & LANGHARJAN,gtac_trustea_blf
+gs-as-dib-399,RUPAI BOUGHT LEAF FACTORY & STG,gtac_trustea_blf
+gs-as-tin-153,Rupai Tea Factory,gtac_trustea_blf
+gs-as-dib-400,Rupai Tea Industry,gtac_trustea_blf
+gs-as-dib-401,Rwdwmsha Tea Producer Company Ltd,gtac_trustea_blf
+gs-as-dib-402,Sameer Tea Enterprise,gtac_trustea_blf
+gs-as-dib-403,Samiran Tea Factory,gtac_trustea_blf
+gs-as-kar-026,Sampri Kimi Tea Industries,gtac_trustea_blf
+gs-as-dib-404,Sanjukta Industries,gtac_trustea_blf
+gs-as-dib-405,Sansaar Chai Udyog Llp,gtac_trustea_blf
+gs-as-dib-406,SANTI TEA ESTATE- STG,gtac_trustea_blf
+gs-as-dib-407,Sapey Kung Tea Factory(Nabant.E.),gtac_trustea_blf
+gs-as-dib-408,Saraighat Tea Factory,gtac_trustea_blf
+gs-as-dib-409,Sarda Tea (A Division Of Duroply Industries Limited),gtac_trustea_blf
+gs-as-dib-410,Sarda Tea INDUSTRIES,gtac_trustea_blf
+gs-as-dib-411,Sati Tea Factory,gtac_trustea_blf
+gs-as-dib-412,SAVITRI SEUJ TEA PVT. LTD,gtac_trustea_blf
+gs-as-dib-413,Sewujpur Tea Factory,gtac_trustea_blf
+gs-as-dib-414,Shamaguri Tea Factory,gtac_trustea_blf
+gs-as-dib-415,Shankardev Tea Co. Pvt Ltd,gtac_trustea_blf
+gs-as-dib-416,Shantibari Tea Producer Co. Ltd,gtac_trustea_blf
+gs-as-dib-417,Shatabdi Tea Industry,gtac_trustea_blf
+gs-as-dib-418,SHAVITRI & MURARI TEA INDUSTRIES-FACTORY & SHG,gtac_trustea_blf
+gs-as-dib-419,Shiv Shakti Tea Factory,gtac_trustea_blf
+gs-as-dib-420,Shivani Tea Factory,gtac_trustea_blf
+gs-as-dib-421,Shree Balaji Industries,gtac_trustea_blf
+gs-as-dib-422,Shree Bhawani Tea Factory,gtac_trustea_blf
+gs-as-dib-423,Shree Ram Tea Factory,gtac_trustea_blf
+gs-as-dib-424,Shree Shyam Tea (P) Ltd,gtac_trustea_blf
+gs-as-tin-154,Shree Shyam Tea Company,gtac_trustea_blf
+gs-as-dib-425,Shreemoni Tea Factory,gtac_trustea_blf
+gs-as-dib-426,Shri Vinayak Tea Factory,gtac_trustea_blf
+gs-as-dib-427,Shristea Factory,gtac_trustea_blf
+gs-as-dib-428,Shyam Kripaa Industries,gtac_trustea_blf
+gs-as-tin-155,Shyam Tea Company,gtac_trustea_blf
+gs-as-dib-429,Shyam Tea Factory.,gtac_trustea_blf
+gs-as-dib-430,Sitapur Tea Factory,gtac_trustea_blf
+gs-as-tin-156,Sona Assam Tea Factory,gtac_trustea_blf
+gs-as-dib-431,Sonajuri Tea Llp,gtac_trustea_blf
+gs-as-dib-432,Sonali Tea Factory,gtac_trustea_blf
+gs-as-dib-433,Sonali Tea Industries,gtac_trustea_blf
+gs-as-dib-434,SOUMAR TEA PRODUCER CO.LTD.,gtac_trustea_blf
+gs-as-dib-435,Sree Maa Tea Factory,gtac_trustea_blf
+gs-as-dib-436,Sri Dangaria Tea Factory,gtac_trustea_blf
+gs-as-dib-437,Sri Laxmi Enterprise,gtac_trustea_blf
+gs-as-dib-438,Ssk Tea Co.Pvt.Ltd.,gtac_trustea_blf
+gs-as-dib-439,Sukafa Tea Factory,gtac_trustea_blf
+gs-as-uda-024,Suklai Tea Co Pvt Ltd,gtac_trustea_blf
+gs-as-dib-440,Suprabhatam Tea Factory ( From 2006 ),gtac_trustea_blf
+gs-as-dib-441,Supreme Tea Factory,gtac_trustea_blf
+gs-as-dib-442,Surya Tea Factory,gtac_trustea_blf
+gs-as-dib-443,Suyash Tea Company Private Limited,gtac_trustea_blf
+gs-as-dib-444,Swarnalata Farmer Producer Company Limited,gtac_trustea_blf
+gs-as-dib-445,Swmkhwr Tea Factory,gtac_trustea_blf
+gs-as-dib-446,Swmkhwr Valley Tea Producer Company Ltd,gtac_trustea_blf
+gs-as-dib-447,Tanay Tea Factory,gtac_trustea_blf
+gs-as-dib-448,TEA ENGINEERING ASSOCIATE,gtac_trustea_blf
+gs-as-dib-449,TEAMAFCO Tea Factory,gtac_trustea_blf
+gs-as-dib-450,Tejasi Chai,gtac_trustea_blf
+gs-as-dib-451,TEJAWAT TEA INDUSTRIES,gtac_trustea_blf
+gs-as-dib-452,Tezawat Tea Factory,gtac_trustea_blf
+gs-as-dib-453,Tezpor & Gogra Te,gtac_trustea_blf
+gs-as-dib-454,TIKOK TEA COMPANY,gtac_trustea_blf
+gs-as-tin-157,Tirap Gate Tea Company,gtac_trustea_blf
+gs-as-dib-455,Tribhuvan Tea Industries,gtac_trustea_blf
+gs-as-dib-456,Tsangpool Tea Private Limited,gtac_trustea_blf
+gs-as-uda-025,Udalguri Beverages Tea Factory,gtac_trustea_blf
+gs-as-dib-457,Unique Tea Factory,gtac_trustea_blf
+gs-as-dib-458,Vaibhav Tea Factory,gtac_trustea_blf
+gs-as-tin-158,Varun Tradelink Pvt.Ltd,gtac_trustea_blf
+gs-as-dib-459,Vijaya Lakshmi Tea Company,gtac_trustea_blf
+gs-as-tin-159,Vinayak Tea Factory (Jay Shree Tea Ind),gtac_trustea_blf
+gs-as-tin-160,Welcome Tea Factory,gtac_trustea_blf
+gs-as-tin-161,Worthy Tea Co.Pvt.Ltd.,gtac_trustea_blf
+gs-as-dib-460,"ABG CHA UDYOGABG CHA UDYOG, JOYA TEA ESTATE",gtac_trustea_blf
+gs-as-dib-461,BALAJI TEA INDUSTRIESBALAJI TEA INDUSTRIES,gtac_trustea_blf
+gs-as-dib-462,BCS AGRO & MERCANTILEKOLONG TEA FACTORY & STGs,gtac_trustea_blf
+gs-as-dib-463,BL TEA INDUSTRIESBLTI FACTORY & STG,gtac_trustea_blf
+gs-as-kar-027,BORPATHER TEA CO. LLPBORPATHAR TEA FACTORY & STG,gtac_trustea_blf
+gs-as-dib-464,FACTORY ( A UNIT OF GOPAL BHOROLI TEA CO PVT. LTD) GOPAL BHOROLI TEA CO PVT LTD,gtac_trustea_blf
+gs-as-tin-162,"CORNHILL TEA PVT LTDCORNHILL TEA ESTATE, FACTORY &",gtac_trustea_blf
+gs-as-dib-465,DHANSHREE TEA INDUSTRIESDHANSHREE TEA INDUSTRIES,gtac_trustea_blf
+gs-as-dib-466,J J TEA PVT LTDSRI DANGARIA TEA FACTORY & STG,gtac_trustea_blf
+gs-as-dib-467,JORBAGH TEA FACTORY & LINGRIPOOKRIE TEA ESTATE,gtac_trustea_blf
+gs-as-dib-468,KESHAN TEA INDUSTRIESKESHAN TEA FACTORY & STGS,gtac_trustea_blf
+gs-as-dib-469,LALBAGAN TEA LLPSIRAJULI TEA FACTORY & STGs,gtac_trustea_blf
+gs-as-dib-470,LAXMI TEA INDUSTRIESLAXMI TEA FACTORY & STG,gtac_trustea_blf
+gs-as-dib-471,SHYAMAGURI TEA ESTATE & FACTORY,gtac_trustea_blf
+gs-as-dib-472,M/S ATCO TEA CO. PVT. LTDATCO TEA FACTORY & STG,gtac_trustea_blf
+gs-as-gol-084,M/S MANGLA TEA FACTORYM/S MANGLA TEA FACTORY,gtac_trustea_blf
+gs-as-tin-163,NEFAA TEA INDUSTRIESNEFAA TEA INDUSTRIES & STG,gtac_trustea_blf
+gs-as-jor-103,PRABHUNI TEA COMPANYPRABHUNI TEA FACTORY,gtac_trustea_blf
+gs-as-kar-028,SAMPRIKIMI TEA INDUSTRIESSAMPRIKIMI TEA INDUSTRIES,gtac_trustea_blf
+gs-as-dib-473,SANJEEVANI TEA INDUSTRIESSANJEEVANI TEA FACTORY & STG,gtac_trustea_blf
+gs-as-gol-085,SHRISTI TEA INDUSTRY SHRISTI BLF & STG,gtac_trustea_blf
+gs-as-dib-474,SONALI TEA INDUSTRIESSONALI TEA INDUSTRIES,gtac_trustea_blf
+gs-as-dib-475,SURYA TEA INDUSTRIESSURYA TEA INDUSTRIES,gtac_trustea_blf
+gs-as-dib-476,TEAMAFCO PRIVATE LIMITEDTEAMAFCO FACTORY & STGs,gtac_trustea_blf
+gs-as-dib-477,THE JOREHAUT AGRO LIMITED BHADRA TEA FACTORY,gtac_trustea_blf
+gs-as-dib-478,THE TELIOJAN TEA COMPANY LTD TELIOJAN TEA ESTATE & FACTORY,gtac_trustea_blf
+gs-as-dib-479,INDUSTRIES GREEN,gtac_trustea_blf
+gs-as-dib-480,SHREE TEA (ASSAM) MANUFACTURING INDUSTRIES LTD.,gtac_trustea_blf

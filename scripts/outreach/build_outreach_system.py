@@ -22,6 +22,7 @@ Outputs:
 import os
 import csv
 import re
+import argparse
 from collections import Counter
 
 REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "../.."))
@@ -85,6 +86,33 @@ def is_mobile_number(phone_str):
     if len(digits) == 11 and digits.startswith("0") and digits[1] in "6789":
         return True
     return False
+
+def pick_primary_phone(raw):
+    """Split slash/comma-joined multi-numbers and return the best single valid phone.
+    Prefers a 10-digit Indian mobile, else a valid landline with STD (0 + 9-11 digits).
+    Truncated fragments (<10 digits) are dropped and return empty."""
+    s = clean_text(raw)
+    if not s:
+        return ""
+    parts = [p for p in re.split(r"[/,;&]|\bor\b|\band\b", s, flags=re.IGNORECASE) if p.strip()]
+    mobiles, landlines = [], []
+    for p in parts:
+        d = re.sub(r"\D", "", p)
+        if len(d) == 12 and d.startswith("91"):
+            d = d[2:]
+        if len(d) == 11 and d.startswith("0") and d[1] in "6789":
+            d = d[1:]
+        if len(d) == 10 and d[0] in "6789":
+            mobiles.append(d)
+        elif len(d) in (10, 11, 12) and d.startswith("0") and d[1] != "0":
+            landlines.append(d)
+        elif len(d) == 10 and d[0] in "2345":
+            landlines.append("0" + d)
+    if mobiles:
+        return mobiles[0]
+    if landlines:
+        return landlines[0]
+    return ""
 
 def clean_phone_number(phone_str):
     if not phone_str:
@@ -252,9 +280,39 @@ def generate_engagement_hook(row, is_blf):
             f"or is your team still compiling it on paper?"
         )
 
-def process_registry(input_path, state_name, golden_phones=None):
+def norm_key(s):
+    s = str(s or "").upper()
+    s = re.sub(r"\([^)]*\)", " ", s)
+    s = re.sub(r"\b(TEA\s+ESTATE|TEA\s+GARDEN|T\s*\.?\s*E\.?|T\s*\.?\s*G\.?|ESTATE|GARDEN)\b", " ", s)
+    return re.sub(r"[^A-Z0-9]", "", s)
+
+def load_assam_garden_exclusions():
+    exclusions = {}
+    aliases_by_garden = {}
+    aliases_path = os.path.join(REPO_ROOT, "marketing/outreach/assam-intelligence/data/garden_aliases.csv")
+    if os.path.exists(aliases_path):
+        with open(aliases_path, "r", encoding="utf-8") as f:
+            for ar in csv.DictReader(f):
+                aliases_by_garden.setdefault(clean_text(ar.get("garden_id", "")), []).append(ar.get("alias_name", ""))
+    gardens_path = os.path.join(REPO_ROOT, "marketing/outreach/assam-intelligence/data/gardens.csv")
+    if not os.path.exists(gardens_path):
+        return exclusions
+    with open(gardens_path, "r", encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            elig = clean_text(r.get("prospect_eligibility", ""))
+            if elig and elig != "target_candidate":
+                reason = clean_text(r.get("exclusion_reason", "")) or elig
+                dk = clean_text(r.get("district", "")).upper()
+                exclusions[(norm_key(r.get("canonical_name", "")), dk)] = reason
+                # Aliases (Tea Board / directory spellings) joined via garden_id, same district only
+                for al in aliases_by_garden.get(clean_text(r.get("garden_id", "")), []):
+                    exclusions.setdefault((norm_key(al), dk), reason)
+    return exclusions
+
+def process_registry(input_path, state_name, golden_phones=None, stats=None):
     if golden_phones is None:
         golden_phones = {}
+    assam_exclusions = load_assam_garden_exclusions() if state_name == "Assam" else {}
     with open(input_path, "r", encoding="utf-8") as f:
         rows = list(csv.DictReader(f))
 
@@ -275,13 +333,13 @@ def process_registry(input_path, state_name, golden_phones=None):
         is_blf = "Bought Leaf" in entry_type or "BLF" in entry_type
         scale_str = clean_text(r.get("scale", ""))
         hectares = parse_hectares(scale_str)
-        phone = clean_text(r.get("phone", ""))
-        if not phone and golden_phones:
+        phone = pick_primary_phone(r.get("phone", ""))
+        if not phone and golden_phones and state_name == "West Bengal":
+            # Golden List is a West Bengal pilot list: exact normalized key only, never substring, never for Assam.
             norm_name = re.sub(r"[^a-z0-9]", "", name.lower())
-            for gk, gv in golden_phones.items():
-                if gk in norm_name or norm_name in gk:
-                    phone = gv
-                    break
+            gv = golden_phones.get(norm_name)
+            if gv:
+                phone = pick_primary_phone(gv) or phone
         email = clean_text(r.get("email", ""))
         hq_address = clean_text(r.get("hq_address", ""))
         hq_city = clean_text(r.get("hq_city", ""))
@@ -289,6 +347,12 @@ def process_registry(input_path, state_name, golden_phones=None):
         district = clean_text(r.get("district", ""))
 
         corp_flag, corp_reason = is_corporate(comp, name, comp_counts)
+        if not corp_flag and assam_exclusions:
+            excl_reason = assam_exclusions.get((norm_key(name), district.upper()))
+            if excl_reason:
+                corp_flag, corp_reason = True, excl_reason
+                if stats is not None:
+                    stats["assam_exclusion_matches"] = stats.get("assam_exclusion_matches", 0) + 1
 
         score, signals = compute_tech_score(r, is_blf, hectares)
 
@@ -368,6 +432,8 @@ def process_registry(input_path, state_name, golden_phones=None):
         if status == "Qualified":
             send_ready_records.append(record_summary)
 
+    if stats is not None and state_name == "Assam":
+        print(f"  Assam exclusions loaded: {len(assam_exclusions)} keys; matched to master rows: {stats.get('assam_exclusion_matches', 0)}")
     return filtered_candidates, send_ready_records
 
 def write_csv(filepath, rows, fieldnames):
@@ -378,25 +444,22 @@ def write_csv(filepath, rows, fieldnames):
         writer.writerows(rows)
 
 def main():
-    print("=== GardenSuite Automated Outreach Filtering & Generation Engine ===")
+    ap = argparse.ArgumentParser(description="GardenSuite outreach filtering engine")
+    ap.add_argument("--state", choices=["assam", "wb", "all"], default="all",
+                    help="Which state to build. 'assam' writes ONLY assam_* files and never touches wb_* files.")
+    ap.add_argument("--assam-only", action="store_true", help="Alias for --state assam")
+    args = ap.parse_args()
+    state = "assam" if args.assam_only else args.state
+    do_wb = state in ("wb", "all")
+    do_assam = state in ("assam", "all")
+
+    print(f"=== GardenSuite Automated Outreach Filtering & Generation Engine (state={state}) ===")
     os.makedirs(FILTERED_DIR, exist_ok=True)
     os.makedirs(SEND_READY_DIR, exist_ok=True)
 
     golden_phones = load_golden_phones()
-    if golden_phones:
-        print(f"Loaded {len(golden_phones)} verified phones from locked Golden List.")
-
-    # Process West Bengal
-    print(f"\nProcessing West Bengal Master ({WB_MASTER})...")
-    wb_filtered, wb_send_ready = process_registry(WB_MASTER, "West Bengal", golden_phones)
-    print(f"  Total WB records: {len(wb_filtered)}")
-    print(f"  Qualified send-ready WB records: {len(wb_send_ready)}")
-
-    # Process Assam
-    print(f"\nProcessing Assam Master ({ASSAM_MASTER})...")
-    assam_filtered, assam_send_ready = process_registry(ASSAM_MASTER, "Assam", golden_phones)
-    print(f"  Total Assam records: {len(assam_filtered)}")
-    print(f"  Qualified send-ready Assam records: {len(assam_send_ready)}")
+    if golden_phones and do_wb:
+        print(f"Loaded {len(golden_phones)} verified phones from locked Golden List (West Bengal only).")
 
     headers = [
         "state", "name", "type", "is_blf", "company", "district", "scale_hectares",
@@ -405,45 +468,46 @@ def main():
         "primary_channel", "available_channels", "engagement_hook"
     ]
     filtered_headers = headers
+    stats = {}
 
-    # Write Intermediate Filtered Lists
-    wb_filtered_file = os.path.join(FILTERED_DIR, "wb_filtered_candidates.csv")
-    write_csv(wb_filtered_file, wb_filtered, filtered_headers)
-    print(f"\n[Saved] WB Filtered candidates: {wb_filtered_file}")
+    if do_wb:
+        print(f"\nProcessing West Bengal Master ({WB_MASTER})...")
+        wb_filtered, wb_send_ready = process_registry(WB_MASTER, "West Bengal", golden_phones, stats)
+        print(f"  Total WB records: {len(wb_filtered)}")
+        print(f"  Qualified send-ready WB records: {len(wb_send_ready)}")
 
-    assam_filtered_file = os.path.join(FILTERED_DIR, "assam_filtered_candidates.csv")
-    write_csv(assam_filtered_file, assam_filtered, filtered_headers)
-    print(f"[Saved] Assam Filtered candidates: {assam_filtered_file}")
+        wb_filtered_file = os.path.join(FILTERED_DIR, "wb_filtered_candidates.csv")
+        write_csv(wb_filtered_file, wb_filtered, filtered_headers)
+        print(f"\n[Saved] WB Filtered candidates: {wb_filtered_file}")
+        wb_final_file = os.path.join(SEND_READY_DIR, "wb_final_send_ready.csv")
+        write_csv(wb_final_file, wb_send_ready, headers)
+        print(f"[Saved] WB Final Send-Ready: {wb_final_file} ({len(wb_send_ready)} accounts)")
+        wb_blf = [r for r in wb_send_ready if r["is_blf"] == "Yes"]
+        wb_blf_file = os.path.join(SEND_READY_DIR, "wb_blf_grower_outreach.csv")
+        write_csv(wb_blf_file, wb_blf, headers)
+        print(f"[Saved] WB Bought Leaf Factories (BLF): {wb_blf_file} ({len(wb_blf)} factories)")
+        wb_siliguri = [r for r in wb_send_ready if r["hq_city"].strip().title() == "Siliguri"]
+        wb_siliguri_file = os.path.join(SEND_READY_DIR, "wb_siliguri_local_outreach.csv")
+        write_csv(wb_siliguri_file, wb_siliguri, headers)
+        print(f"[Saved] WB Siliguri HQ Local Outreach: {wb_siliguri_file} ({len(wb_siliguri)} accounts)")
 
-    # Write Final Send-Ready Lists
-    wb_final_file = os.path.join(SEND_READY_DIR, "wb_final_send_ready.csv")
-    write_csv(wb_final_file, wb_send_ready, headers)
-    print(f"\n[Saved] WB Final Send-Ready: {wb_final_file} ({len(wb_send_ready)} accounts)")
+    if do_assam:
+        print(f"\nProcessing Assam Master ({ASSAM_MASTER})...")
+        assam_filtered, assam_send_ready = process_registry(ASSAM_MASTER, "Assam", golden_phones, stats)
+        print(f"  Total Assam records: {len(assam_filtered)}")
+        print(f"  Qualified send-ready Assam records: {len(assam_send_ready)}")
+        assam_filtered_file = os.path.join(FILTERED_DIR, "assam_filtered_candidates.csv")
+        write_csv(assam_filtered_file, assam_filtered, filtered_headers)
+        print(f"[Saved] Assam Filtered candidates: {assam_filtered_file}")
+        assam_final_file = os.path.join(SEND_READY_DIR, "assam_final_send_ready.csv")
+        write_csv(assam_final_file, assam_send_ready, headers)
+        print(f"[Saved] Assam Final Send-Ready: {assam_final_file} ({len(assam_send_ready)} accounts)")
 
-    # Specialized Sub-Lists for WB
-    wb_blf = [r for r in wb_send_ready if r["is_blf"] == "Yes"]
-    wb_blf_file = os.path.join(SEND_READY_DIR, "wb_blf_grower_outreach.csv")
-    write_csv(wb_blf_file, wb_blf, headers)
-    print(f"[Saved] WB Bought Leaf Factories (BLF): {wb_blf_file} ({len(wb_blf)} factories)")
-
-    wb_siliguri = [r for r in wb_send_ready if r["hq_city"].strip().title() == "Siliguri"]
-    wb_siliguri_file = os.path.join(SEND_READY_DIR, "wb_siliguri_local_outreach.csv")
-    write_csv(wb_siliguri_file, wb_siliguri, headers)
-    print(f"[Saved] WB Siliguri HQ Local Outreach: {wb_siliguri_file} ({len(wb_siliguri)} accounts)")
-
-    # Final Assam Send-Ready
-    assam_final_file = os.path.join(SEND_READY_DIR, "assam_final_send_ready.csv")
-    write_csv(assam_final_file, assam_send_ready, headers)
-    print(f"[Saved] Assam Final Send-Ready: {assam_final_file} ({len(assam_send_ready)} accounts)")
-
-    # Summary Statistics
     print("\n=== Pipeline Execution Summary ===")
-    print(f"Total Master Records Ingested: {len(wb_filtered) + len(assam_filtered)}")
-    print(f"Total Qualified Send-Ready Accounts: {len(wb_send_ready) + len(assam_send_ready)}")
-    print(f"  - West Bengal Send-Ready: {len(wb_send_ready)}")
-    print(f"    * Bought Leaf Factories (BLF): {len(wb_blf)}")
-    print(f"    * Siliguri Local HQ Cluster: {len(wb_siliguri)}")
-    print(f"  - Assam Send-Ready: {len(assam_send_ready)}")
+    if do_wb:
+        print(f"  - West Bengal Send-Ready: {len(wb_send_ready)} (BLF {len(wb_blf)}, Siliguri {len(wb_siliguri)})")
+    if do_assam:
+        print(f"  - Assam Send-Ready: {len(assam_send_ready)}")
 
 if __name__ == "__main__":
     main()
