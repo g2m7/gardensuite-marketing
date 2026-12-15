@@ -294,7 +294,7 @@
 </script>
 
 <SeoHead
-	title="Tea Garden Software - Attendance, Weighing & Payroll | GardenSuite"
+	title="Tea Garden Software - Attendance & Payroll | GardenSuite"
 	description="Tea garden software from Sarbani Associates links face attendance and plucking weights to payroll. Record work offline and check daily estate reports."
 	canonical="https://gardensuite.in/"
 	schema={[
