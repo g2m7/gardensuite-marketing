@@ -26,8 +26,8 @@
 </script>
 
 <ArticleLayout
-	title="How Tea Garden Hazira is Calculated - Estate Guide | GardenSuite"
-	metaDescription="Field guide for estate managers and accountants on hazira, base plucking tasks, over-kilo incentives, wet leaf deductions, and PF in Assam and Bengal."
+	title="Tea Garden Hazira - Formula, Examples & Bonus | GardenSuite"
+	metaDescription="Calculate tea garden hazira for 38 kg of leaf against a 24 kg task. Follow the steps from net weight to daily pay and see a separate annual bonus example."
 	kicker="Estate Payroll Guide"
 	headline="How Tea Garden Hazira is Calculated"
 	lede="A practical breakdown of daily task norms, over-kilo plucking incentives, tare deductions, and statutory deductions for tea estates across Assam, Dooars, Terai, and Darjeeling."
@@ -102,7 +102,9 @@
 			Gross scale weight - bag or basket tare - wet leaf deduction = net leaf in kg
 		</p>
 		<p class="mt-3 font-semibold text-heading">Step 2. Incentive kilograms</p>
-		<p class="mt-1">Net leaf - base task norm = incentive kilograms</p>
+		<p class="mt-1">
+			Count only the kilograms above the base task norm. At or below the norm, count zero.
+		</p>
 		<p class="mt-3 font-semibold text-heading">Step 3. Gross daily pay</p>
 		<p class="mt-1">
 			Base hazira rate + (incentive kilograms × extra kilo rate) + allowances = gross daily pay
@@ -115,7 +117,25 @@
 		estate's norms before comparing.
 	</p>
 
-	<h2 class="guide-h2">3. Wet leaf deductions and tare</h2>
+	<h2 class="guide-h2" id="bonus">3. Tea garden bonus calculation</h2>
+	<p class="guide-p">
+		The extra ₹42 in the example above is a daily plucking incentive. For the annual bonus, check
+		the worker’s eligible earnings and the rate in the estate’s settlement for that year.
+	</p>
+	<div class="guide-note">
+		<p class="font-semibold text-heading">Annual bonus = eligible earnings × bonus rate</p>
+		<table class="mt-3 w-full text-left">
+			<caption class="mb-2 text-left">Examples using an illustrative 15% rate</caption>
+			<thead><tr><th scope="col">Eligible earnings</th><th scope="col">Annual bonus</th></tr></thead
+			>
+			<tbody>
+				<tr><td>₹40,000</td><td>₹6,000</td></tr>
+				<tr><td>₹60,000</td><td>₹9,000</td></tr>
+			</tbody>
+		</table>
+	</div>
+
+	<h2 class="guide-h2">4. Wet leaf deductions and tare</h2>
 	<p class="guide-p">
 		Green leaf picked in morning fog or monsoon rain carries surface water. If that water is paid as
 		leaf, the estate overpays incentives and the factory receives less usable leaf than the register
@@ -128,7 +148,7 @@
 		every worker sees the same rule on the same day.
 	</p>
 
-	<h2 class="guide-h2">4. Where manual hazira calculation breaks down</h2>
+	<h2 class="guide-h2">5. Where manual hazira calculation breaks down</h2>
 	<p class="guide-p">
 		Paper muster books and kamdari registers carry the system, and the monthly payroll pays for it:
 	</p>
@@ -149,7 +169,7 @@
 		</div>
 	</div>
 
-	<h2 class="guide-h2">5. Automating hazira with GardenSuite</h2>
+	<h2 class="guide-h2">6. Automating hazira with GardenSuite</h2>
 	<p class="guide-p">GardenSuite closes the gap between the field and the wage sheet:</p>
 	<ul class="guide-list">
 		<li>

@@ -27,7 +27,7 @@ const pages = [
 	},
 	{ path: '/products/mis', priority: '0.9', changefreq: 'monthly', lastmod: '2026-06-03' },
 	{ path: '/products/payroll', priority: '0.9', changefreq: 'monthly', lastmod: '2026-06-03' },
-	{ path: '/products/factory', priority: '0.9', changefreq: 'monthly', lastmod: '2026-06-03' },
+	{ path: '/products/factory', priority: '0.9', changefreq: 'monthly', lastmod: '2026-12-15' },
 	{ path: '/products/stores', priority: '0.9', changefreq: 'monthly', lastmod: '2026-06-03' },
 	{
 		path: '/erp-for-tea-industry',
@@ -69,7 +69,7 @@ const pages = [
 		path: '/guides/how-tea-garden-hazira-is-calculated',
 		priority: '0.8',
 		changefreq: 'weekly',
-		lastmod: '2026-09-17'
+		lastmod: '2026-12-15'
 	},
 	{
 		path: '/guides/how-face-attendance-works-tea-garden',
@@ -130,7 +130,7 @@ const pages = [
 		path: '/tea-estate-glossary',
 		priority: '0.8',
 		changefreq: 'monthly',
-		lastmod: '2026-09-06'
+		lastmod: '2026-12-15'
 	},
 	{ path: '/privacy', priority: '0.3', changefreq: 'yearly', lastmod: '2026-12-15' },
 	{ path: '/terms', priority: '0.3', changefreq: 'yearly', lastmod: '2026-08-02' }

@@ -152,8 +152,8 @@
 </script>
 
 <SeoHead
-	title="Tea Estate Operations Glossary - Plantation Terms | GardenSuite"
-	description="Comprehensive glossary of tea garden operations, hazira attendance, leaf plucking, payroll, and factory manufacturing terms. By Sarbani Associates."
+	title="Tea Estate Glossary - Hazira, Tikka & Leaf Weight | GardenSuite"
+	description="Look up tea estate terms in a muster roll or weighment slip. Learn what hazira, tikka, tare and over-kilo mean for a worker’s pay."
 	canonical="https://gardensuite.in/tea-estate-glossary"
 	breadcrumbs={[
 		{ name: 'Home', path: '/' },

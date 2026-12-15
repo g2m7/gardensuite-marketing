@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { resolve } from '$app/paths';
 	import { onMount } from 'svelte';
 	import { initScrollReveal } from '$lib/scroll-reveal';
 	import SeoHead from '$lib/seo/SeoHead.svelte';
@@ -115,7 +116,7 @@
 <!-- Hero Section -->
 <ProductHero
 	badgeText="Tea Industry ERP"
-	headline="Complete ERP Software for the Tea Industry"
+	headline="ERP for tea industry teams from field to factory"
 	paragraph="Built specifically for tea plantations and processing factories across Assam, Dooars, Terai, and Darjeeling. Works offline in remote garden lines with face attendance, Bluetooth scales, automated payroll, factory outturn, and daily mobile MIS."
 	{demoHref}
 	workflowHref="#modules"
@@ -123,7 +124,7 @@
 	<div class="mt-8 flex flex-wrap items-center justify-center gap-4 text-xs text-[#71717A]">
 		<span>Built for Indian Tea Estates Since 2000</span>
 		<span>•</span>
-		<span>100% Offline Field Reliability</span>
+		<span>Offline field records</span>
 		<span>•</span>
 		<span>On-Site Setup by Sarbani Associates</span>
 	</div>
@@ -306,6 +307,50 @@
 			</div>
 		</div>
 	</div>
+</section>
+
+<section class="mx-auto max-w-5xl px-6 py-16 text-heading">
+	<h2 class="text-[32px] leading-[1.1] font-semibold tracking-[-0.04em] md:text-[40px]">
+		Tea ERP comparison
+	</h2>
+	<p class="mt-4 leading-[1.6]">
+		Ask each supplier to show how a day’s plucking reaches the wage sheet and the factory register.
+	</p>
+	<div class="mt-6 overflow-x-auto">
+		<table class="w-full min-w-[640px] text-left text-base leading-[1.6]">
+			<thead
+				><tr
+					>{#each ['Daily check', 'Paper registers', 'Generic ERP setup to check', 'GardenSuite'] as heading (heading)}<th
+							scope="col"
+							class="p-3 font-semibold">{heading}</th
+						>{/each}</tr
+				></thead
+			>
+			<tbody>
+				{#each [['Plucking pay', 'Match weight slips to the muster roll.', 'Can it apply the section’s task and extra kilo rate?', 'Uses attendance and net leaf weight to calculate pay.'], ['Factory outturn', 'Compare the intake and production registers.', 'Can it link green leaf to made tea by batch?', 'Tracks leaf intake and grade-wise output by batch.']] as row (row[0])}
+					<tr class="border-t border-gray-200 align-top"
+						><th class="p-3 font-semibold" scope="row">{row[0]}</th
+						>{#each row.slice(1) as cell (cell)}<td class="p-3">{cell}</td>{/each}</tr
+					>
+				{/each}
+			</tbody>
+		</table>
+	</div>
+	<h2 class="mt-12 text-[32px] leading-[1.1] font-semibold tracking-[-0.04em] md:text-[40px]">
+		Tea manufacturing accounting
+	</h2>
+	<p class="mt-4 leading-[1.6]">
+		If 10,000 kg of green leaf yields 2,200 kg of made tea, outturn is 22%. Use the 2,200 kg of made
+		tea when you divide the batch cost by output. See how the <a
+			class="text-green-deep underline"
+			href={resolve('/products/factory')}>tea factory software tracks cost per kg</a
+		>.
+	</p>
+	<p class="mt-4 leading-[1.6]">
+		See how the <a class="text-green-deep underline" href={resolve('/')}>tea garden software</a>
+		connects field records to
+		<a class="text-green-deep underline" href={resolve('/products/payroll')}>hazira and payroll</a>.
+	</p>
 </section>
 
 <!-- Trust Row -->

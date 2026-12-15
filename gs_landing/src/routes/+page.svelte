@@ -294,8 +294,8 @@
 </script>
 
 <SeoHead
-	title="Tea Garden ERP Software - Attendance & Payroll | GardenSuite"
-	description="Tea garden ERP software for face attendance, smart weighing, payroll, factory, stores, and daily reports. Works offline. Built by Sarbani Associates."
+	title="Tea Garden Software - Attendance, Weighing & Payroll | GardenSuite"
+	description="Tea garden software from Sarbani Associates links face attendance and plucking weights to payroll. Record work offline and check daily estate reports."
 	canonical="https://gardensuite.in/"
 	schema={[
 		organizationSchema(),
@@ -375,15 +375,15 @@
 				<h1
 					class="hero-h1 mx-auto max-w-5xl text-center text-[3rem] leading-[0.9] font-medium tracking-[-0.05em] text-[#111111] sm:text-[3.5rem] md:text-[4.5rem] lg:text-[5.5rem]"
 				>
-					Run your tea garden.<br />Not your paperwork.
+					Tea garden software<br />from field to payroll
 				</h1>
 
 				<p
 					class="hero-sub mx-auto mt-8 max-w-xl text-center text-lg leading-[1.25] tracking-[-0.01em] text-[#4B5563] sm:text-2xl"
 					style="text-wrap: balance;"
 				>
-					Stop proxy attendance, catch stolen weights, and finish payroll in hours - not days. One
-					system for your whole tea estate.
+					Check who came to work, how much leaf each worker plucked and what they earned.
+					GardenSuite records attendance and weight offline.
 				</p>
 
 				<ButtonGroup class="hero-cta mt-8">

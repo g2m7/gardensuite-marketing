@@ -48,8 +48,8 @@
 </script>
 
 <SeoHead
-	title="Tea Factory Production Software - Cost Per Kg | GardenSuite"
-	description="Tea factory production software for green leaf intake, made tea, batch tracking, grade-wise output, and manufacturing cost per kg."
+	title="Tea Factory Software - Made Tea Cost per Kg | GardenSuite"
+	description="Tea factory software for green leaf intake, made tea, batch tracking, grade-wise output, and manufacturing cost per kg."
 	canonical="https://gardensuite.in/products/factory"
 	schema={[
 		softwareSchema({
@@ -70,7 +70,7 @@
 	<main>
 		<ProductHero
 			badgeText="Tea Factory Production Software"
-			headline="Know exactly what every kg of tea costs to make."
+			headline="Tea factory software for tracking cost per kg"
 			paragraph="Track green leaf inflow, each manufacturing step, power use, and dispatch. Get clear factory production and cost data without manual registers."
 			{demoHref}
 		>
@@ -334,14 +334,15 @@
 						class="text-[32px] leading-[1.08] font-semibold tracking-[-0.04em] text-[#111111] md:text-[40px]"
 						style="text-wrap: balance"
 					>
-						Factory cost per kg. At a glance.
+						Tea manufacturing accounting and cost per kg
 					</h2>
 					<p class="mt-5 text-[17px] leading-[1.6] text-[#52525B]">
-						Know your manufacturing cost per kg broken down by leaf, labour, power, and packing.
-						Track dispatch quantities and buyer-wise invoices. All from one place.
+						Add the cost of green leaf, labour, power, fuel and packing for the month. Divide by the
+						weight of made tea produced that month. For example, ₹9,00,000 for 5,000 kg of made tea
+						works out to ₹180 per kg.
 					</p>
 					<ul class="mt-6 flex flex-col gap-3" role="list">
-						{#each ['Real-time cost per kg breakdown', 'Power, fuel, and labour cost tracking', 'Dispatch records with buyer-wise invoicing'] as bullet}
+						{#each ['Cost per kg of made tea', 'Power, fuel, and labour cost tracking', 'Dispatch records with buyer-wise invoicing'] as bullet}
 							<li class="flex items-center gap-2.5">
 								<div
 									class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#1B5E3B]/10 text-[#1B5E3B]"
