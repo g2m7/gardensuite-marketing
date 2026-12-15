@@ -3,7 +3,7 @@
 		heading = 'FAQs',
 		subheading = 'Your questions answered',
 		contactNote = "Can't find what you're looking for?",
-		contactHref = '#contact',
+		contactHref = '/#contact',
 		categoryLabel = 'General',
 		faqs = [],
 		onOpen
