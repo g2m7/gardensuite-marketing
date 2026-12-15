@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { resolve } from '$app/paths';
 	import ArticleLayout from '$lib/components/article/ArticleLayout.svelte';
 	import MediaPlaceholder from '$lib/components/article/MediaPlaceholder.svelte';
 	import ProductCardFrame from '$lib/components/product/ProductCardFrame.svelte';
@@ -109,9 +110,11 @@
 		retried from the device, and rejected ones carry their reason into the office views.
 	</p>
 	<p class="guide-p">
-		This is a deliberate trade. The estate gets records that survive dead zones, and in return the
-		office sees the day after sync rather than during it. For most gardens that trade is obvious;
-		for any estate with out-divisions, it is the only trade that keeps records alive.
+		If a division has no signal, the office sees its records only after the tablet reconnects. See <a
+			class="text-green-deep underline"
+			href={resolve('/guides/tea-garden-attendance-without-internet')}
+			>how to check offline attendance before leaving the field</a
+		>.
 	</p>
 
 	<h2 class="guide-h2">3. Review: the office reads the day</h2>
@@ -129,7 +132,12 @@
 			<strong>Map.</strong> Where records were captured, using start and end points.
 		</li>
 		<li>
-			<strong>Sessions.</strong> Work sessions with their section, task, and timing.
+			<strong>Sessions.</strong> Check the section, task and times for each shift. For
+			<a
+				class="text-green-deep underline"
+				href={resolve('/guides/punch-attendance-split-shifts-overtime')}
+				>split shifts and overtime</a
+			>, compare each pair of punches.
 		</li>
 	</ul>
 	<p class="guide-p">

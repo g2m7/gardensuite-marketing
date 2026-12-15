@@ -695,7 +695,7 @@
 			class="reveal-on-scroll relative w-full scroll-mt-20 overflow-hidden bg-gradient-to-b from-[#F8FAF8] to-white py-24 md:py-32"
 			aria-labelledby="products-heading"
 		>
-			<div class="mx-auto max-w-[1344px] px-6 md:px-12">
+			<div id="features" class="mx-auto max-w-[1344px] scroll-mt-24 px-6 md:px-12">
 				<div class="mb-14 max-w-3xl">
 					<span
 						class="mb-4 inline-block text-[13px] font-semibold tracking-[0.08em] text-[#1B5E3B] uppercase"

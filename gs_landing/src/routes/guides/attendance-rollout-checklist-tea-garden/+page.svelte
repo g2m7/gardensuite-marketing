@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { resolve } from '$app/paths';
 	import ArticleLayout from '$lib/components/article/ArticleLayout.svelte';
 
 	const guideFaqs = [
@@ -100,8 +101,11 @@
 
 	<h2 class="guide-h2">3. Enrollment and training</h2>
 	<p class="guide-p">
-		Capture enrollment photos section by section, following the capture practice in the enrollment
-		guide. Then train the people who will run the system:
+		Take photos section by section. Show supervisors <a
+			class="text-green-deep underline"
+			href={resolve('/guides/how-face-attendance-works-tea-garden')}
+			>how face attendance works at muster</a
+		> before the first shift.
 	</p>
 	<ul class="guide-list">
 		<li>
@@ -122,10 +126,12 @@
 
 	<h2 class="guide-h2">4. The parallel run</h2>
 	<p class="guide-p">
-		Run face attendance beside the paper register for about a week. Supervisors get comfortable, and
-		the office can compare both records daily. Expect a short list of fixes in week one: a few
-		re-enrollments, a device placement change, a tare correction. That is the parallel run doing its
-		job.
+		When <a
+			class="text-green-deep underline"
+			href={resolve('/guides/paper-register-to-face-attendance')}
+			>moving from the paper register to face attendance</a
+		>, keep both records for about a week. Compare them each day. If a worker is missing from one
+		list, check the enrolment photo and the tablet position.
 	</p>
 
 	<h2 class="guide-h2">5. Go-live and the first month</h2>

@@ -64,7 +64,7 @@
 		messages at any time.
 	</p>
 
-	<h2>Services that process data</h2>
+	<h2 id="cookies" class="scroll-mt-24">Services that process data</h2>
 	<p>
 		Brevo stores website contacts and sends transactional or marketing email. Ahrefs Web Analytics
 		measures aggregate, cookieless traffic. Google Analytics uses Consent Mode (cookieless aggregate

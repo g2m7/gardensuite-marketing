@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { resolve } from '$app/paths';
 	import ArticleLayout from '$lib/components/article/ArticleLayout.svelte';
 
 	const guideFaqs = [
@@ -73,9 +74,11 @@
 	</p>
 	<ul class="guide-list">
 		<li>
-			<strong>Base task hazira:</strong> the standard daily wage credited when the worker meets the morning
-			muster and completes the designated task, often a 20 kg to 24 kg leaf norm depending on region and
-			season.
+			<strong>Base task hazira:</strong> the standard daily wage credited when the worker meets the
+			morning muster and completes the
+			<a class="text-green-deep underline" href={resolve('/guides/daily-plucking-task-assignment')}
+				>assigned plucking task</a
+			>, often a 20 kg to 24 kg leaf norm depending on region and season.
 		</li>
 		<li>
 			<strong>Over-kilo incentive:</strong> a per-kilogram payment for all green leaf plucked beyond the
@@ -177,17 +180,21 @@
 			carries its section, work code, and time.
 		</li>
 		<li>
-			<strong>Linked weighing:</strong> the Bluetooth scale writes net leaf weight, after tare and rain
-			slabs, against the verified worker.
+			<strong>Linked weighing:</strong>
+			<a class="text-green-deep underline" href={resolve('/guides/smart-leaf-weighing-tea-garden')}
+				>the Bluetooth scale records leaf weight</a
+			> against the worker’s name after tare and rain deductions.
 		</li>
 		<li>
 			<strong>Office review first:</strong> records sync to the office where staff check status, corrections,
 			and totals before anything is finalized.
 		</li>
 		<li>
-			<strong>Payroll from reviewed data:</strong> finalized attendance and weight feed wage sheets with
-			hazira, incentives, PF, ESI, and bonus calculated. The exact downstream connection is confirmed
-			during setup.
+			<strong>Payroll from reviewed data:</strong> the
+			<a class="text-green-deep underline" href={resolve('/products/payroll')}
+				>tea garden payroll module</a
+			> uses approved attendance and leaf weights to calculate hazira and incentives. Sarbani Associates
+			confirms how records reach payroll during setup.
 		</li>
 	</ul>
 </ArticleLayout>

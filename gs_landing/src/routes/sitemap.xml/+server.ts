@@ -87,7 +87,7 @@ const pages = [
 		path: '/guides/mobile-attendance-to-estate-office',
 		priority: '0.8',
 		changefreq: 'monthly',
-		lastmod: '2026-09-17'
+		lastmod: '2026-12-15'
 	},
 	{
 		path: '/guides/worker-face-enrollment-tea-garden',
@@ -99,7 +99,7 @@ const pages = [
 		path: '/guides/attendance-rollout-checklist-tea-garden',
 		priority: '0.8',
 		changefreq: 'monthly',
-		lastmod: '2026-09-17'
+		lastmod: '2026-12-15'
 	},
 	{
 		path: '/guides/paper-register-to-face-attendance',
