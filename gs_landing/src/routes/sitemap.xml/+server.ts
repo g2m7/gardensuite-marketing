@@ -57,7 +57,7 @@ const pages = [
 		path: '/guides/stop-proxy-attendance-tea-garden',
 		priority: '0.8',
 		changefreq: 'monthly',
-		lastmod: '2026-09-17'
+		lastmod: '2026-12-15'
 	},
 	{
 		path: '/guides/smart-leaf-weighing-tea-garden',
@@ -132,7 +132,7 @@ const pages = [
 		changefreq: 'monthly',
 		lastmod: '2026-09-06'
 	},
-	{ path: '/privacy', priority: '0.3', changefreq: 'yearly', lastmod: '2026-08-02' },
+	{ path: '/privacy', priority: '0.3', changefreq: 'yearly', lastmod: '2026-12-15' },
 	{ path: '/terms', priority: '0.3', changefreq: 'yearly', lastmod: '2026-08-02' }
 ];
 

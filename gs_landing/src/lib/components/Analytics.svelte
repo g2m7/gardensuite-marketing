@@ -1,7 +1,5 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { afterNavigate } from '$app/navigation';
-	import { page } from '$app/stores';
 	import { env } from '$env/dynamic/public';
 	import { trackEvent } from '$lib/analytics';
 
@@ -9,7 +7,24 @@
 	let preference = $state<'accepted' | 'declined' | null>(null);
 	let loaded = false;
 
-	function loadAnalytics() {
+	function readPreference(): 'accepted' | 'declined' | null {
+		try {
+			const saved = localStorage.getItem('gardensuite_analytics_consent');
+			return saved === 'accepted' || saved === 'declined' ? saved : null;
+		} catch {
+			return null;
+		}
+	}
+
+	function savePreference(value: 'accepted' | 'declined') {
+		try {
+			localStorage.setItem('gardensuite_analytics_consent', value);
+		} catch {
+			// Ignore storage errors in restricted browsers
+		}
+	}
+
+	function initGtag(granted: boolean) {
 		if (!measurementId || loaded || typeof document === 'undefined') return;
 		loaded = true;
 		window.dataLayer = window.dataLayer || [];
@@ -18,11 +33,15 @@
 			// eslint-disable-next-line prefer-rest-params
 			window.dataLayer?.push(arguments);
 		};
-		window.gtag('js', new Date());
-		window.gtag('config', measurementId, {
-			anonymize_ip: true,
-			page_path: $page.url.pathname + $page.url.search
+		window.gtag('consent', 'default', {
+			analytics_storage: granted ? 'granted' : 'denied',
+			ad_storage: 'denied',
+			ad_user_data: 'denied',
+			ad_personalization: 'denied'
 		});
+		window.gtag('js', new Date());
+		// Enhanced Measurement handles initial load and SPA history pageviews without sticky page_path
+		window.gtag('config', measurementId);
 
 		const script = document.createElement('script');
 		script.async = true;
@@ -32,24 +51,27 @@
 
 	function setPreference(value: 'accepted' | 'declined') {
 		preference = value;
-		localStorage.setItem('gardensuite_analytics_consent', value);
-		if (value === 'accepted') loadAnalytics();
+		savePreference(value);
+		if (!loaded) {
+			initGtag(value === 'accepted');
+		} else {
+			window.gtag?.('consent', 'update', {
+				analytics_storage: value === 'accepted' ? 'granted' : 'denied'
+			});
+		}
 	}
-
-	afterNavigate(({ from, to }) => {
-		if (!loaded || !measurementId || !from || !to) return;
-		window.gtag?.('event', 'page_view', {
-			page_title: document.title,
-			page_location: to.url.href,
-			page_path: to.url.pathname + to.url.search
-		});
-	});
 
 	onMount(() => {
 		if (!measurementId) return;
-		const saved = localStorage.getItem('gardensuite_analytics_consent');
-		preference = saved === 'accepted' || saved === 'declined' ? saved : null;
-		if (preference === 'accepted') loadAnalytics();
+		preference = readPreference();
+
+		const start = () => initGtag(preference === 'accepted');
+		// Avoid phantom GA4 hits during Chrome speculationrules prerendering
+		if ('prerendering' in document && (document as Document & { prerendering?: boolean }).prerendering) {
+			document.addEventListener('prerenderingchange', start, { once: true });
+		} else {
+			start();
+		}
 
 		const clickHandler = (event: MouseEvent) => {
 			const target = event.target instanceof Element ? event.target.closest('a,button') : null;
@@ -62,7 +84,10 @@
 				trackEvent('contact_cta_click', { page_path: location.pathname });
 		};
 		document.addEventListener('click', clickHandler);
-		return () => document.removeEventListener('click', clickHandler);
+		return () => {
+			document.removeEventListener('prerenderingchange', start);
+			document.removeEventListener('click', clickHandler);
+		};
 	});
 </script>
 

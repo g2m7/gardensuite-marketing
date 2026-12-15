@@ -32,7 +32,7 @@
 	kicker="Privacy policy"
 	title="How GardenSuite handles your contact details"
 	intro="This policy explains what Sarbani Associates collects through gardensuite.in, why it is used, and how you can ask us to stop or remove it."
-	updated="2 August 2026"
+	updated="15 December 2026"
 >
 	<h2>Who handles the data</h2>
 	<p>
@@ -45,7 +45,10 @@
 		<li>Name, work email, phone number, garden name, and your message.</li>
 		<li>The page or campaign that brought you to the enquiry form.</li>
 		<li>Your separate choices for email updates and WhatsApp contact.</li>
-		<li>Basic website activity, only when analytics is configured and you allow it.</li>
+		<li>
+			Anonymous, cookieless visit counts (Ahrefs Web Analytics and Google Consent Mode cookieless
+			signals), plus cookie-based Google Analytics activity only after you click "Allow analytics".
+		</li>
 	</ul>
 
 	<h2>Why we use it</h2>
@@ -63,9 +66,10 @@
 
 	<h2>Services that process data</h2>
 	<p>
-		Brevo stores website contacts and sends transactional or marketing email. Google Analytics may
-		measure page visits and enquiry clicks after you allow analytics. These services process data
-		under their own security and privacy terms.
+		Brevo stores website contacts and sends transactional or marketing email. Ahrefs Web Analytics
+		measures aggregate, cookieless traffic. Google Analytics uses Consent Mode (cookieless aggregate
+		signals by default, and cookie-based visit and enquiry click measurement only after you click
+		"Allow analytics"). These services process data under their own security and privacy terms.
 	</p>
 
 	<h2>How long we keep it</h2>

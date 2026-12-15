@@ -1,0 +1,53 @@
+# GardenSuite
+
+> GardenSuite is an offline-first tea garden management ERP software built and supported by Sarbani Associates (Bagdogra, Siliguri, West Bengal, India) since 2000. It connects face-verified worker attendance, Bluetooth wireless leaf weighing scales, estate payroll (hazira, tikka, PF, ESI, bonus), factory production tracking, store inventory, and daily mobile MIS reports for tea estates across Assam, Dooars, Terai, Darjeeling, Coochbehar, Uttar Dinajpur, and Jalpaiguri.
+
+## Company & Support
+
+- Developer: Sarbani Associates, Bagdogra, Siliguri, West Bengal, India
+- Operating history: GardenSuite software developed for tea gardens since 2000; face attendance app launched in 2022; Version 3 with advanced face app and online MIS dashboard launched in January 2026
+- Coverage: 20+ tea estates across 7 tea-growing regions in Assam and North Bengal (many estates keep software details private)
+- Deployment model: Works offline at remote tea garden divisions on Android tablets and Windows office computers, syncing to the online MIS dashboard when connectivity returns
+- Pricing & onboarding: Monthly and yearly software plans based on garden size and selected modules; Bluetooth scales, on-site training, and travel are quoted separately; first demo is free
+- Contact: https://gardensuite.in/#contact | Email: sarbaniassociates@gmail.com | WhatsApp: +91-9734101330
+
+## Core Product Pages
+
+- [GardenSuite Homepage](https://gardensuite.in/): Overview of tea garden ERP, face attendance, smart weighing, payroll, factory, stores, and daily MIS
+- [ERP for Tea Industry](https://gardensuite.in/erp-for-tea-industry): Complete tea estate ERP overview covering field attendance, weighing, payroll, factory outturn, stores, and executive MIS
+- [Face Attendance & Smart Weighing](https://gardensuite.in/products/attendance): Offline Android field app that helps stop proxy attendance and links plucking leaf weight directly to the verified worker
+- [Face Attendance for Tea Gardens](https://gardensuite.in/products/attendance/face-attendance): On-device face recognition with liveness checks and manual fallback for field conditions
+- [Smart Weighing for Tea Gardens](https://gardensuite.in/products/attendance/smart-weighing): Bluetooth hanging scale integration with tare and wet-leaf deduction capture
+- [Offline Attendance and Office Sync](https://gardensuite.in/products/attendance/offline-sync): Local storage in network dead zones with office review, exception checks, and finalization
+- [Tea Garden Payroll Software](https://gardensuite.in/products/payroll): Automated hazira, tikka, extra-kilo plucking incentives, PF, ESI, and bonus calculation from verified attendance and leaf weight
+- [Tea Factory Production Software](https://gardensuite.in/products/factory): Green leaf intake, withering, rolling, drying, made-tea outturn, and manufacturing cost per kg tracking
+- [Tea Garden Store Management Software](https://gardensuite.in/products/stores): Stock tracking for fertilizers, diesel, spray chemicals, and spare parts with section-wise issue logs
+- [Tea Garden Daily MIS Dashboard](https://gardensuite.in/products/mis): Cloud-synced daily reports for owners and directors on phone, tablet, or laptop
+
+## Regional Pages
+
+- [Tea Garden Software for Assam](https://gardensuite.in/tea-garden-software-assam): Serving Upper Assam (Dibrugarh, Tinsukia, Sibsagar, Jorhat, Golaghat), Central Assam, and Barak Valley
+- [Tea Garden Software for Dooars & Terai](https://gardensuite.in/tea-garden-software-dooars-terai): Local on-site support from Bagdogra and Siliguri for Jalpaiguri, Alipurduar, and Terai estates
+- [Tea Garden Software for Darjeeling](https://gardensuite.in/tea-garden-software-darjeeling): Configured for hill terrain divisions, offline muster, and orthodox factory tracking
+
+## Practical Guides & Glossary
+
+- [All Tea Garden Guides](https://gardensuite.in/guides): Hub of operational guides for tea estate managers and head clerks
+- [How to Stop Proxy Attendance in Tea Gardens](https://gardensuite.in/guides/stop-proxy-attendance-tea-garden)
+- [How Tea Garden Hazira Is Calculated](https://gardensuite.in/guides/how-tea-garden-hazira-is-calculated)
+- [How Face Attendance Works in Tea Gardens](https://gardensuite.in/guides/how-face-attendance-works-tea-garden)
+- [Smart Leaf Weighing in Tea Gardens](https://gardensuite.in/guides/smart-leaf-weighing-tea-garden)
+- [Tea Garden Attendance Without Internet](https://gardensuite.in/guides/tea-garden-attendance-without-internet)
+- [How Mobile Attendance Reaches the Estate Office](https://gardensuite.in/guides/mobile-attendance-to-estate-office)
+- [Worker Face Enrollment in Tea Gardens](https://gardensuite.in/guides/worker-face-enrollment-tea-garden)
+- [Attendance Rollout Checklist for Tea Gardens](https://gardensuite.in/guides/attendance-rollout-checklist-tea-garden)
+- [Moving from Paper Register to Face Attendance](https://gardensuite.in/guides/paper-register-to-face-attendance)
+- [Punch Attendance, Split Shifts, and Overtime](https://gardensuite.in/guides/punch-attendance-split-shifts-overtime)
+- [Rainfall Deduction and Fine Leaf Plucking](https://gardensuite.in/guides/rainfall-deduction-fine-leaf-plucking)
+- [Daily Plucking Task Assignment](https://gardensuite.in/guides/daily-plucking-task-assignment)
+- [Tea Estate Operations Glossary](https://gardensuite.in/tea-estate-glossary): Plain definitions of hazira, tikka, kamdari, muster roll, fine leaf, outturn, and plucking terms
+
+## Policies
+
+- [Privacy Policy](https://gardensuite.in/privacy)
+- [Website Terms](https://gardensuite.in/terms)

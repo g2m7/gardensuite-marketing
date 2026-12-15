@@ -27,12 +27,12 @@
 
 <ArticleLayout
 	title="How to Stop Proxy Attendance in Tea Gardens | GardenSuite"
-	metaDescription="Guide for tea garden managers on stopping proxy hazira and muster errors using offline face attendance. Built and supported by Sarbani Associates."
+	metaDescription="Guide for tea garden managers on helping stop proxy hazira and muster errors using offline face attendance. Built and supported by Sarbani Associates."
 	kicker="Field Operations Guide"
 	headline="How to Stop Proxy Attendance in Tea Gardens"
 	lede="A practical guide for estate managers, directors, and head clerks on moving from manual muster rolls to verified offline face attendance."
 	datePublished="2026-09-06"
-	dateModified="2026-09-17"
+	dateModified="2026-12-15"
 	readTime={7}
 	answer="Proxy attendance in tea gardens happens when absent workers receive hazira through register marks made by colleagues, duplicate tokens, or ghost entries in the muster roll. The practical fix in remote sections is offline face attendance on a tablet: the app verifies the live worker by face, saves the record on the device without internet, links the worker to plucking weight at the scale, and syncs reviewed records to the estate office when connectivity returns."
 	ctaHeadline="See face attendance with your own muster practice"
@@ -47,6 +47,16 @@
 			label: 'How mobile attendance reaches the estate office',
 			href: '/guides/mobile-attendance-to-estate-office',
 			note: 'The full path from a field tablet to office review and payroll.'
+		},
+		{
+			label: 'How face attendance works in tea gardens',
+			href: '/guides/how-face-attendance-works-tea-garden',
+			note: 'Step-by-step walkthrough of field face verification, retries, and offline sync.'
+		},
+		{
+			label: 'Punch attendance, split shifts, and overtime',
+			href: '/guides/punch-attendance-split-shifts-overtime',
+			note: 'How repeated time-in and time-out records work for factory and shift workers.'
 		},
 		{
 			label: 'Tea garden payroll software',

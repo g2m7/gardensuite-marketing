@@ -54,7 +54,7 @@
 		},
 		{
 			q: 'Which estates in Dooars and Terai currently use GardenSuite?',
-			a: 'GardenSuite powers operations across prominent estates including Rheabari, Mogulkata, Debpara, Kurti, Looksan, Subhasini, Atal, Thanjhora, Naxalbari, and Pahargoomiah.'
+			a: 'Many estates keep software details private. GardenSuite is used across 20+ tea estates in Dooars, Terai, Darjeeling, Assam, Coochbehar, Uttar Dinajpur, and Jalpaiguri.'
 		}
 	];
 </script>

@@ -1,9 +1,13 @@
+const path = require('node:path');
+
 // Start script for PM2 to wrap the SvelteKit ESM build
 // Defaults to port 3005 if not specified
 try {
-	process.loadEnvFile?.();
-} catch {
-	// .env is optional when env vars are supplied by the host
+	process.loadEnvFile?.(path.join(__dirname, '.env'));
+} catch (err) {
+	if (err?.code !== 'ENOENT') {
+		console.error('Failed to load .env file:', err);
+	}
 }
 
 process.env.PORT = process.env.PORT || '3005';

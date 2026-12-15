@@ -50,7 +50,7 @@
 		},
 		{
 			q: 'Which Darjeeling estates have used GardenSuite?',
-			a: 'Long-standing Darjeeling estates including Simulbarie Tea Estate and Longview Tea Estate have utilized systems developed by Sarbani Associates.'
+			a: 'Many estates keep software details private. Sarbani Associates has built and supported tea garden software across Darjeeling, Dooars, Terai, and Assam since 2000.'
 		},
 		{
 			q: 'Does it support hill worker wage and plucking task rules?',
