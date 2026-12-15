@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GardenSuite - Complete Feature Sheet (2026)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    @page { size: A4 portrait; margin: 0; }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --ink: #141416;
+      --ink-2: #36363c;
+      --muted: #64646c;
+      --rule: #d4d4d8;
+      --rule-light: #e7e7eb;
+      --bg-tint: #f6f7f6;
+      --green-deep: #1a3a15;
+      --green-primary: #234b1d;
+      --green-accent: #2d6a4f;
+      --green-wash: #eff6ef;
+      --white: #ffffff;
+      --font: "Inter", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    }
+
+    html { -webkit-font-smoothing: antialiased; }
+    body {
+      font-family: var(--font);
+      background: #e5e5ea;
+      color: var(--ink);
+      font-size: 9.2pt;
+      line-height: 1.5;
+      padding: 10mm 0;
+    }
+
+    /* ── A4 Sheet Shell ──────────────────────────────── */
+    .sheet {
+      width: 210mm;
+      height: 297mm;
+      margin: 0 auto 8mm;
+      background: var(--white);
+      padding: 15mm 16mm 13mm;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      position: relative;
+      border: 0.3mm solid var(--rule);
+      page-break-after: always;
+      page-break-inside: avoid;
+    }
+
+    .sheet-body {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    /* ── Official Letterhead (Page 1) ────────────────── */
+    .letterhead {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8mm;
+      padding-bottom: 5.5mm;
+      border-bottom: 0.8mm solid var(--green-primary);
+      margin-bottom: 7mm;
+      flex-shrink: 0;
+    }
+    .lh-brand {
+      display: flex;
+      align-items: center;
+      gap: 3.5mm;
+    }
+    .lh-brand img {
+      width: 11mm;
+      height: 11mm;
+      object-fit: contain;
+    }
+    .lh-company {
+      font-size: 8pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--green-accent);
+      margin-bottom: 0.8mm;
+    }
+    .lh-product {
+      font-size: 19pt;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      color: var(--ink);
+      line-height: 1.05;
+    }
+    .lh-tagline {
+      font-size: 8.5pt;
+      color: var(--muted);
+      margin-top: 1mm;
+    }
+    .lh-contact {
+      text-align: right;
+      font-size: 8.4pt;
+      color: var(--ink-2);
+      line-height: 1.55;
+    }
+    .lh-names {
+      font-size: 9.4pt;
+      font-weight: 800;
+      color: var(--ink);
+      margin-bottom: 0.6mm;
+    }
+    .lh-contact a, .lh-contact span.web {
+      color: var(--green-primary);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    /* ── Running Header (Pages 2-6) ──────────────────── */
+    .run-hdr {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 3.5mm;
+      border-bottom: 0.4mm solid var(--rule);
+      margin-bottom: 6.5mm;
+      flex-shrink: 0;
+    }
+    .run-brand {
+      display: flex;
+      align-items: center;
+      gap: 2.5mm;
+      font-size: 9.2pt;
+      font-weight: 800;
+      color: var(--ink);
+    }
+    .run-brand img { width: 5.5mm; height: 5.5mm; object-fit: contain; }
+    .run-section {
+      font-size: 7.8pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+    }
+
+    /* ── Page 1 Title & Intro ────────────────────────── */
+    .doc-heading {
+      margin-bottom: 6.5mm;
+    }
+    .doc-kicker {
+      font-size: 8pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--green-accent);
+      margin-bottom: 1.8mm;
+    }
+    .doc-heading h1 {
+      font-size: 18pt;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      line-height: 1.18;
+      margin-bottom: 2.5mm;
+    }
+    .doc-heading p {
+      font-size: 9.6pt;
+      line-height: 1.58;
+      color: var(--ink-2);
+    }
+    .doc-heading strong { color: var(--ink); font-weight: 700; }
+
+    /* ── Module Overview Table ───────────────────────── */
+    .mod-table {
+      width: 100%;
+      table-layout: fixed;
+      border-collapse: collapse;
+      margin-bottom: 7mm;
+      font-size: 8.8pt;
+    }
+    .mod-table th {
+      text-align: left;
+      font-size: 7.4pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--green-deep);
+      background: var(--green-wash);
+      padding: 3mm 3.2mm;
+      border-top: 0.5mm solid var(--green-primary);
+      border-bottom: 0.4mm solid var(--green-primary);
+    }
+    .mod-table td {
+      padding: 3.4mm 3.2mm;
+      border-bottom: 0.3mm solid var(--rule-light);
+      color: var(--ink-2);
+      line-height: 1.48;
+      vertical-align: top;
+    }
+    .mod-table th:nth-child(1), .mod-table td:nth-child(1) { width: 24%; font-weight: 700; color: var(--ink); }
+    .mod-table th:nth-child(2), .mod-table td:nth-child(2) { width: 43%; }
+    .mod-table th:nth-child(3), .mod-table td:nth-child(3) { width: 15%; color: var(--ink); font-weight: 500; }
+    .mod-table th:nth-child(4), .mod-table td:nth-child(4) { width: 18%; }
+    .mod-table td.opt-cell {
+      font-size: 7.3pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--green-accent);
+      line-height: 1.4;
+    }
+
+    /* ── Info Callout Box ────────────────────────────── */
+    .callout {
+      background: var(--bg-tint);
+      border-left: 1mm solid var(--green-primary);
+      padding: 4.5mm 5.5mm;
+      font-size: 9pt;
+      line-height: 1.55;
+      color: var(--ink-2);
+    }
+    .callout strong { color: var(--ink); font-weight: 700; }
+    .callout-title {
+      font-size: 8pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--green-primary);
+      margin-bottom: 1.5mm;
+    }
+
+    /* ── Module Specification Block ──────────────────── */
+    .module-block {
+      margin-bottom: 7mm;
+    }
+    .module-block:last-of-type { margin-bottom: 0; }
+
+    .mod-hdr {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 4mm;
+      background: var(--bg-tint);
+      border-top: 0.6mm solid var(--green-primary);
+      border-bottom: 0.3mm solid var(--rule);
+      padding: 3mm 4mm;
+      margin-bottom: 5mm;
+    }
+    .mod-hdr h2 {
+      font-size: 11.5pt;
+      font-weight: 800;
+      color: var(--ink);
+      letter-spacing: -0.015em;
+      line-height: 1.25;
+    }
+    .mod-opt {
+      font-size: 7.4pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--green-accent);
+      white-space: nowrap;
+    }
+    .mod-opt--included { color: var(--ink-2); }
+
+    /* ── Columns & Feature Lists ─────────────────────── */
+    .cols-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6mm 9mm;
+    }
+    .cols-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 4mm 6mm;
+    }
+    .col-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 5.5mm;
+    }
+    .sub-hdr {
+      font-size: 8.2pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--green-primary);
+      padding-bottom: 1.5mm;
+      border-bottom: 0.3mm solid var(--rule);
+      margin-bottom: 2.8mm;
+    }
+
+    .spec-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 2.5mm;
+    }
+    .spec-list--compact {
+      gap: 1.8mm;
+    }
+    .spec-list li {
+      position: relative;
+      padding-left: 4mm;
+      font-size: 9pt;
+      line-height: 1.48;
+      color: var(--ink-2);
+    }
+    .spec-list--compact li {
+      font-size: 8.5pt;
+      line-height: 1.42;
+    }
+    .spec-list li::before {
+      content: "-";
+      position: absolute;
+      left: 0.4mm;
+      top: 0;
+      font-weight: 800;
+      color: var(--green-accent);
+    }
+    .spec-list strong {
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    .sub-list {
+      list-style: none;
+      margin-top: 2mm;
+      padding-left: 1.5mm;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.4mm 4mm;
+    }
+    .sub-list li {
+      padding-left: 3mm;
+      font-size: 8.4pt;
+      line-height: 1.4;
+      color: var(--muted);
+    }
+    .sub-list li::before {
+      content: "•";
+      left: 0;
+      color: var(--green-accent);
+    }
+
+    /* ── Compact Contact Footer Box (Last Page) ──────── */
+    .contact-strip {
+      margin-top: auto;
+      padding: 4.5mm 5.5mm;
+      background: var(--green-wash);
+      border-top: 0.6mm solid var(--green-primary);
+      border-bottom: 0.3mm solid #c5dcc5;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6mm;
+      font-size: 8.6pt;
+      line-height: 1.5;
+      color: var(--green-deep);
+    }
+    .contact-strip strong { font-weight: 800; color: var(--ink); }
+    .contact-details {
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    /* ── Running Footer ──────────────────────────────── */
+    .sheet-ftr {
+      margin-top: auto;
+      padding-top: 3.5mm;
+      border-top: 0.3mm solid var(--rule);
+      display: flex;
+      justify-content: space-between;
+      font-size: 7.8pt;
+      color: var(--muted);
+      flex-shrink: 0;
+    }
+
+    @media print {
+      body { background: #fff; padding: 0; }
+      .sheet { margin: 0; border: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- =========================================================================
+       PAGE 1: LETTERHEAD + MODULE SELECTION MATRIX
+       ========================================================================= -->
+  <section class="sheet">
+    <div class="letterhead">
+      <div class="lh-brand">
+        <img src="../brochures/2026-executive-brochure/assets/favicon.png" alt="GardenSuite" />
+        <div>
+          <div class="lh-company">Sarbani Associates</div>
+          <div class="lh-product">GardenSuite</div>
+          <div class="lh-tagline">Tea Garden Operations &amp; ERP Software - Since 2000</div>
+        </div>
+      </div>
+      <div class="lh-contact">
+        <div class="lh-names">Kaushik Majumder: +91 97341 01330</div>
+        <div class="lh-names">Kinnor Majumder: +91 89721 46130</div>
+        Bagdogra, Siliguri, West Bengal<br />
+        sarbaniassociates@gmail.com &bull; <span class="web">gardensuite.in</span>
+      </div>
+    </div>
+
+    <div class="sheet-body">
+      <div class="doc-heading">
+        <div class="doc-kicker">Complete Product Feature Sheet - 2026 Edition</div>
+        <h1>Module-Wise Software Specification</h1>
+        <p>
+          GardenSuite is built specifically for tea gardens across North Bengal and Assam. <strong>Every module listed below is optional.</strong> An estate can start with a single standalone module (on a single PC or Office LAN) or combine modules so field attendance, leaf weighment, payroll, stores, factory, accounts, and daily MIS share one record.
+        </p>
+      </div>
+
+      <table class="mod-table">
+        <thead>
+          <tr>
+            <th>Module</th>
+            <th>Core Coverage</th>
+            <th>Platform</th>
+            <th>Availability</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>01. Face Attendance &amp; Smart Weighing</td>
+            <td>Android face-verified hazira, Bluetooth 100 kg scale weighment, general work punches, offline field sync</td>
+            <td>Android App + Scale</td>
+            <td class="opt-cell">Optional (Standalone / Combined)</td>
+          </tr>
+          <tr>
+            <td>02. Kamjari &amp; Payroll</td>
+            <td>Daily kamjari, fortnightly wages, staff salary, PF &amp; ESI, annual bonus, ration &amp; tea, 13+ MIS reports</td>
+            <td>Office PC / LAN</td>
+            <td class="opt-cell">Optional (Standalone / Combined)</td>
+          </tr>
+          <tr>
+            <td>03. Stores &amp; Inventory</td>
+            <td>Purchase challans &amp; bills, section requisitions, stock book, fuel, fertilizer &amp; chemical consumption</td>
+            <td>Office PC / LAN</td>
+            <td class="opt-cell">Optional (Standalone / Combined)</td>
+          </tr>
+          <tr>
+            <td>04. Factory &amp; Bought Leaf</td>
+            <td>Factory run logs, own &amp; bought green leaf, made tea, grade sorting, packing, GST despatch, 9 daily MIS</td>
+            <td>Office PC / LAN</td>
+            <td class="opt-cell">Optional (Standalone / Combined)</td>
+          </tr>
+          <tr>
+            <td>05. Garden Accounts</td>
+            <td>Cash &amp; Journal vouchers, daily cash/bank books, ledgers, MES/SOE expenditure statements, trial balance</td>
+            <td>Office PC / LAN</td>
+            <td class="opt-cell">Optional (Standalone / Combined)</td>
+          </tr>
+          <tr>
+            <td>06. Cloud MIS Dashboard</td>
+            <td>Owner and manager daily view on phone, tablet, or laptop; multi-garden overview and report exports</td>
+            <td>Web &amp; Mobile</td>
+            <td class="opt-cell">Optional Add-On</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="callout">
+        <div class="callout-title">How Modular Deployment Works</div>
+        <strong>Start where your estate needs control first.</strong> Many estates begin with Module 01 (GS Face App &amp; Smart Weighing) or Module 02 (Kamjari &amp; Payroll), then add Stores, Factory, Garden Accounts, or Cloud MIS later. All modules are supported locally by Sarbani Associates (Bagdogra, Siliguri) with remote and on-site assistance.
+      </div>
+    </div>
+
+    <div class="sheet-ftr">
+      <span>GardenSuite Complete Feature Sheet - Sarbani Associates</span>
+      <span>Page 1 of 6</span>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       PAGE 2: MODULE 01 - FACE ATTENDANCE & SMART WEIGHING (GS FACE APP)
+       ========================================================================= -->
+  <section class="sheet">
+    <div class="run-hdr">
+      <div class="run-brand"><img src="../brochures/2026-executive-brochure/assets/favicon.png" alt="" />GardenSuite - Complete Feature Sheet</div>
+      <div class="run-section">Module 01: Field App &amp; Weighing</div>
+    </div>
+
+    <div class="sheet-body">
+      <div class="module-block">
+        <div class="mod-hdr">
+          <h2>Module 01: Face Attendance &amp; Smart Weighing (GS Face App)</h2>
+          <span class="mod-opt">Optional Module - Standalone or Integrated</span>
+        </div>
+
+        <div class="cols-2">
+          <div class="col-stack">
+            <div>
+              <div class="sub-hdr">Biometric Face Attendance (Android App)</div>
+              <ul class="spec-list">
+                <li><strong>On-device face verification:</strong> Checks worker identity through the supervisor's Android phone camera before hazira is saved. Helps stop proxy attendance.</li>
+                <li><strong>On-site worker enrollment:</strong> Capture worker face images directly in the field and link them to the estate employee code.</li>
+                <li><strong>Works offline in remote sections:</strong> Saves all attendance and leaf weight records locally without mobile internet or SIM connectivity.</li>
+                <li><strong>Supervisor device logins:</strong> Separate mobile logins per supervisor or boidar with configurable app settings and section lists.</li>
+                <li><strong>Practical field fallbacks:</strong> Supports retry, re-enrollment, and configured fallback procedures when field conditions require them.</li>
+              </ul>
+            </div>
+
+            <div>
+              <div class="sub-hdr">General Work Punches &amp; Section Context</div>
+              <ul class="spec-list">
+                <li><strong>Clock-in &amp; clock-out punches:</strong> Face-verified punches for general garden work, pruning, spraying, manuring, and factory shifts.</li>
+                <li><strong>Tea garden work tagging:</strong> Records section, work code, session, weighing point or vehicle, and exact local timestamp on every entry.</li>
+                <li><strong>Session metadata:</strong> Captures session start/end times and optional GPS context for supervisor accountability.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-stack">
+            <div>
+              <div class="sub-hdr">Smart Wireless Leaf Weighing</div>
+              <ul class="spec-list">
+                <li><strong>Bluetooth 100 kg hanging scale:</strong> Wireless hanging scale sends green leaf weight directly into the verified worker's record in one step.</li>
+                <li><strong>Gross, tare &amp; net calculation:</strong> Applies configured bag tare and moisture deductions automatically and displays the worker's day total.</li>
+                <li><strong>Multi-session plucking rounds:</strong> Records morning, midday, and afternoon weighments with individual capture timestamps.</li>
+                <li><strong>Manual entry fallback:</strong> Allows permitted manual weight entry if a scale needs servicing, keeping field weighment moving.</li>
+                <li><strong>Portable slip printing (optional):</strong> Supports mobile field slip printing where required at collection points.</li>
+              </ul>
+            </div>
+
+            <div>
+              <div class="sub-hdr">Sync, Office Review &amp; Integration</div>
+              <ul class="spec-list">
+                <li><strong>One-tap sync:</strong> Transfers offline field records to the garden office server or cloud dashboard once Wi-Fi or mobile internet is available.</li>
+                <li><strong>Office review workflow:</strong> Clerks inspect synced logs, resolve exceptions, and approve records before wages are calculated.</li>
+                <li><strong>Standalone or ERP-linked:</strong> Feeds directly into GardenSuite Kamjari &amp; Payroll, or exports clean Excel/CSV files for standalone use.</li>
+                <li><strong>Easy Weigh compatible:</strong> Office payroll accepts data from GS Face / Smart Weigh as well as existing Easy Weigh devices.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sheet-ftr">
+      <span>GardenSuite Complete Feature Sheet - Sarbani Associates</span>
+      <span>Page 2 of 6</span>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       PAGE 3: MODULE 02 - KAMJARI & PAYROLL (CORE FEATURES)
+       ========================================================================= -->
+  <section class="sheet">
+    <div class="run-hdr">
+      <div class="run-brand"><img src="../brochures/2026-executive-brochure/assets/favicon.png" alt="" />GardenSuite - Complete Feature Sheet</div>
+      <div class="run-section">Module 02: Kamjari &amp; Payroll</div>
+    </div>
+
+    <div class="sheet-body">
+      <div class="module-block">
+        <div class="mod-hdr">
+          <h2>Module 02: Kamjari &amp; Payroll (with Ration &amp; Workers Tea)</h2>
+          <span class="mod-opt">Optional Module - Standalone or Integrated</span>
+        </div>
+
+        <div class="cols-2">
+          <div>
+            <div class="sub-hdr">Daily Kamjari, Wages &amp; Salary</div>
+            <ul class="spec-list">
+              <li><strong>Daily Kamjari in minutes:</strong> Generated immediately after importing field app or scale weighment data and daily costing parameters.</li>
+              <li><strong>Summarized Kamjari:</strong> Consolidated deployment, costing, and per-kg made tea cost for any selected date range.</li>
+              <li><strong>Daily rated worker wages (fortnightly):</strong> Complete muster roll wages with printed payslips and automatic carry-forward coins.</li>
+              <li><strong>Monthly rated staff salary:</strong> Full monthly payroll calculation with itemized staff payslips.</li>
+              <li><strong>Variable daily task &amp; extra leaf:</strong> Handles variable daily task thresholds, pro-rata marking, and extra leaf price incentives.</li>
+              <li><strong>Overtime payment register:</strong> Automated overtime calculation and payout register.</li>
+              <li><strong>Automated bank RTGS letters:</strong> Ready-to-submit RTGS letters generated directly for wages and salary bank transfer.</li>
+              <li><strong>Plucking productivity &amp; rounds:</strong> Complete plucking costing reports plus yearly plucking rounds (section-wise, date-wise, month-wise).</li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="sub-hdr">Statutory, Leave, Ration &amp; Controls</div>
+            <ul class="spec-list">
+              <li><strong>Automated PF returns:</strong> Fortnightly, monthly, and yearly PF returns prepared in government format, plus ESI support.</li>
+              <li><strong>Automated annual bonus:</strong> Annual bonus calculation and payout register.</li>
+              <li><strong>Leave With Wages (LWW):</strong> Automatic eligibility tracking and LWW register generation.</li>
+              <li><strong>Sick &amp; Maternity register:</strong> Tracks availed days automatically and marks absent if limits are exceeded.</li>
+              <li><strong>Ration &amp; Workers Tea register:</strong> Manages weekly ration and worker tea distribution with linked wage deductions.</li>
+              <li><strong>Loans &amp; Advances:</strong> Auto-deduction in wages and balance tracking in the Loans Register, plus consolidated deductions summary.</li>
+              <li><strong>Automated 3-day absent notice:</strong> Flags consecutive absentees and generates notice letters automatically.</li>
+              <li><strong>Authorized adjustments &amp; masters:</strong> Password-protected Drop Hazira and attendance corrections, Employee Master census reports, and Retirement Register.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sheet-ftr">
+      <span>GardenSuite Complete Feature Sheet - Sarbani Associates</span>
+      <span>Page 3 of 6</span>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       PAGE 4: MODULE 02 (CONT.) - PAYROLL MIS & COST CONTROL REPORTS
+       ========================================================================= -->
+  <section class="sheet">
+    <div class="run-hdr">
+      <div class="run-brand"><img src="../brochures/2026-executive-brochure/assets/favicon.png" alt="" />GardenSuite - Complete Feature Sheet</div>
+      <div class="run-section">Module 02: Payroll MIS Reports</div>
+    </div>
+
+    <div class="sheet-body">
+      <div class="module-block">
+        <div class="mod-hdr">
+          <h2>Payroll MIS &amp; Cost Control Reports</h2>
+          <span class="mod-opt mod-opt--included">Included with Module 02 - Daily or Any Date Range</span>
+        </div>
+
+        <div class="cols-2">
+          <div>
+            <div class="sub-hdr">Deployment &amp; Plucking Intelligence</div>
+            <ul class="spec-list">
+              <li><strong>Daily Deployment Report (Kamjari):</strong> Complete deployment view for a single day or between any two dates.</li>
+              <li><strong>Section-wise job reports:</strong> Section deployment with green leaf yield and worker productivity tracking.</li>
+              <li><strong>Code-wise Kamjari summary:</strong> Mandays and labour cost grouped cleanly by garden work code.</li>
+              <li><strong>Plucking Reports (9 detailed views):</strong>
+                <ul class="sub-list">
+                  <li>Cost Analysis</li>
+                  <li>Section-wise</li>
+                  <li>Muhuri / Boidar-wise</li>
+                  <li>Date-wise</li>
+                  <li>Month-wise</li>
+                  <li>Plucker-wise</li>
+                  <li>Below 24 kg (non pro-rata)</li>
+                  <li>Below Task (pro-rata applied)</li>
+                  <li>Plucking Average (above / below daily average)</li>
+                </ul>
+              </li>
+              <li><strong>Yearly Plucking Rounds Report:</strong> Date-wise and section-wise plucking round history across the full season.</li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="sub-hdr">Hazira, Absence &amp; Expense Control</div>
+            <ul class="spec-list">
+              <li><strong>Muhuri / Boidar-wise Kamjari Summary:</strong> Supervisor-wise deployment and daily output summary.</li>
+              <li><strong>Muhuri / Boidar-wise Hazira Summary:</strong> Attendance totals grouped by supervisor or gang.</li>
+              <li><strong>Labour-wise Hazira Summary:</strong> Individual worker attendance history across any chosen period.</li>
+              <li><strong>Long Absentee Report:</strong> Identifies chronic absentees and prints warning letters automatically in a pre-defined estate format.</li>
+              <li><strong>Sick &amp; Maternity Report:</strong> Consolidated absence tracking by day, month, or year.</li>
+              <li><strong>Wages &amp; Salary Payment Summary:</strong> Consolidated payout summary across daily-rated and monthly-rated payrolls.</li>
+              <li><strong>Attendance Exception Reports:</strong> Dedicated reports for Double Hazira, Drop Hazira, and 3-Day Absentees.</li>
+              <li><strong>Chemical Consumption Report:</strong> Combined report of spraying/manuring mandays and chemical stores expense.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sheet-ftr">
+      <span>GardenSuite Complete Feature Sheet - Sarbani Associates</span>
+      <span>Page 4 of 6</span>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       PAGE 5: MODULE 03 (STORES) + MODULE 04 (FACTORY & BOUGHT LEAF)
+       ========================================================================= -->
+  <section class="sheet">
+    <div class="run-hdr">
+      <div class="run-brand"><img src="../brochures/2026-executive-brochure/assets/favicon.png" alt="" />GardenSuite - Complete Feature Sheet</div>
+      <div class="run-section">Modules 03 &amp; 04: Stores &amp; Factory</div>
+    </div>
+
+    <div class="sheet-body">
+      <!-- MODULE 03 -->
+      <div class="module-block">
+        <div class="mod-hdr">
+          <h2>Module 03: Stores &amp; Inventory</h2>
+          <span class="mod-opt">Optional Module - Standalone or Integrated</span>
+        </div>
+
+        <div class="cols-3">
+          <div>
+            <div class="sub-hdr">Purchase Register</div>
+            <ul class="spec-list spec-list--compact">
+              <li>Maintain supplier master and item master lists.</li>
+              <li>Record purchases via Head Office (HO) and Local challans.</li>
+              <li>Update supplier bills later against received challans.</li>
+              <li>Item cost calculated automatically on average cost basis.</li>
+              <li>Mark supplier bills after payment is made.</li>
+              <li>Reports: challan, item, supplier, and date-wise.</li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="sub-hdr">Issue Register</div>
+            <ul class="spec-list spec-list--compact">
+              <li>Record section and department requisition entries.</li>
+              <li>Track Request By, Purpose, and Account Head on every issue.</li>
+              <li>Issue reports by item, date, requester, purpose, and account head.</li>
+              <li>Consolidated Issue Summary for monthly audits.</li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="sub-hdr">Stock &amp; Consumption</div>
+            <ul class="spec-list spec-list--compact">
+              <li><strong>Item at a Glance:</strong> Current stock balance as on today's date.</li>
+              <li><strong>Stock Book:</strong> Opening, receipt, issue, and closing register.</li>
+              <li><strong>All Stores Consumption:</strong> Fuel (HSD/petrol), spares, and general items.</li>
+              <li><strong>Chemical Consumption:</strong> Fertilizers and agrochemicals by section.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- MODULE 04 -->
+      <div class="module-block">
+        <div class="mod-hdr">
+          <h2>Module 04: Factory &amp; Bought Leaf</h2>
+          <span class="mod-opt">Optional Module - Standalone or Integrated</span>
+        </div>
+
+        <div class="cols-2">
+          <div class="col-stack">
+            <div>
+              <div class="sub-hdr">Factory Run &amp; Green Leaf</div>
+              <ul class="spec-list spec-list--compact">
+                <li><strong>Factory run logs:</strong> Factory Open/Close time, Dryer Start/Stop time, and 1st Roll Start time.</li>
+                <li><strong>Fuel tracking:</strong> Fuel consumption for Withering and Drying.</li>
+                <li><strong>Green leaf register:</strong> Own estate leaf entry, Bought Leaf entry, and daily green leaf stock balance.</li>
+              </ul>
+            </div>
+
+            <div>
+              <div class="sub-hdr">Production &amp; Sorting</div>
+              <ul class="spec-list spec-list--compact">
+                <li><strong>Bulk tea made:</strong> Supports CTC, Orthodox, and Green Tea production.</li>
+                <li><strong>Leaf-to-tea consumption:</strong> Tracks consumption of own leaf and bought leaf against made tea outturn.</li>
+                <li><strong>Grade-wise sorting:</strong> Bulk stock ledger, grade-wise sorting (BOP, BP, OF, PD, etc.), and grade stock balances.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-stack">
+            <div>
+              <div class="sub-hdr">Packing &amp; Despatch</div>
+              <ul class="spec-list spec-list--compact">
+                <li><strong>Grade-wise packing:</strong> Pack by grade into pack sizes with Lot No., Serial No., Gross, Net, and Tare weights.</li>
+                <li><strong>Packed stock:</strong> Up-to-date packed tea stock by grade and lot.</li>
+                <li><strong>GST invoicing &amp; despatch:</strong> GST invoices (Auction, Private Sale, Other Sale, Employee Tea, Sampling), Despatch Challan, Gate Pass, and Transporter records.</li>
+              </ul>
+            </div>
+
+            <div>
+              <div class="sub-hdr">Daily Factory MIS Reports (9 Reports)</div>
+              <ul class="spec-list spec-list--compact">
+                <li>Factory Run Data, Fuel Consumption, Packing Material, and Factory Mandays.</li>
+                <li>Crop Synopsis and Grade Percentage (%) outturn report.</li>
+                <li>Sorting, Packing, Despatch, Own &amp; Bought Leaf, and Withering/Drying/Made Tea reports.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sheet-ftr">
+      <span>GardenSuite Complete Feature Sheet - Sarbani Associates</span>
+      <span>Page 5 of 6</span>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       PAGE 6: MODULE 05 (ACCOUNTS) + MODULE 06 (CLOUD MIS) + COMMON PLATFORM
+       ========================================================================= -->
+  <section class="sheet">
+    <div class="run-hdr">
+      <div class="run-brand"><img src="../brochures/2026-executive-brochure/assets/favicon.png" alt="" />GardenSuite - Complete Feature Sheet</div>
+      <div class="run-section">Modules 05 &amp; 06: Accounts, Cloud MIS &amp; Platform</div>
+    </div>
+
+    <div class="sheet-body">
+      <!-- MODULE 05 -->
+      <div class="module-block">
+        <div class="mod-hdr">
+          <h2>Module 05: Garden Accounts</h2>
+          <span class="mod-opt">Optional Module - Standalone or Integrated</span>
+        </div>
+
+        <div class="cols-2">
+          <ul class="spec-list spec-list--compact">
+            <li><strong>Debit / Credit Vouchers:</strong> Cash Book and Journal voucher entry.</li>
+            <li><strong>Cash &amp; Bank Books:</strong> Daily Cash Book and updated Cash/Bank balances.</li>
+            <li><strong>Account Head Details:</strong> Head-wise ledger entries and drilldown.</li>
+            <li><strong>Liability &amp; Advance:</strong> Staff, supplier, and estate advance tracking.</li>
+          </ul>
+          <ul class="spec-list spec-list--compact">
+            <li><strong>Expenditure Statements (MES / SOE):</strong> Daily, Fortnightly, and Monthly Expenditure Statements.</li>
+            <li><strong>Ledger Maintenance:</strong> Complete general and sub-ledger records.</li>
+            <li><strong>Trial Balance:</strong> Period-end Trial Balance ready for head office review.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- MODULE 06 -->
+      <div class="module-block">
+        <div class="mod-hdr">
+          <h2>Module 06: Cloud MIS Dashboard</h2>
+          <span class="mod-opt">Optional Add-On - Web &amp; Mobile Viewing</span>
+        </div>
+
+        <div class="cols-2">
+          <ul class="spec-list spec-list--compact">
+            <li><strong>View from anywhere:</strong> Check daily attendance, green leaf harvest, yield per hectare, and section summaries on phone, tablet, or laptop.</li>
+            <li><strong>Multi-garden visibility:</strong> Monitor multiple estates under one secure login.</li>
+          </ul>
+          <ul class="spec-list spec-list--compact">
+            <li><strong>Role-based permissions:</strong> Separate view and export rights for owners, managers, and visiting agents.</li>
+            <li><strong>Local data ownership &amp; exports:</strong> Office keeps full offline master data; cloud displays synced summaries with PDF, Excel, and CSV export.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- COMMON PLATFORM & SUPPORT -->
+      <div class="module-block">
+        <div class="mod-hdr">
+          <h2>Common Platform, Security &amp; Support</h2>
+          <span class="mod-opt mod-opt--included">Included Across All GardenSuite Modules</span>
+        </div>
+
+        <div class="cols-2">
+          <ul class="spec-list spec-list--compact">
+            <li><strong>Single PC or Office LAN:</strong> Runs on one PC or multiple PCs over cabled/Wi-Fi LAN without internet dependency.</li>
+            <li><strong>User rights &amp; audit trail:</strong> Password-protected users with operational rights and login/activity date-time logs.</li>
+            <li><strong>Protected edits &amp; database:</strong> Password-protected edit/delete for authorized staff; secured database prevents tampering.</li>
+            <li><strong>Backups &amp; exports:</strong> Auto daily local backup + manual external HDD/pen drive backup; export to PDF, XLS, CSV, DOC, TXT, HTML; print preview &amp; multi-printer support.</li>
+          </ul>
+          <ul class="spec-list spec-list--compact">
+            <li><strong>Home-screen daily summary:</strong> Daily expenses, green leaf, and per-kg made tea cost shown right after login.</li>
+            <li><strong>Admin rate updates:</strong> Update wages, PF, DA, VDA, basic pay, pay books, boidars, ration books, and promotions anytime.</li>
+            <li><strong>Fast go-live &amp; customization:</strong> Customized at installation; first final Kamjari delivered within 7 days after setup and trials.</li>
+            <li><strong>Remote &amp; on-site support:</strong> Remote support (8 AM - 6 PM via AnyDesk / TeamViewer) plus on-site visits from Bagdogra, Siliguri.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="contact-strip">
+        <div>
+          <strong>Demo, Module Selection &amp; Quotation</strong><br />
+          Sarbani Associates, Bagdogra (Siliguri), West Bengal &bull; Serving 20+ tea estates since 2000.
+        </div>
+        <div class="contact-details">
+          <strong>Kaushik Majumder:</strong> +91 97341 01330 &bull; <strong>Kinnor Majumder:</strong> +91 89721 46130<br />
+          sarbaniassociates@gmail.com &bull; gardensuite.in
+        </div>
+      </div>
+    </div>
+
+    <div class="sheet-ftr">
+      <span>GardenSuite Complete Feature Sheet - Sarbani Associates</span>
+      <span>Page 6 of 6</span>
+    </div>
+  </section>
+
+</body>
+</html>

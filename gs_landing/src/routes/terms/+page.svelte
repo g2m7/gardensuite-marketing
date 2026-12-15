@@ -32,7 +32,7 @@
 	kicker="Website terms"
 	title="Terms for GardenSuite enquiries and website use"
 	intro="These terms cover gardensuite.in, product enquiries, demos, quotations, and sales discussions with Sarbani Associates. A signed quotation or agreement controls any purchase."
-	updated="2 August 2026"
+	updated="15 December 2026"
 >
 	<h2>Website purpose</h2>
 	<p>
@@ -48,10 +48,9 @@
 
 	<h2>Pricing and payment</h2>
 	<p>
-		Annual software plans currently start from Rs. 10,000. Wireless scales, on-site training, and
-		travel are charged separately unless a written quotation says otherwise. Software can be billed
-		annually or quarterly, with a minimum one-year subscription. Current quotations take priority
-		over website copy.
+		GardenSuite is available on monthly and yearly software plans based on your garden size and
+		selected modules. Wireless scales, on-site training, and travel are charged separately unless a
+		written quotation says otherwise. Current quotations take priority over website copy.
 	</p>
 
 	<h2>Setup and training</h2>
