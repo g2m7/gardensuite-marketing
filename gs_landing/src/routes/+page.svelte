@@ -237,7 +237,7 @@
 		},
 		{
 			q: 'What does it cost?',
-			a: 'Annual software plans start from Rs. 10,000. Scale, on-site training, and travel are quoted separately. The first demo and remote onboarding for Nano and Small plans are free.'
+			a: 'We offer monthly and yearly software plans based on your garden size and selected modules. Scale, on-site training, and travel are quoted separately. The first demo is free.'
 		}
 	];
 
@@ -294,7 +294,7 @@
 </script>
 
 <SeoHead
-	title="Tea Garden ERP Software - Attendance, Payroll & MIS | GardenSuite"
+	title="Tea Garden ERP Software - Attendance & Payroll | GardenSuite"
 	description="Tea garden ERP software for face attendance, smart weighing, payroll, factory, stores, and daily reports. Works offline. Built by Sarbani Associates."
 	canonical="https://gardensuite.in/"
 	schema={[
@@ -341,7 +341,7 @@
 			},
 			{
 				q: 'What does GardenSuite cost?',
-				a: 'Cost depends on your garden size and selected modules. We explain pricing clearly after understanding your requirement. Demo, setup, and training are free.'
+				a: 'We offer monthly and yearly software plans based on your garden size and selected modules. Scale, on-site training, and travel are quoted separately. The first demo is free.'
 			}
 		]),
 		breadcrumbSchema([{ name: 'Home', path: '/' }])
@@ -486,7 +486,7 @@
 							style="object-position: center 85%;"
 							width="1920"
 							height="1075"
-							loading="eager"
+							loading="lazy"
 						/>
 					</picture>
 					<picture>

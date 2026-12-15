@@ -45,6 +45,11 @@
 							class="text-[13px] text-[#52525B] transition-colors duration-150 hover:text-[#1B5E3B]"
 							>Daily Report</a
 						>
+						<a
+							href="/erp-for-tea-industry"
+							class="text-[13px] text-[#52525B] transition-colors duration-150 hover:text-[#1B5E3B]"
+							>ERP for Tea Industry</a
+						>
 					</div>
 				</div>
 

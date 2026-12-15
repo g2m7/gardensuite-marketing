@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
+	import { afterNavigate } from '$app/navigation';
 	import { page } from '$app/stores';
 	import { env } from '$env/dynamic/public';
 	import { trackEvent } from '$lib/analytics';
@@ -12,8 +13,10 @@
 		if (!measurementId || loaded || typeof document === 'undefined') return;
 		loaded = true;
 		window.dataLayer = window.dataLayer || [];
-		window.gtag = function (...args: unknown[]) {
-			window.dataLayer?.push(args);
+		window.gtag = function () {
+			// gtag.js requires Arguments objects in dataLayer, not plain arrays
+			// eslint-disable-next-line prefer-rest-params
+			window.dataLayer?.push(arguments);
 		};
 		window.gtag('js', new Date());
 		window.gtag('config', measurementId, {
@@ -32,6 +35,15 @@
 		localStorage.setItem('gardensuite_analytics_consent', value);
 		if (value === 'accepted') loadAnalytics();
 	}
+
+	afterNavigate(({ from, to }) => {
+		if (!loaded || !measurementId || !from || !to) return;
+		window.gtag?.('event', 'page_view', {
+			page_title: document.title,
+			page_location: to.url.href,
+			page_path: to.url.pathname + to.url.search
+		});
+	});
 
 	onMount(() => {
 		if (!measurementId) return;

@@ -5,7 +5,7 @@ export const prerender = true;
 const SITE_URL = 'https://gardensuite.in';
 
 const pages = [
-	{ path: '/', priority: '1.0', changefreq: 'weekly', lastmod: '2026-06-03' },
+	{ path: '/', priority: '1.0', changefreq: 'weekly', lastmod: '2026-12-15' },
 	{ path: '/products/attendance', priority: '0.9', changefreq: 'monthly', lastmod: '2026-08-04' },
 	{
 		path: '/products/attendance/face-attendance',
@@ -33,25 +33,25 @@ const pages = [
 		path: '/erp-for-tea-industry',
 		priority: '0.9',
 		changefreq: 'weekly',
-		lastmod: '2026-09-17'
+		lastmod: '2026-12-15'
 	},
 	{
 		path: '/tea-garden-software-assam',
 		priority: '0.85',
 		changefreq: 'weekly',
-		lastmod: '2026-09-06'
+		lastmod: '2026-12-15'
 	},
 	{
 		path: '/tea-garden-software-dooars-terai',
 		priority: '0.85',
 		changefreq: 'weekly',
-		lastmod: '2026-09-06'
+		lastmod: '2026-12-15'
 	},
 	{
 		path: '/tea-garden-software-darjeeling',
 		priority: '0.85',
 		changefreq: 'weekly',
-		lastmod: '2026-09-06'
+		lastmod: '2026-12-15'
 	},
 	{
 		path: '/guides/stop-proxy-attendance-tea-garden',

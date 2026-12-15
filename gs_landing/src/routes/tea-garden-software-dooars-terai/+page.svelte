@@ -61,7 +61,7 @@
 
 <LocationPage
 	seo={{
-		title: 'Tea Garden Software Dooars & Terai - Local Support | GardenSuite',
+		title: 'Tea Garden Software for Dooars & Terai | GardenSuite',
 		description:
 			'Tea garden software for Dooars and Terai tea estates in Siliguri, Jalpaiguri, and Alipurduar. Local support, face attendance, and leaf weighment.',
 		canonical: 'https://gardensuite.in/tea-garden-software-dooars-terai',
@@ -119,6 +119,7 @@
 			title: 'Need assistance with garden payroll or stores?',
 			intro: 'See how GardenSuite automates ',
 			links: [
+				{ label: 'ERP for Tea Industry', href: '/erp-for-tea-industry' },
 				{ label: 'Wage & PF Calculations', href: '/products/payroll' },
 				{ label: 'Fertilizer & Inventory Stock', href: '/products/stores' }
 			],

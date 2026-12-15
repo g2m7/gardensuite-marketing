@@ -2,14 +2,14 @@
 	let { id }: { id: string } = $props();
 
 	const screenshots = {
-		face: '/screenshots/face-attendance_liveness-check_passed.png',
+		face: '/screenshots/face-attendance_liveness-check_passed.webp',
 		weigh: '/screenshots/smart-weighing_harvest-capture_enter-weight.png',
 		activeWeigh: '/screenshots/smart-weighing_active-session_capture-weight.png',
 		kamjari: '/screenshots/kamjari.png',
 		kamjari2: '/screenshots/kamjari2.png',
-		wages: '/screenshots/wages_summary.png',
-		salary: '/screenshots/salary_payment.png',
-		dashboard: '/screenshots/dashboard.png'
+		wages: '/screenshots/wages_summary.webp',
+		salary: '/screenshots/salary_payment.webp',
+		dashboard: '/screenshots/dashboard.webp'
 	};
 </script>
 

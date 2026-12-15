@@ -219,8 +219,18 @@
 							class="rounded-lg px-4 py-2.5 text-[14px] font-medium text-[#52525B] transition-colors hover:bg-[#FAFAF7] hover:text-[#1A5C2E]"
 							onclick={toggleMobileNav}>Daily Report</a
 						>
+						<a
+							href="/erp-for-tea-industry"
+							class="rounded-lg px-4 py-2.5 text-[14px] font-medium text-[#52525B] transition-colors hover:bg-[#FAFAF7] hover:text-[#1A5C2E]"
+							onclick={toggleMobileNav}>ERP for Tea Industry</a
+						>
 					</div>
 				{/if}
+				<a
+					href="/guides"
+					class="rounded-xl px-4 py-3 text-[16px] font-semibold text-[#18181B] transition-colors hover:bg-[#FAFAF7]"
+					onclick={toggleMobileNav}>Guides</a
+				>
 				<a
 					href="/#features"
 					class="rounded-xl px-4 py-3 text-[16px] font-semibold text-[#18181B] transition-colors hover:bg-[#FAFAF7]"
@@ -313,6 +323,11 @@
 						<span class="mt-1.5 block text-xs leading-relaxed text-[#1A5C2E]/80"
 							>One simple system for tea gardens.</span
 						>
+						<a
+							href="/erp-for-tea-industry"
+							class="mt-3 inline-block text-xs font-semibold text-[#1A5C2E] underline underline-offset-2 hover:text-[#14532D]"
+							onclick={closeProducts}>ERP for Tea Industry →</a
+						>
 					</div>
 				</div>
 				<div class="grid w-2/3 grid-cols-2 gap-1">
@@ -389,6 +404,12 @@
 			class="inline-flex h-10 items-center justify-center rounded-full px-4 text-[14px] font-semibold transition-colors duration-300 {lightText
 				? 'text-white/90 hover:bg-white/10 hover:text-white'
 				: 'text-[#18181B] hover:bg-[#0000000A] hover:text-[#0A0A0A]'}">Features</a
+		>
+		<a
+			href="/guides"
+			class="inline-flex h-10 items-center justify-center rounded-full px-4 text-[14px] font-semibold transition-colors duration-300 {lightText
+				? 'text-white/90 hover:bg-white/10 hover:text-white'
+				: 'text-[#18181B] hover:bg-[#0000000A] hover:text-[#0A0A0A]'}">Guides</a
 		>
 		<a
 			href="/#about"

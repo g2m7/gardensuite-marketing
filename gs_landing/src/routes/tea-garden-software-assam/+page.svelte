@@ -61,7 +61,7 @@
 
 <LocationPage
 	seo={{
-		title: 'Tea Garden Software Assam - Attendance & Payroll | GardenSuite',
+		title: 'Tea Garden Software Assam - Hazira & Payroll | GardenSuite',
 		description:
 			'Tea garden software for Assam tea estates in Dibrugarh, Tinsukia, Jorhat and Golaghat. Face attendance, wireless leaf weighing, and daily reports.',
 		canonical: 'https://gardensuite.in/tea-garden-software-assam',
@@ -119,6 +119,7 @@
 			title: 'Looking for complete estate modules?',
 			intro: 'Explore our dedicated modules for ',
 			links: [
+				{ label: 'ERP for Tea Industry', href: '/erp-for-tea-industry' },
 				{ label: 'Worker Payroll', href: '/products/payroll' },
 				{ label: 'Factory Production', href: '/products/factory' },
 				{ label: 'Store Inventory', href: '/products/stores' }

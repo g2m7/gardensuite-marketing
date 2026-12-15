@@ -118,7 +118,10 @@
 		banner: {
 			title: 'Looking for daily executive oversight?',
 			intro: 'Check daily plucking weights and manufacturing progress on our ',
-			links: [{ label: 'Daily MIS Dashboard', href: '/products/mis' }],
+			links: [
+				{ label: 'ERP for Tea Industry', href: '/erp-for-tea-industry' },
+				{ label: 'Daily MIS Dashboard', href: '/products/mis' }
+			],
 			ctaLabel: 'Book Darjeeling Demo'
 		}
 	}}
